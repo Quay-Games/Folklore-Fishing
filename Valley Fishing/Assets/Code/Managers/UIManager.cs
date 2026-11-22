@@ -58,4 +58,8 @@ public class UIManager : Singleton<UIManager>
     {
         uiItems.Find(x => x.ButtonType == type)?.gameObject.SetActive(active);
     }
+    public GameUIItem GetUIItemByType(UIType type)
+    {
+        return uiItems.Find(x => x.ButtonType == type);
+    }
 }

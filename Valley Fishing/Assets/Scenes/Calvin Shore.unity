@@ -2940,47 +2940,28 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   uiItems:
-  - {fileID: 4969248124069907430}
-  - {fileID: 4969248124069907429}
-  - {fileID: 4969248124069907428}
-  - {fileID: 4969248124069907427}
   - {fileID: 4969248124069907426}
-  - {fileID: 1603164110}
-  - {fileID: 2668517356498677870}
-  - {fileID: 1909816850}
-  - {fileID: 7787871729259879166}
-  - {fileID: 7787871729259879165}
-  - {fileID: 7787871729259879164}
-  - {fileID: 7787871729259879163}
-  - {fileID: 7787871729259879162}
+  - {fileID: 4969248124069907427}
+  - {fileID: 4969248124069907428}
+  - {fileID: 4969248124069907429}
+  - {fileID: 4969248124069907430}
   - {fileID: 7787871729259879161}
-  - {fileID: 6048745784510180922}
-  - {fileID: 14236914}
-  - {fileID: 98811918190297477}
-  - {fileID: 699485066}
-  - {fileID: 4867928617280849124, guid: 56386c2720357f14f943ef8c19323f51, type: 3}
-  - {fileID: 2090288142676285927, guid: f7a5c02aaf5eeaa47945130923d0a812, type: 3}
-  - {fileID: 7573461600486003569, guid: f53ab109f960c2443bd672b9e98f0661, type: 3}
-  - {fileID: 1444692932462867071, guid: bc0137a215d168e47984e528a5d63ffb, type: 3}
-  - {fileID: 3881110969053705823, guid: bc0137a215d168e47984e528a5d63ffb, type: 3}
-  - {fileID: 4204759374258576016, guid: bc0137a215d168e47984e528a5d63ffb, type: 3}
-  - {fileID: 5901268470098882060, guid: bc0137a215d168e47984e528a5d63ffb, type: 3}
-  - {fileID: 7453478537979751532, guid: bc0137a215d168e47984e528a5d63ffb, type: 3}
-  - {fileID: 6726635784609469454, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
-  - {fileID: 7219572475215690530, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
-  - {fileID: 8295504475028966151, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
-  - {fileID: 8389793271943558853, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
-  - {fileID: 6991535043450998062, guid: 96bb7a73fad534b4c9445d10669096a6, type: 3}
-  - {fileID: 2155652875499448758, guid: cff9233b88edd724d9add1abf5201398, type: 3}
-  - {fileID: 7331723744289730290, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
-  - {fileID: 7811311469018276427, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
-  - {fileID: 4970731929247451782, guid: e8932269b8482ac43b82c2542d7294df, type: 3}
-  - {fileID: 4867928617280849124, guid: eb8d8c76efca3b447887c938a2d8c102, type: 3}
-  - {fileID: 4867928617280849124, guid: ce1ff3088c668d648b734c4bd5af3e8a, type: 3}
-  - {fileID: 2029878621}
+  - {fileID: 7787871729259879162}
+  - {fileID: 7787871729259879163}
+  - {fileID: 7787871729259879164}
+  - {fileID: 7787871729259879165}
+  - {fileID: 7787871729259879166}
   - {fileID: 3059253654963157547}
-  - {fileID: 3059253654963157551}
   - {fileID: 3059253654963157552}
+  - {fileID: 3059253654963157551}
+  - {fileID: 1909816850}
+  - {fileID: 6048745784510180922}
+  - {fileID: 2668517356498677870}
+  - {fileID: 98811918190297477}
+  - {fileID: 1603164110}
+  - {fileID: 699485066}
+  - {fileID: 14236914}
+  - {fileID: 2029878621}
 --- !u!4 &1844215843
 Transform:
   m_ObjectHideFlags: 0
@@ -5323,7 +5304,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8295504475028966151, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
       propertyPath: buttonType
-      value: 13
+      value: 17
       objectReference: {fileID: 0}
     - target: {fileID: 8295504475028966151, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
       propertyPath: HoverButtonSoundEventReference.Path
@@ -5375,7 +5356,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8389793271943558853, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
       propertyPath: buttonType
-      value: 15
+      value: 18
       objectReference: {fileID: 0}
     - target: {fileID: 8389793271943558853, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
       propertyPath: HoverButtonSoundEventReference.Path

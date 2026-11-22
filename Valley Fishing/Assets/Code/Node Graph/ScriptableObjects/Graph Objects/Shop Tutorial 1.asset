@@ -1,0 +1,269 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 632440f1395265642a70e59b49fbd4a4, type: 3}
+  m_Name: Shop Tutorial 1
+  m_EditorClassIdentifier: 
+  NodeLinkDatas:
+  - BaseNodeGuid: 9635e0ad-f8e2-4ab5-879d-1cf79491f224
+    BasePortName: Output
+    TargetNodeGuid: b0dab9b8-082e-491b-b9c8-f5167da8102d
+    TargetPortName: Input
+  - BaseNodeGuid: acad7af9-0d49-4547-b172-2f86f0198f27
+    BasePortName: Output
+    TargetNodeGuid: 9635e0ad-f8e2-4ab5-879d-1cf79491f224
+    TargetPortName: Input
+  - BaseNodeGuid: d0b43e9a-aec8-41f6-b961-72e5d0fdd586
+    BasePortName: Output
+    TargetNodeGuid: acad7af9-0d49-4547-b172-2f86f0198f27
+    TargetPortName: Input
+  - BaseNodeGuid: b0dab9b8-082e-491b-b9c8-f5167da8102d
+    BasePortName: Output
+    TargetNodeGuid: c831346c-f990-431d-9530-a436bb88e1fb
+    TargetPortName: Input
+  - BaseNodeGuid: c831346c-f990-431d-9530-a436bb88e1fb
+    BasePortName: Output
+    TargetNodeGuid: ff03d769-ccaf-4f3d-acea-fbbf67b8b4fd
+    TargetPortName: Input
+  - BaseNodeGuid: ff03d769-ccaf-4f3d-acea-fbbf67b8b4fd
+    BasePortName: Output
+    TargetNodeGuid: e836190b-ea8b-4b02-b85c-8c614c872720
+    TargetPortName: Input
+  - BaseNodeGuid: e836190b-ea8b-4b02-b85c-8c614c872720
+    BasePortName: Output
+    TargetNodeGuid: 5e038825-49cd-4694-95f8-20b5a23b8edb
+    TargetPortName: Input
+  - BaseNodeGuid: 5e038825-49cd-4694-95f8-20b5a23b8edb
+    BasePortName: Output
+    TargetNodeGuid: a23a0821-b408-49dc-9ee6-af3b8f8087f4
+    TargetPortName: Input
+  - BaseNodeGuid: a23a0821-b408-49dc-9ee6-af3b8f8087f4
+    BasePortName: Output
+    TargetNodeGuid: 4e41d386-185d-4dcd-88b8-87493f6f77e7
+    TargetPortName: Input
+  - BaseNodeGuid: 4e41d386-185d-4dcd-88b8-87493f6f77e7
+    BasePortName: Output
+    TargetNodeGuid: eef4f31c-7dbe-4189-be16-0ce26c7d3e26
+    TargetPortName: Input
+  NodeDatas:
+  - rid: 605580729992085734
+  - rid: 605580729992085735
+  - rid: 605580729992085693
+  - rid: 605580729992085736
+  - rid: 605580729992085737
+  - rid: 605580729992085738
+  - rid: 605580729992085739
+  - rid: 605580729992085740
+  - rid: 605580729992085741
+  - rid: 605580729992085742
+  - rid: 605580729992085743
+  references:
+    version: 2
+    RefIds:
+    - rid: 605580729992085693
+      type: {class: StartData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: d0b43e9a-aec8-41f6-b961-72e5d0fdd586
+        Position: {x: 279.2, y: 325.6}
+    - rid: 605580729992085734
+      type: {class: ShowHideUIData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 9635e0ad-f8e2-4ab5-879d-1cf79491f224
+        Position: {x: 609.6, y: 248}
+        uiType:
+          Label: 
+          Value: 16
+        showContainer:
+          Label: Show/Hide
+          Value: 0
+    - rid: 605580729992085735
+      type: {class: EnterShopData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: acad7af9-0d49-4547-b172-2f86f0198f27
+        Position: {x: 412.8, y: 267.2}
+        selectedShop:
+          Label: Shop
+          Value: 0
+    - rid: 605580729992085736
+      type: {class: ShowHideUIData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: b0dab9b8-082e-491b-b9c8-f5167da8102d
+        Position: {x: 610.4, y: 375.2}
+        uiType:
+          Label: 
+          Value: 11
+        showContainer:
+          Label: Show/Hide
+          Value: 0
+    - rid: 605580729992085737
+      type: {class: ShowHideUIData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: c831346c-f990-431d-9530-a436bb88e1fb
+        Position: {x: 615.2, y: 491.19998}
+        uiType:
+          Label: 
+          Value: 18
+        showContainer:
+          Label: Show/Hide
+          Value: 0
+    - rid: 605580729992085738
+      type: {class: LinkInitialButtonData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: ff03d769-ccaf-4f3d-acea-fbbf67b8b4fd
+        Position: {x: 615.2, y: 621.6}
+        buttonToLink:
+          Label: Button to link to
+          Value: 17
+        direction:
+          Label: In direction
+          Value: 3
+    - rid: 605580729992085739
+      type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: e836190b-ea8b-4b02-b85c-8c614c872720
+        Position: {x: 953.6, y: 248}
+        VoiceEvent:
+          Label: 
+          Value:
+            Guid:
+              Data1: 1419819765
+              Data2: 1161433934
+              Data3: 675836337
+              Data4: 590462655
+            Path: event:/VoiceOver/BaitShopkeep/ShopTutorial/1baitShopTutorial1/1MorningLove
+        ProgressGraph:
+          Label: Progress Immediately
+          Value: 1
+        DialogueText:
+          ID:
+            Label: 
+            Value: 0
+          GuidID:
+            Value: 59a39e8c-0ff2-4abe-be66-64cb472c29c7
+          Text:
+          - LanguageType: 1
+            LanguageGenericType: Morning Love
+          - LanguageType: 2
+            LanguageGenericType: 
+          - LanguageType: 3
+            LanguageGenericType: 
+          - LanguageType: 4
+            LanguageGenericType: 
+          - LanguageType: 5
+            LanguageGenericType: 
+          - LanguageType: 6
+            LanguageGenericType: 
+          - LanguageType: 7
+            LanguageGenericType: 
+          - LanguageType: 8
+            LanguageGenericType: 
+          - LanguageType: 9
+            LanguageGenericType: 
+    - rid: 605580729992085740
+      type: {class: ListenData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 5e038825-49cd-4694-95f8-20b5a23b8edb
+        Position: {x: 935.2, y: 412.80002}
+        listenEventContainer:
+          Label: 
+          Value: {fileID: 11400000, guid: cb7b298cfc3074a41b88b87bbbeb4a77, type: 2}
+    - rid: 605580729992085741
+      type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: a23a0821-b408-49dc-9ee6-af3b8f8087f4
+        Position: {x: 935.2, y: 545.6}
+        VoiceEvent:
+          Label: 
+          Value:
+            Guid:
+              Data1: 2059814064
+              Data2: 1305622309
+              Data3: -2115094118
+              Data4: -407241771
+            Path: event:/VoiceOver/BaitShopkeep/ShopTutorial/1baitShopTutorial1/2Heresthefishboard
+        ProgressGraph:
+          Label: Progress Immediately
+          Value: 1
+        DialogueText:
+          ID:
+            Label: 
+            Value: 0
+          GuidID:
+            Value: d9542dce-ae16-40b8-8909-fbacfb8b554e
+          Text:
+          - LanguageType: 1
+            LanguageGenericType: Heres the fish board
+          - LanguageType: 2
+            LanguageGenericType: 
+          - LanguageType: 3
+            LanguageGenericType: 
+          - LanguageType: 4
+            LanguageGenericType: 
+          - LanguageType: 5
+            LanguageGenericType: 
+          - LanguageType: 6
+            LanguageGenericType: 
+          - LanguageType: 7
+            LanguageGenericType: 
+          - LanguageType: 8
+            LanguageGenericType: 
+          - LanguageType: 9
+            LanguageGenericType: 
+    - rid: 605580729992085742
+      type: {class: ListenData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 4e41d386-185d-4dcd-88b8-87493f6f77e7
+        Position: {x: 1240, y: 248}
+        listenEventContainer:
+          Label: 
+          Value: {fileID: 11400000, guid: 263bed838a851fc41af756a28daf1575, type: 2}
+    - rid: 605580729992085743
+      type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: eef4f31c-7dbe-4189-be16-0ce26c7d3e26
+        Position: {x: 1278.4, y: 412.80002}
+        VoiceEvent:
+          Label: 
+          Value:
+            Guid:
+              Data1: 502385430
+              Data2: 1202244157
+              Data3: 755313063
+              Data4: 1725565598
+            Path: event:/VoiceOver/Narrator/Shop Prompts/Close Menu
+        ProgressGraph:
+          Label: Progress Immediately
+          Value: 0
+        DialogueText:
+          ID:
+            Label: 
+            Value: 0
+          GuidID:
+            Value: c27c7c37-0714-4f51-a3f4-66e5cb89e2c7
+          Text:
+          - LanguageType: 1
+            LanguageGenericType: Press circle to exit
+          - LanguageType: 2
+            LanguageGenericType: 
+          - LanguageType: 3
+            LanguageGenericType: 
+          - LanguageType: 4
+            LanguageGenericType: 
+          - LanguageType: 5
+            LanguageGenericType: 
+          - LanguageType: 6
+            LanguageGenericType: 
+          - LanguageType: 7
+            LanguageGenericType: 
+          - LanguageType: 8
+            LanguageGenericType: 
+          - LanguageType: 9
+            LanguageGenericType: 

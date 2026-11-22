@@ -15,7 +15,9 @@ public class BaitBoard : ItemDataButtonGenerator {
 	#region Properties
 
 	public bool Initialized { get; set; }
-	//[field: SerializeField] public int[] BaitQuantities;
+    public override UIType ButtonType { get => UIType.BaitshopBaitBoard; set => throw new System.NotImplementedException(); }
+
+    //[field: SerializeField] public int[] BaitQuantities;
 
     #endregion
 

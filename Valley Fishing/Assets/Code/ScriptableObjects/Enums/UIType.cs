@@ -19,14 +19,16 @@ public enum UIType{
 
 	BAITSHOP,
 	BaitshopFishBasket,
-   BaitshopFish,
-   BaitshopFishBoard,
-   BaitshopBait,
-   BaitshopBaitBoard,
-   BaitshopLeaveShop,
+	BaitshopFish,
+	BaitshopFishBoard,
+	BaitshopBait,
+	BaitshopBaitBoard,
+	BaitshopLeaveShop,
+    BaitshopFishBoardButton,
+    BaitshopBaitBoardButton,
 
-   //RodShop
-   RODSHOP,
+    //RodShop
+    RODSHOP,
    RodshopReelSpeed,
    RodshopStrafeSpeed,
    RodshopFailSpeed,

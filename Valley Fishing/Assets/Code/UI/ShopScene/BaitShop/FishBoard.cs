@@ -16,13 +16,14 @@ public class FishBoard : ItemDataButtonGenerator
 
 	[field:SerializeField]
 	public bool Initialized { get; set; }
+    public override UIType ButtonType { get => UIType.BaitshopFishBoard; set => throw new System.NotImplementedException(); }
 
-	#endregion
+    #endregion
 
 
-	#region Mono Behaviours
+    #region Mono Behaviours
 
-	public void Start() {
+    public void Start() {
 		AudioManager.Instance.OnVoiceLineOver += InitiallizeFishBoard;
 	}
 

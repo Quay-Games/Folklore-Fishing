@@ -4,7 +4,8 @@ using System.Linq;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class ItemDataButtonGenerator : MonoBehaviour
+public abstract class ItemDataButtonGenerator : GameUIItem
+
 {
     #region Enums
 
