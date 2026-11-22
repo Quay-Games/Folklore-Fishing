@@ -7,6 +7,7 @@ public class ProgressionManager : Singleton<ProgressionManager>
 	[field:SerializeField] public int LocationsUnlocked { get; set; } = 1;
 	public int tutorialProgress = 0;
 	[SerializeField] public BaitShopStock firstShopTutorialStock;
+	[SerializeField] public BaitShopStock secondShopTutorialStock;
 	
 	public List<OwnedItemTypeData> GetCurrentBaitShopStock()
 	{
