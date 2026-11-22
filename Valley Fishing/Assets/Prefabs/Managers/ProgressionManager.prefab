@@ -45,3 +45,137 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   <LocationsUnlocked>k__BackingField: 4
+  tutorialsCompleted:
+  - isCompleted: 0
+    nodeGraph: {fileID: 11400000, guid: f64bb5b40fc61bb45a1db8d394d12ae8, type: 2}
+    sceneToLoad: 3
+  - isCompleted: 0
+    nodeGraph: {fileID: 11400000, guid: f64bb5b40fc61bb45a1db8d394d12ae8, type: 2}
+    sceneToLoad: 2
+  - isCompleted: 0
+    nodeGraph: {fileID: 11400000, guid: 15b953439b26087458fdaaac276f3dc2, type: 2}
+    sceneToLoad: 3
+  firstShopTutorialStock:
+    ShopStock:
+    - quantity: 0
+      OwnedItemData:
+        ItemName: Worm Bait
+        ItemNameEvent:
+          Guid:
+            Data1: 49789276
+            Data2: 1251480174
+            Data3: 4451746
+            Data4: -1714487945
+          Path: event:/VoiceOver/Narrator/BaitLines/WormBait
+        ItemSellPrice: 0
+        ItemImage: {fileID: 21300000, guid: 173b29e031601f646b14bed1ac5b6b20, type: 3}
+    - quantity: 5
+      OwnedItemData:
+        ItemName: Cricket Bait
+        ItemNameEvent:
+          Guid:
+            Data1: -405547891
+            Data2: 1105749996
+            Data3: -304369528
+            Data4: 2045004071
+          Path: event:/VoiceOver/Narrator/BaitLines/CricketBait
+        ItemSellPrice: 1
+        ItemImage: {fileID: 21300000, guid: 740693aaf7561694eb4134fa998e79c4, type: 3}
+    - quantity: 0
+      OwnedItemData:
+        ItemName: Leech Bait
+        ItemNameEvent:
+          Guid:
+            Data1: 795249115
+            Data2: 1197985167
+            Data3: 1198171017
+            Data4: -418920671
+          Path: event:/VoiceOver/Narrator/BaitLines/LeechBait
+        ItemSellPrice: 2
+        ItemImage: {fileID: 21300000, guid: 5f948334cba15c94c8ba124439b3d17e, type: 3}
+    - quantity: 0
+      OwnedItemData:
+        ItemName: Mussle Bait
+        ItemNameEvent:
+          Guid:
+            Data1: 327485309
+            Data2: 1173509868
+            Data3: -1608766811
+            Data4: 440353508
+          Path: event:/VoiceOver/Narrator/BaitLines/MussleBait
+        ItemSellPrice: 2
+        ItemImage: {fileID: 21300000, guid: 141bde58788d23d4ea9f13409c8ce67d, type: 3}
+    - quantity: 0
+      OwnedItemData:
+        ItemName: Crank Bait
+        ItemNameEvent:
+          Guid:
+            Data1: -1283472119
+            Data2: 1231152839
+            Data3: 2002223751
+            Data4: 2078664347
+          Path: event:/VoiceOver/Narrator/BaitLines/CrankBait
+        ItemSellPrice: 0
+        ItemImage: {fileID: 21300000, guid: 0465b08ee75ac1a41a484479919dfebe, type: 3}
+  secondShopTutorialStock:
+    ShopStock:
+    - quantity: 0
+      OwnedItemData:
+        ItemName: Worm Bait
+        ItemNameEvent:
+          Guid:
+            Data1: 49789276
+            Data2: 1251480174
+            Data3: 4451746
+            Data4: -1714487945
+          Path: event:/VoiceOver/Narrator/BaitLines/WormBait
+        ItemSellPrice: 0
+        ItemImage: {fileID: 21300000, guid: 173b29e031601f646b14bed1ac5b6b20, type: 3}
+    - quantity: 0
+      OwnedItemData:
+        ItemName: Cricket Bait
+        ItemNameEvent:
+          Guid:
+            Data1: -405547891
+            Data2: 1105749996
+            Data3: -304369528
+            Data4: 2045004071
+          Path: event:/VoiceOver/Narrator/BaitLines/CricketBait
+        ItemSellPrice: 1
+        ItemImage: {fileID: 21300000, guid: 740693aaf7561694eb4134fa998e79c4, type: 3}
+    - quantity: 5
+      OwnedItemData:
+        ItemName: Leech Bait
+        ItemNameEvent:
+          Guid:
+            Data1: 795249115
+            Data2: 1197985167
+            Data3: 1198171017
+            Data4: -418920671
+          Path: event:/VoiceOver/Narrator/BaitLines/LeechBait
+        ItemSellPrice: 2
+        ItemImage: {fileID: 21300000, guid: 5f948334cba15c94c8ba124439b3d17e, type: 3}
+    - quantity: 5
+      OwnedItemData:
+        ItemName: Mussle Bait
+        ItemNameEvent:
+          Guid:
+            Data1: 327485309
+            Data2: 1173509868
+            Data3: -1608766811
+            Data4: 440353508
+          Path: event:/VoiceOver/Narrator/BaitLines/MussleBait
+        ItemSellPrice: 2
+        ItemImage: {fileID: 21300000, guid: 141bde58788d23d4ea9f13409c8ce67d, type: 3}
+    - quantity: 0
+      OwnedItemData:
+        ItemName: Crank Bait
+        ItemNameEvent:
+          Guid:
+            Data1: -1283472119
+            Data2: 1231152839
+            Data3: 2002223751
+            Data4: 2078664347
+          Path: event:/VoiceOver/Narrator/BaitLines/CrankBait
+        ItemSellPrice: 0
+        ItemImage: {fileID: 21300000, guid: 0465b08ee75ac1a41a484479919dfebe, type: 3}

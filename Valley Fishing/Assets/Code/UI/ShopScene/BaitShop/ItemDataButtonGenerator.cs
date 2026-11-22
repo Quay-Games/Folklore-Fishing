@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Collections.ObjectModel;
 using System.Linq;
 using UnityEngine;
 using UnityEngine.UI;
@@ -59,7 +60,7 @@ public class ItemDataButtonGenerator : MonoBehaviour
 				//this if statement is actually an important distinction
 				if (GameManager.Instance.ShopController != null) {
 					//this is the list of the bait shop's bait, and is used in the shop
-					chosenList = GameManager.Instance.ShopController.BaitShop.ShopStock;
+					chosenList = GameManager.Instance.ShopController.BaitShop.ShopStock.ShopStock;
                     buttonType = UIType.BaitshopBait;
                 }
                 else {
@@ -131,25 +132,6 @@ public class ItemDataButtonGenerator : MonoBehaviour
                 return;
             }
         }
-    }
-
-    #endregion
-
-
-    #region Methods 
-    //This list is representative of the shopkeeper's stock, because we havent figured out representing it proper
-    //This will be removed
-
-    public virtual List<OwnedItemTypeData> GetTempBaitListForSelling(){
-		List<OwnedItemTypeData> tempBaitListForSelling = new List<OwnedItemTypeData>();
-		for (int i = 0; i < CheatManager.Instance.TempBaitBoardDatas.Count; i++) {
-			OwnedItemTypeData baitData = new OwnedItemTypeData();
-			baitData.OwnedItemData =	InventoryManager.Instance.OwnedBaitTypeDatas[CheatManager.Instance.TempBaitBoardDatas[i].BaitIndex].OwnedItemData;
-			baitData.quantity = CheatManager.Instance.TempBaitBoardDatas[i].BaitAmount;
-			tempBaitListForSelling.Add(baitData);
-			GameManager.Instance.ShopController.BaitShop.BaitBoard.BaitQuantities[CheatManager.Instance.TempBaitBoardDatas[i].BaitIndex] = CheatManager.Instance.TempBaitBoardDatas[i].BaitAmount;
-		}
-		return tempBaitListForSelling;
     }
 
     #endregion

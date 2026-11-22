@@ -28,7 +28,7 @@ public static class SceneListUpdate
         }
 
         StringBuilder sb = new StringBuilder();
-        sb.AppendLine("public enum SceneNames");
+        sb.AppendLine("public enum SceneName");
         sb.AppendLine("{");
 
         foreach (var name in sceneNames)

@@ -487,13 +487,14 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7972869671351683554}
+  - component: {fileID: 3914776382845726570}
   m_Layer: 5
   m_Name: EndOfDemoScreen
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &7972869671351683554
 RectTransform:
   m_ObjectHideFlags: 0
@@ -517,6 +518,18 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &3914776382845726570
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 898201313859487033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49ec301f3bb22314295dbc13e684c442, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1012606300736175921
 GameObject:
   m_ObjectHideFlags: 0
@@ -1034,6 +1047,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b64e1ecfa4b8dc4fae5c109382afdc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  buttonType: 0
   HoverButtonSoundEventReference:
     Guid:
       Data1: -1666214807
@@ -1041,6 +1055,12 @@ MonoBehaviour:
       Data3: 248153747
       Data4: -607383618
     Path: event:/VoiceOver/Narrator/DemoEndScreen/Wishlist
+  hoverEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  clickEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &9000043371160484269
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1147,6 +1167,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2efe742fed2fa5745abf17f397eb3525, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  buttonType: 0
   HoverButtonSoundEventReference:
     Guid:
       Data1: 0
@@ -1154,6 +1175,12 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
+  hoverEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  clickEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1534542692449921126
 GameObject:
   m_ObjectHideFlags: 0
@@ -2569,19 +2596,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 367633640b1dc5549bf99ee813cdb04b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  fishUis:
-  - {fileID: 1534542692449921126}
-  - {fileID: 8972927815328736432}
-  - {fileID: 6211812029005216101}
-  - {fileID: 7171147847660244922}
-  - {fileID: 6196333972069893277}
-  - {fileID: 5340243576401240924}
-  - {fileID: 8750824198818918196}
-  - {fileID: 5195417590966776518}
-  - {fileID: 5195417590966776518}
-  - {fileID: 5195417590966776518}
-  - {fileID: 5195417590966776518}
-  - {fileID: 5353940053995538519}
+  fishImage: {fileID: 0}
   fishText: {fileID: 8991887586384270673}
   fishCaughtTexts:
   - Wow, you caught a
@@ -2733,6 +2748,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b64e1ecfa4b8dc4fae5c109382afdc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  buttonType: 0
   HoverButtonSoundEventReference:
     Guid:
       Data1: -647395532
@@ -2740,6 +2756,12 @@ MonoBehaviour:
       Data3: -547370820
       Data4: -1273160417
     Path: event:/VoiceOver/Narrator/Menus/Play
+  hoverEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  clickEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &2738660798386141087
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3540,6 +3562,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b64e1ecfa4b8dc4fae5c109382afdc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  buttonType: 0
   HoverButtonSoundEventReference:
     Guid:
       Data1: -52675017
@@ -3547,6 +3570,12 @@ MonoBehaviour:
       Data3: 954960030
       Data4: -1457171384
     Path: event:/VoiceOver/Narrator/DemoEndScreen/Quit
+  hoverEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  clickEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &3220694192921784193
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4104,6 +4133,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 05880924bac352544a27967ee7337503, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  buttonType: 0
   HoverButtonSoundEventReference:
     Guid:
       Data1: 0
@@ -4111,7 +4141,12 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
-  <LevelToLoad>k__BackingField: 1
+  hoverEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  clickEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &8463779198219585747
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4124,6 +4159,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b64e1ecfa4b8dc4fae5c109382afdc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  buttonType: 0
   HoverButtonSoundEventReference:
     Guid:
       Data1: 817297751
@@ -4131,6 +4167,12 @@ MonoBehaviour:
       Data3: -46185570
       Data4: 966585440
     Path: event:/VoiceOver/Narrator/DemoEndScreen/Play again
+  hoverEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  clickEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &7264072317143570285
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4373,6 +4415,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b64e1ecfa4b8dc4fae5c109382afdc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  buttonType: 0
   HoverButtonSoundEventReference:
     Guid:
       Data1: -52675017
@@ -4380,6 +4423,12 @@ MonoBehaviour:
       Data3: 954960030
       Data4: -1457171384
     Path: event:/VoiceOver/Narrator/DemoEndScreen/Quit
+  hoverEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  clickEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &7255339497859999744
 MonoBehaviour:
   m_ObjectHideFlags: 0

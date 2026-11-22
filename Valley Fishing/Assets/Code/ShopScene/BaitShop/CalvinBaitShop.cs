@@ -8,9 +8,9 @@ using UnityEngine.EventSystems;
 
 public class CalvinBaitShop : Shop {
 
-    #region Serialized Fields
+	#region Serialized Fields
 
-    [SerializeField] public List<OwnedItemTypeData> ShopStock = new List<OwnedItemTypeData>();
+	[SerializeField] public BaitShopStock ShopStock;
     [SerializeField] private GameObject baitShopObject;
 	[SerializeField] protected FishBoard fishBoard;
 	[SerializeField] protected BaitBoard baitBoard;
@@ -40,6 +40,7 @@ public class CalvinBaitShop : Shop {
     public override void Start()
     {
 		base.Start();
+		ShopStock = ProgressionManager.Instance.GetCurrentBaitShopStock();
 		fishBoardButton.SelectAction += FishBoardSelected;
 		fishBasketButton.SelectAction += FishBasketSelected;
 		baitBoardButton.SelectAction += BaitBoardSelected;
@@ -124,19 +125,17 @@ public class CalvinBaitShop : Shop {
 	}
 
 	public virtual void BuyBait(int baitIndex, int sellQuantity) {
-		if(baitBoard.BaitQuantities[baitIndex] == 0) {
-			Debug.Log("here");
+		if (ShopStock.ShopStock[baitIndex].quantity == 0) {
 			AudioManager.Instance.PlayOneShot(FMODManager.Instance.ClickError);
 			return;
 		}
 		if (InventoryManager.Instance.BaitDatas.Datas[baitIndex].ItemSellPrice * sellQuantity > GameManager.Instance.Money) {
-			Debug.Log("here");
 			AudioManager.Instance.PlayOneShot(FMODManager.Instance.ClickError);
 			return;
 		}
 		GameManager.Instance.Money -= InventoryManager.Instance.BaitDatas.Datas[baitIndex].ItemSellPrice * sellQuantity;
 		InventoryManager.Instance.OwnedBaitTypeDatas[baitIndex].quantity += sellQuantity;
-		baitBoard.BaitQuantities[baitIndex] -= sellQuantity;
+		ShopStock.ShopStock[baitIndex].quantity -= sellQuantity;
 		AudioManager.Instance.PlayOneShot(FMODManager.Instance.MoneyEarnt);
 		List<EventReference> voiceOverChain = new List<EventReference>();
 		voiceOverChain.Add(FMODManager.Instance.BaitShopBoughtBait);

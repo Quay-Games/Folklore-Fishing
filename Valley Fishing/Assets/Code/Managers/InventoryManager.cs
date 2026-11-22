@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Collections.ObjectModel;
 using System.Threading;
 using UnityEngine;
 using static InventoryManager;
@@ -8,8 +9,8 @@ public class InventoryManager : Singleton<InventoryManager> {
 
 
 	public FishDatas FishDatas;
-	public List<OwnedItemTypeData> OwnedFishTypeDatas;
-	public List<OwnedItemTypeData> OwnedLootTypeDatas;
+	public List<OwnedItemTypeData> OwnedFishTypeDatas = new List<OwnedItemTypeData>();
+	public List<OwnedItemTypeData> OwnedLootTypeDatas = new List<OwnedItemTypeData>();
     public int TotalOwnedFish
     {
         get
@@ -42,7 +43,7 @@ public class InventoryManager : Singleton<InventoryManager> {
 	}
 
 	public BaitDatas BaitDatas;
-	public List<OwnedItemTypeData> OwnedBaitTypeDatas;
+	public List<OwnedItemTypeData> OwnedBaitTypeDatas = new List<OwnedItemTypeData>();
 
 	public int TotalOwnedBaits { get
 		{

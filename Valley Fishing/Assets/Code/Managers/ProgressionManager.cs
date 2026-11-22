@@ -1,21 +1,65 @@
+using Project.DialogueEditor;
 using System.Collections.Generic;
 using UnityEngine;
-using static BaitDatas;
+using UnityEngine.SceneManagement;
 
 public class ProgressionManager : Singleton<ProgressionManager>
 {
 	[field:SerializeField] public int LocationsUnlocked { get; set; } = 1;
-	public int tutorialProgress = 0;
+	[SerializeField] public List<TutorialInstance> tutorialsCompleted;
 	[SerializeField] public BaitShopStock firstShopTutorialStock;
 	[SerializeField] public BaitShopStock secondShopTutorialStock;
-	
-	public List<OwnedItemTypeData> GetCurrentBaitShopStock()
-	{
-		return null;
+
+    public void Start()
+    {
+		loadNodeGraph(SceneManager.GetActiveScene(), SceneManager.GetActiveScene());
+		SceneManager.activeSceneChanged += loadNodeGraph;
 	}
+
+    public BaitShopStock GetCurrentBaitShopStock()
+	{
+		if (!tutorialsCompleted[1].isCompleted)
+		{
+			return firstShopTutorialStock;
+		}
+		else
+		{
+			return secondShopTutorialStock;
+		}
+	}
+
+	public SceneName GetSceneNeededByLatestTutorial()
+	{
+        return FindFirstIncompleteTutorial().sceneToLoad;
+    }
 
 	public void progressTutorial()
 	{
-		tutorialProgress++;
-	}
+		TutorialInstance firstUncompleteTutorial = FindFirstIncompleteTutorial();
+		firstUncompleteTutorial.isCompleted = true;
+		//either load a new scene so the progression manager can load the graph there or load the next graph
+		if((int)FindFirstIncompleteTutorial().sceneToLoad != SceneManager.GetActiveScene().buildIndex)
+		{
+			SceneManager.LoadScene((int)GetSceneNeededByLatestTutorial());
+		} else
+		{
+            loadNodeGraph(SceneManager.GetActiveScene(), SceneManager.GetActiveScene());
+        }
+    }
+
+	private TutorialInstance FindFirstIncompleteTutorial()
+	{
+		return tutorialsCompleted.Find((item) => { return item.isCompleted == false; });
+    }
+
+	private void loadNodeGraph(Scene oldScene, Scene newScene)
+	{
+        if (newScene.buildIndex == (int)GetSceneNeededByLatestTutorial())
+        {
+            TutorialInstance firstUncompleteTutorial = tutorialsCompleted.Find((item) => { return item.isCompleted == false; });
+			NodeGraphManager.Instance.LoadNewNodeGraph(firstUncompleteTutorial.nodeGraph);
+        }
+    }
+
+
 }

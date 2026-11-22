@@ -207,6 +207,30 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-8822845604958721412
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/BackToBoat/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &-8777083318710840916
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -496,6 +520,58 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-8426244519186162848
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/Shore/BackToBoat
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/Shore/BackToBoat
+  Guid:
+    Data1: 353371122
+    Data2: 1280462784
+    Data3: -2144817518
+    Data4: 1407847178
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -8822845604958721412}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-8401769046927989499
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/River/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &-8336243381620619756
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -511,7 +587,7 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639230894933521170
+  lastModified: 639309618430619484
   FileSizes:
   - Name: Desktop
     Value: 1340
@@ -667,6 +743,82 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-8252893316412345934
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/ItemLines/GlassBottle/GlassBottleQuip
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/ItemLines/GlassBottle/GlassBottleQuip
+  Guid:
+    Data1: 339080037
+    Data2: 1253317944
+    Data3: 523042235
+    Data4: 291250403
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 5285444885610194644}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-8225991243478543679
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/SuperRareLine/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-8193006733787724794
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/RarePole/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &-8180790923751295259
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -687,6 +839,30 @@ MonoBehaviour:
   ID:
     data1: 3569198777
     data2: 789260755
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-8179928229800035055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/DriftwoodQuip/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
   Type: 1
   IsGlobal: 0
   Labels: []
@@ -799,6 +975,34 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-8031029595614168385
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/ItemLines/GlassBottle/GlassBottle
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/ItemLines/GlassBottle/GlassBottle
+  Guid:
+    Data1: 1980989510
+    Data2: 1227419125
+    Data3: -1331373434
+    Data4: 1426465159
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -4619917766770706911}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-7988884779581251178
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -879,6 +1083,30 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 10468
+--- !u!114 &-7905696443348066615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/UltraRarePole/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &-7879698108118181153
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1027,6 +1255,34 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: 523098101801761270}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-7698326109547143734
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/RodShopKeep/ReelSpeedButton/UltraRareReel
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/RodShopKeep/ReelSpeedButton/UltraRareReel
+  Guid:
+    Data1: -549309190
+    Data2: 1156636881
+    Data3: 2137702273
+    Data4: -1087989002
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 8121695313619803097}
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -1266,6 +1522,34 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-7023759917397825997
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/ItemLines/OldBoot/OldBoot
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/ItemLines/OldBoot/OldBoot
+  Guid:
+    Data1: 1682681175
+    Data2: 1119515301
+    Data3: 1949820588
+    Data4: -2038157336
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 7683377483847846345}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-6983668414643402333
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1446,6 +1730,34 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-6439477810888016956
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/Shore/BaitShop
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/Shore/BaitShop
+  Guid:
+    Data1: 919756514
+    Data2: 1150950796
+    Data3: -390599282
+    Data4: -730567558
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -397496363053366966}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-6403396111514787917
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1518,6 +1830,30 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-6075944512850082040
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Net/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &-6055372571089468247
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1543,6 +1879,34 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: 6057908394795336268}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-6045691834616759293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Narrator/Inventions/Magnet
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Narrator/Inventions/Magnet
+  Guid:
+    Data1: -1553305354
+    Data2: 1095633848
+    Data3: 123240117
+    Data4: 849159388
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -549608230314899452}
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -1622,6 +1986,58 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-5897470132854499413
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/RodShopKeep/FailSpeedButton/UltraRareLine
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/RodShopKeep/FailSpeedButton/UltraRareLine
+  Guid:
+    Data1: 1967484780
+    Data2: 1210059963
+    Data3: -311532613
+    Data4: -777204080
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -3180436593765057936}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-5874923734289975875
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/SuperRarePole/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &-5831091729872910710
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1650,6 +2066,54 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-5818007791599777993
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Fly Lamp/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-5814926245476929310
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Swamp/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &-5790510822532271198
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1731,6 +2195,62 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: -2241554385100327487}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-5645301666439341517
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/ItemLines/Driftwood/Driftwood
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/ItemLines/Driftwood/Driftwood
+  Guid:
+    Data1: 352419089
+    Data2: 1179557861
+    Data3: 1408178834
+    Data4: -1433374669
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 4327140619320757689}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-5620141335016437015
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/RodShopKeep/FailSpeedButton/RareLine
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/RodShopKeep/FailSpeedButton/RareLine
+  Guid:
+    Data1: -414414361
+    Data2: 1191249149
+    Data3: 1631982236
+    Data4: -2129732055
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 1229624363766292710}
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -1834,6 +2354,34 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-5490937949416118239
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Narrator/Inventions/Radio
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Narrator/Inventions/Radio
+  Guid:
+    Data1: 1497807530
+    Data2: 1091929594
+    Data3: 821632896
+    Data4: 2126157554
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 6828651272924925967}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-5475409130751086427
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1913,6 +2461,34 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-5264597006025919836
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Narrator/Misc/Made By Combining
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Narrator/Misc/Made By Combining
+  Guid:
+    Data1: -1877384326
+    Data2: 1338466824
+    Data3: -353683053
+    Data4: 272576660
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 917789767051126319}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-5261652392538392776
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1924,6 +2500,54 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
   m_Name: parameter:/Play/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-5132926074700292368
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/RustyCoinQuip/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-5096829223393787561
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/LavaPool/ControlScheme
   m_EditorClassIdentifier: 
   Name: ControlScheme
   StudioPath: 
@@ -1980,10 +2604,10 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/VoiceLines.bank
   Name: VoiceLines
   StudioPath: bank:/VoiceLines
-  lastModified: 639262894562675214
+  lastModified: 639309618448578621
   FileSizes:
   - Name: Desktop
-    Value: 10211808
+    Value: 10642560
   Exists: 1
 --- !u!114 &-5034779681356348180
 MonoBehaviour:
@@ -2024,6 +2648,30 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
   m_Name: parameter:/MussleBait/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-4872408185222138651
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/ScrapMetal/ControlScheme
   m_EditorClassIdentifier: 
   Name: ControlScheme
   StudioPath: 
@@ -2169,6 +2817,30 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-4619917766770706911
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/GlassBottle/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &-4600315681716286121
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2249,6 +2921,30 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-4434192794514315338
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/NoBait/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &-4390583036167678898
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2298,6 +2994,34 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: -1738209373417803381}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-4295309155994935077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/RodShopKeep/StrafeSpeedButton/UltraRarePole
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/RodShopKeep/StrafeSpeedButton/UltraRarePole
+  Guid:
+    Data1: 2084491217
+    Data2: 1110909358
+    Data3: -1430540107
+    Data4: -2145597255
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -7905696443348066615}
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -2401,6 +3125,34 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-4007956368082609576
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Narrator/Misc/SelectInputDevice
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Narrator/Misc/SelectInputDevice
+  Guid:
+    Data1: 913936623
+    Data2: 1262556276
+    Data3: -1669348214
+    Data4: 1488632184
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 3153372624547424988}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-3826926481296845232
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2412,6 +3164,30 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
   m_Name: parameter:/WormBait/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-3821731371886172875
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Music Box/ControlScheme
   m_EditorClassIdentifier: 
   Name: ControlScheme
   StudioPath: 
@@ -2760,6 +3536,30 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-3180436593765057936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/UltraRareLine/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &-3158858110578893894
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2808,6 +3608,34 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-3043611420819538394
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/ItemLines/RustyCoin/RustyCoinQuip
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/ItemLines/RustyCoin/RustyCoinQuip
+  Guid:
+    Data1: -605272160
+    Data2: 1073935202
+    Data3: 1395039917
+    Data4: -1904734183
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -5132926074700292368}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-2972146613883399057
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3024,6 +3852,86 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-2582677626721820935
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/RustyCoin/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-2575001859806433149
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Narrator/Inventions/Fly Lamp
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Narrator/Inventions/Fly Lamp
+  Guid:
+    Data1: -417905870
+    Data2: 1269667552
+    Data3: -20508265
+    Data4: -1074684518
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -5818007791599777993}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-2564631902870158539
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Narrator/Inventions/Net
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Narrator/Inventions/Net
+  Guid:
+    Data1: 1062134700
+    Data2: 1107021203
+    Data3: -8656452
+    Data4: 529285342
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -6075944512850082040}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-2533175235737458011
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3186,6 +4094,34 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-2329382227010210527
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/ItemLines/RustyCoin/RustyCoin
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/ItemLines/RustyCoin/RustyCoin
+  Guid:
+    Data1: -1076770070
+    Data2: 1290433794
+    Data3: -1066931575
+    Data4: -2118030865
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -2582677626721820935}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-2291274783857119819
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3334,6 +4270,34 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-1891825171624629987
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/RodShopKeep/ReelSpeedButton/SuperRareReel
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/RodShopKeep/ReelSpeedButton/SuperRareReel
+  Guid:
+    Data1: -306170996
+    Data2: 1286228940
+    Data3: 601897388
+    Data4: -566299567
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 5037015099998812880}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-1861290488298975260
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3829,6 +4793,30 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-1080786330524361659
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/RodShop/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &-1066184821120157283
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4168,6 +5156,34 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-662206868037456385
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/Shore/LocationMenu/NoBait
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/Shore/LocationMenu/NoBait
+  Guid:
+    Data1: 378155797
+    Data2: 1212993941
+    Data3: -1246576743
+    Data4: -1853543904
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -4434192794514315338}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-657008462517689269
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4244,6 +5260,30 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-549608230314899452
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Magnet/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &-531746314248430620
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4272,6 +5312,34 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-515593553797401816
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/Shore/LocationMenu/Swamp
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/Shore/LocationMenu/Swamp
+  Guid:
+    Data1: 267697200
+    Data2: 1329875993
+    Data3: 1664156077
+    Data4: -1561163478
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -5814926245476929310}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-472200689141478576
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4297,6 +5365,58 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: 4224167395826682856}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-397496363053366966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/BaitShop/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-389073782731105088
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/Shore/Ichtyologists
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/Shore/Ichtyologists
+  Guid:
+    Data1: 909429810
+    Data2: 1180878836
+    Data3: -806437457
+    Data4: -195252904
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 5532627693619548301}
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -4459,6 +5579,30 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-35444628366303728
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/ChooseLocation/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &-26633185937734893
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4498,10 +5642,10 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639230894933556824
+  lastModified: 639309618430669269
   FileSizes:
   - Name: Desktop
-    Value: 10016
+    Value: 11914
   Exists: 1
 --- !u!114 &11400000
 MonoBehaviour:
@@ -4700,12 +5844,51 @@ MonoBehaviour:
   - {fileID: 609317795118825622}
   - {fileID: 206067507319020053}
   - {fileID: 1717180810957647530}
+  - {fileID: 412200224105355268}
+  - {fileID: 2739973212670448880}
+  - {fileID: -5645301666439341517}
+  - {fileID: -662206868037456385}
+  - {fileID: -515593553797401816}
+  - {fileID: -2575001859806433149}
+  - {fileID: -389073782731105088}
+  - {fileID: 3707634942691242420}
+  - {fileID: 9089396844741866169}
+  - {fileID: 7848260235130410930}
+  - {fileID: -8031029595614168385}
+  - {fileID: -7023759917397825997}
+  - {fileID: -8252893316412345934}
+  - {fileID: -5897470132854499413}
+  - {fileID: -5264597006025919836}
+  - {fileID: 336753436476490176}
+  - {fileID: 3931582691810457684}
+  - {fileID: -1891825171624629987}
+  - {fileID: 1108652245398342770}
+  - {fileID: 5498938265023081182}
+  - {fileID: -3043611420819538394}
+  - {fileID: -5490937949416118239}
+  - {fileID: -2564631902870158539}
+  - {fileID: 2231675740388647607}
+  - {fileID: 1897565872723414813}
+  - {fileID: -4295309155994935077}
+  - {fileID: 3886787408158759377}
+  - {fileID: 8400819724915397628}
+  - {fileID: -6439477810888016956}
+  - {fileID: 8286266685830912665}
+  - {fileID: 1635136622355481897}
+  - {fileID: -5620141335016437015}
+  - {fileID: 5952067523014366438}
+  - {fileID: -2329382227010210527}
+  - {fileID: 4874343062643142394}
+  - {fileID: -4007956368082609576}
+  - {fileID: -8426244519186162848}
+  - {fileID: -6045691834616759293}
+  - {fileID: -7698326109547143734}
   EditorParameters: []
   MasterBanks:
   - {fileID: -8336243381620619756}
   StringsBanks:
   - {fileID: -22356323966235799}
-  cacheTime: 639262894562675214
+  cacheTime: 639309618448578621
   cacheVersion: 131624
 --- !u!114 &47144095598194049
 MonoBehaviour:
@@ -4762,6 +5945,30 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 46357
+--- !u!114 &160815653102156167
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/ScrapMetalQuip/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &172927291212246376
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4902,6 +6109,58 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &320205254087485266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/BackToVillage/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &336753436476490176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Narrator/Inventions/Scarecrow
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Narrator/Inventions/Scarecrow
+  Guid:
+    Data1: -912583556
+    Data2: 1088473977
+    Data3: 1816412824
+    Data4: -812479257
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 3904367349383943178}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &374248262977246271
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4926,6 +6185,34 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &412200224105355268
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/Shore/LocationMenu/LavaPool
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/Shore/LocationMenu/LavaPool
+  Guid:
+    Data1: -512474354
+    Data2: 1306027560
+    Data3: -1706427478
+    Data4: 1366399092
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -5096829223393787561}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &425033468283210539
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5242,6 +6529,54 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &902265535617284250
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Inventors/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &917789767051126319
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Made By Combining/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &941623712222553563
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5294,6 +6629,58 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &1108652245398342770
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/RodShopKeep/StrafeSpeedButton/RarePole
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/RodShopKeep/StrafeSpeedButton/RarePole
+  Guid:
+    Data1: -1513220456
+    Data2: 1131282481
+    Data3: 1873855873
+    Data4: -2019000131
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -8193006733787724794}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &1229624363766292710
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/RareLine/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &1236204275233580237
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5643,6 +7030,34 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &1635136622355481897
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/Shore/LocationMenu/River
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/Shore/LocationMenu/River
+  Guid:
+    Data1: 1591039207
+    Data2: 1256972668
+    Data3: 110549130
+    Data4: 1698631621
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -8401769046927989499}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &1644836801806987414
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5772,6 +7187,34 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: -7835535708474428995}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &1897565872723414813
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/RodShopKeep/FailSpeedButton/SuperRareLine
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/RodShopKeep/FailSpeedButton/SuperRareLine
+  Guid:
+    Data1: -563244601
+    Data2: 1308546325
+    Data3: 386527928
+    Data4: 1721306589
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -8225991243478543679}
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -5957,6 +7400,34 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 142624
+--- !u!114 &2231675740388647607
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/ItemLines/ScrapMetal/ScrapMetal
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/ItemLines/ScrapMetal/ScrapMetal
+  Guid:
+    Data1: -1507515716
+    Data2: 1295299184
+    Data3: 940973188
+    Data4: -1880963776
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -4872408185222138651}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &2283336081361828336
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6169,6 +7640,34 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &2739973212670448880
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/ItemLines/ScrapMetal/ScrapMetalQuip
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/ItemLines/ScrapMetal/ScrapMetalQuip
+  Guid:
+    Data1: -870874098
+    Data2: 1312753875
+    Data3: -1418371912
+    Data4: 376693318
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 160815653102156167}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &2816547995461068677
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6344,6 +7843,30 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
   m_Name: parameter:/PikeCatchLine1/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &3153372624547424988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/SelectInputDevice/ControlScheme
   m_EditorClassIdentifier: 
   Name: ControlScheme
   StudioPath: 
@@ -6535,6 +8058,34 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &3707634942691242420
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Narrator/Inventions/Music Box
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Narrator/Inventions/Music Box
+  Guid:
+    Data1: -1603079113
+    Data2: 1332902964
+    Data3: 401909653
+    Data4: -92696743
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -3821731371886172875}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &3805638403318828922
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6589,6 +8140,58 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &3886787408158759377
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/Shore/LocationMenu/ChooseLocation
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/Shore/LocationMenu/ChooseLocation
+  Guid:
+    Data1: 1438630613
+    Data2: 1153078846
+    Data3: -1544099939
+    Data4: -922356416
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -35444628366303728}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &3904367349383943178
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Scarecrow/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &3923960978056999626
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6613,6 +8216,34 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &3931582691810457684
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/Shore/RodShop
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/Shore/RodShop
+  Guid:
+    Data1: -1169909378
+    Data2: 1312088110
+    Data3: -1751426640
+    Data4: -146649878
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -1080786330524361659}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &3956899273358164075
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6821,6 +8452,30 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &4327140619320757689
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Driftwood/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &4357886074938166316
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7004,6 +8659,30 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &4780285372509431567
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Sea/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &4811883926885924236
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7028,6 +8707,34 @@ MonoBehaviour:
   Is3D: 0
   IsOneShot: 1
   Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &4874343062643142394
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/ItemLines/OldBoot/OldBootQuip
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/ItemLines/OldBoot/OldBootQuip
+  Guid:
+    Data1: -1684915732
+    Data2: 1223275000
+    Data3: 1008671399
+    Data4: 1927470532
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 6108315219794613329}
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -7114,6 +8821,30 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &5005508351685294885
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/RareReel/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &5023413810515399923
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7125,6 +8856,30 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
   m_Name: parameter:/StoneloachQuip/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &5037015099998812880
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/SuperRareReel/ControlScheme
   m_EditorClassIdentifier: 
   Name: ControlScheme
   StudioPath: 
@@ -7193,6 +8948,30 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 96253
+--- !u!114 &5285444885610194644
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/GlassBottleQuip/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &5434096823703381333
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7232,6 +9011,58 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
   m_Name: parameter:/Quit/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &5498938265023081182
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/RodShopKeep/StrafeSpeedButton/SuperRarePole
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/RodShopKeep/StrafeSpeedButton/SuperRarePole
+  Guid:
+    Data1: -2005974631
+    Data2: 1286334201
+    Data3: -1124633692
+    Data4: 1377771854
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -5874923734289975875}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &5532627693619548301
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Ichtyologists/ControlScheme
   m_EditorClassIdentifier: 
   Name: ControlScheme
   StudioPath: 
@@ -7393,6 +9224,34 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &5952067523014366438
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/Shore/LocationMenu/Sea
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/Shore/LocationMenu/Sea
+  Guid:
+    Data1: -1356070422
+    Data2: 1317986029
+    Data3: -1052763715
+    Data4: -474848093
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 4780285372509431567}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &5983889578850321185
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7524,6 +9383,30 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &6108315219794613329
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/OldBootQuip/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &6273061367520152117
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7843,6 +9726,30 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &6828651272924925967
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Radio/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &6830337699098981405
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8106,6 +10013,30 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &7683377483847846345
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/OldBoot/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &7819327871318180015
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8131,6 +10062,34 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: 1647893734212284796}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &7848260235130410930
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/Shore/Inventors
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/Shore/Inventors
+  Guid:
+    Data1: 222754883
+    Data2: 1333769921
+    Data3: 987472048
+    Data4: 1501017170
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 902265535617284250}
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -8161,6 +10120,58 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 13949
+--- !u!114 &8121695313619803097
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/UltraRareReel/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &8286266685830912665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/RodShopKeep/ReelSpeedButton/RareReel
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/RodShopKeep/ReelSpeedButton/RareReel
+  Guid:
+    Data1: -448664093
+    Data2: 1158116326
+    Data3: 211156139
+    Data4: -1807527008
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 5005508351685294885}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &8305712552680170435
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8317,6 +10328,34 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &8400819724915397628
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/Shore/LocationMenu/BackToVillage
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/Shore/LocationMenu/BackToVillage
+  Guid:
+    Data1: 2129405400
+    Data2: 1136124125
+    Data3: -2144322882
+    Data4: -155201378
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 320205254087485266}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &8486993576646698309
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8646,6 +10685,34 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: -1780195262394939516}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &9089396844741866169
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/ItemLines/Driftwood/DriftwoodQuip
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/ItemLines/Driftwood/DriftwoodQuip
+  Guid:
+    Data1: -1601896384
+    Data2: 1169587027
+    Data3: -1974729320
+    Data4: -545327825
+  Banks:
+  - {fileID: -5037766642806504688}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -8179928229800035055}
   MinDistance: 1
   MaxDistance: 20
   Length: 0

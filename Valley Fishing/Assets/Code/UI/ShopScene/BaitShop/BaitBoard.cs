@@ -15,7 +15,7 @@ public class BaitBoard : ItemDataButtonGenerator {
 	#region Properties
 
 	public bool Initialized { get; set; }
-	[field: SerializeField] public int[] BaitQuantities;
+	//[field: SerializeField] public int[] BaitQuantities;
 
     #endregion
 
