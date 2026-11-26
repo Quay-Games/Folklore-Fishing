@@ -19,7 +19,9 @@ public class BaitDatas : ScriptableObject {
 
 	[System.Serializable]
 	public class BaitData : BaseItemData {
-		public FishSpawnChance[] FishSpawnChances;
+		public EventReference BaitIdleEventt;
+		public EventReference BaitAttatchEvent;
+		public FishSpawnChance[] FishSpawnChances;		
 	}
 
 	public BaitData[] Datas;

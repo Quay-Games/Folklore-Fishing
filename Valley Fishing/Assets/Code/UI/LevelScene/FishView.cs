@@ -12,8 +12,10 @@ public class FishView : MonoBehaviour {
 	#region Serialized Fields
 
 	[SerializeField] private Image fishImage;
+	[SerializeField] private GameObject star;
 	[SerializeField] private TMP_Text fishText;
 	[SerializeField]private string[] fishCaughtTexts;
+	[SerializeField] private float writeSpeed;
 
 	#endregion
 
@@ -46,9 +48,11 @@ public class FishView : MonoBehaviour {
 	public void EnableFishUI(bool enable) {
 		fishImage.sprite = GameManager.Instance.CurrentFish.FishData.ItemImage;
 		fishImage.gameObject.SetActive(enable);
+		star.SetActive(enable);
 		int randomCaughtTextIndex = Random.Range(0, fishCaughtTexts.Length);
 		fishText.text = fishCaughtTexts[randomCaughtTextIndex] + " " + GameManager.Instance.CurrentFish.FishData.ItemName + "!";
 		fishText.gameObject.SetActive(enable);
+		StartCoroutine(WriteText());		
 		if (enable) {
 			PlayCorrectFishCatchSFX();
 			AudioManager.Instance.PlayVoiceOver(GameManager.Instance.CurrentFish.FishData.fishCatchAudio);
@@ -105,6 +109,17 @@ public class FishView : MonoBehaviour {
                 break;
         }
     }
+
+	private IEnumerator WriteText() {
+		string text = fishText.text;
+		fishText.text = "";
+		string currentText = "";
+		for (int i = 0; i < text.ToCharArray().Length; i++) {
+			currentText += text.ToCharArray()[i];
+			yield return new WaitForSeconds(writeSpeed);
+			fishText.text = currentText;
+		}
+	}
 
 	#endregion
 

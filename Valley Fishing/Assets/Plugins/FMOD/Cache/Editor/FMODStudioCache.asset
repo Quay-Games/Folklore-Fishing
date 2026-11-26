@@ -315,6 +315,33 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-8629823974043755427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/BaitSFX/BaitAttatch/Leech Attach
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/BaitSFX/BaitAttatch/Leech Attach
+  Guid:
+    Data1: 317461095
+    Data2: 1107634609
+    Data3: -1650043261
+    Data4: -917599921
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-8555995720599795677
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -566,6 +593,33 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-7834619059118384389
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/BaitSFX/BaitAttatch/Crank Attach
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/BaitSFX/BaitAttatch/Crank Attach
+  Guid:
+    Data1: -1658926635
+    Data2: 1296883073
+    Data3: -143576957
+    Data4: -1249681519
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-7721238649285532496
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1170,7 +1224,7 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639297528430393388
+  lastModified: 639309759526081590
   FileSizes:
   - Name: Desktop
     Value: 1340
@@ -1753,6 +1807,33 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-5646331410386003829
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/BaitSFX/BaitAttatch/Worm Attach
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/BaitSFX/BaitAttatch/Worm Attach
+  Guid:
+    Data1: -1631767121
+    Data2: 1257645929
+    Data3: 1034785169
+    Data4: 1988389102
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-5549968742313887801
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3247,11 +3328,38 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/SFX.bank
   Name: SFX
   StudioPath: bank:/SFX
-  lastModified: 639251144408169654
+  lastModified: 639309767766814552
   FileSizes:
   - Name: Desktop
-    Value: 2521408
+    Value: 2641568
   Exists: 1
+--- !u!114 &-2950855273389622076
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/BaitSFX/BaitBoxUnlatch
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/BaitSFX/BaitBoxUnlatch
+  Guid:
+    Data1: 444266264
+    Data2: 1298998279
+    Data3: -1468737864
+    Data4: -939201927
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-2861369043574654552
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3870,6 +3978,33 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: 4573366953700810073}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-2058470205976856170
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/BaitSFX/BaitAttatch/Cricket Attach
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/BaitSFX/BaitAttatch/Cricket Attach
+  Guid:
+    Data1: -1870769130
+    Data2: 1247952028
+    Data3: -1498451316
+    Data4: 1623143381
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -5057,7 +5192,6 @@ MonoBehaviour:
   - {fileID: 3819229753728521633}
   - {fileID: -7625855485334395520}
   - {fileID: -1421253838357031434}
-  - {fileID: 2022766672711591513}
   - {fileID: -4531065550590793644}
   - {fileID: -5415853520447202995}
   - {fileID: -2658403326731025985}
@@ -5270,12 +5404,18 @@ MonoBehaviour:
   - {fileID: -6244283839273185878}
   - {fileID: -1730075301215306509}
   - {fileID: 304966837481436152}
+  - {fileID: -2058470205976856170}
+  - {fileID: 4689256233742059656}
+  - {fileID: -8629823974043755427}
+  - {fileID: -5646331410386003829}
+  - {fileID: -7834619059118384389}
+  - {fileID: -2950855273389622076}
   EditorParameters: []
   MasterBanks:
   - {fileID: -6716361391410530883}
   StringsBanks:
   - {fileID: 7888339581714095944}
-  cacheTime: 639297528434927342
+  cacheTime: 639309767766814552
   cacheVersion: 131624
 --- !u!114 &31227456887572434
 MonoBehaviour:
@@ -6557,33 +6697,6 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: 196996033232988186}
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
---- !u!114 &2022766672711591513
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/BaitSFX/BaitBoxOpen
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/BaitSFX/BaitBoxOpen
-  Guid:
-    Data1: 444266264
-    Data2: 1298998279
-    Data3: -1468737864
-    Data4: -939201927
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -8144,6 +8257,33 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: -4772594219757823025}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &4689256233742059656
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/BaitSFX/BaitAttatch/Mussel Attach
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/BaitSFX/BaitAttatch/Mussel Attach
+  Guid:
+    Data1: 2074202684
+    Data2: 1160008045
+    Data3: 1364622480
+    Data4: 350636604
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -9968,10 +10108,10 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639297528430423308
+  lastModified: 639309759526111535
   FileSizes:
   - Name: Desktop
-    Value: 11914
+    Value: 12176
   Exists: 1
 --- !u!114 &7911918505699605081
 MonoBehaviour:
