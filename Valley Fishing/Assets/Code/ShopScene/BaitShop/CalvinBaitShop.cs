@@ -41,7 +41,14 @@ public class CalvinBaitShop : Shop {
     {
 		base.Start();
 		ShopStock = ProgressionManager.Instance.GetCurrentBaitShopStock();
-		fishBoardButton.SelectAction += FishBoardSelected;
+        var baitCatalog = InventoryManager.Instance.BaitDatas.Datas;
+
+        for (int i = 0; i < ShopStock.Inventory.Count; i++)
+        {
+            ShopStock.Inventory[i].OwnedItemData = baitCatalog[i];
+        }
+
+        fishBoardButton.SelectAction += FishBoardSelected;
 		fishBasketButton.SelectAction += FishBasketSelected;
 		baitBoardButton.SelectAction += BaitBoardSelected;
 		leaveShopButton.SelectAction += LeaveShopSelected;
@@ -125,7 +132,7 @@ public class CalvinBaitShop : Shop {
 	}
 
 	public virtual void BuyBait(int baitIndex, int sellQuantity) {
-		if (ShopStock.ShopStock[baitIndex].quantity == 0) {
+		if (ShopStock.Inventory[baitIndex].quantity == 0) {
 			AudioManager.Instance.PlayOneShot(FMODManager.Instance.ClickError);
 			return;
 		}
@@ -135,7 +142,7 @@ public class CalvinBaitShop : Shop {
 		}
 		GameManager.Instance.Money -= InventoryManager.Instance.BaitDatas.Datas[baitIndex].ItemSellPrice * sellQuantity;
 		InventoryManager.Instance.OwnedBaitTypeDatas[baitIndex].quantity += sellQuantity;
-		ShopStock.ShopStock[baitIndex].quantity -= sellQuantity;
+		ShopStock.Inventory[baitIndex].quantity -= sellQuantity;
 		AudioManager.Instance.PlayOneShot(FMODManager.Instance.MoneyEarnt);
 		List<EventReference> voiceOverChain = new List<EventReference>();
 		voiceOverChain.Add(FMODManager.Instance.BaitShopBoughtBait);

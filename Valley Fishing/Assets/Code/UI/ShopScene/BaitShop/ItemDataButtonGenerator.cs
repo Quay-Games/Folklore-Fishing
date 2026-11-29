@@ -47,8 +47,9 @@ public abstract class ItemDataButtonGenerator : GameUIItem
 
     #region Mono Behaviours
 
-    public void OnEnable()
+    public new void OnEnable()
     {
+		base.OnEnable();
         List<OwnedItemTypeData> chosenList;
 		UIType buttonType;
         switch(listUsed)
@@ -61,7 +62,7 @@ public abstract class ItemDataButtonGenerator : GameUIItem
 				//this if statement is actually an important distinction
 				if (GameManager.Instance.ShopController != null) {
 					//this is the list of the bait shop's bait, and is used in the shop
-					chosenList = GameManager.Instance.ShopController.BaitShop.ShopStock.ShopStock;
+					chosenList = GameManager.Instance.ShopController.BaitShop.ShopStock.Inventory;
                     buttonType = UIType.BaitshopBait;
                 }
                 else {

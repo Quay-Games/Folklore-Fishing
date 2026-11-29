@@ -31,15 +31,15 @@ public class BaitBoardButton : ButtonVoiceOverComponent {
             voiceoverChain.Add(FMODManager.Instance.GetNumber(baitValue)[i]);
         }
         voiceoverChain.Add(FMODManager.Instance.Gold);
-        if (GameManager.Instance.ShopController.BaitShop.ShopStock.ShopStock[baitIndex].quantity == 0)
+        if (GameManager.Instance.ShopController.BaitShop.ShopStock.Inventory[baitIndex].quantity == 0)
         {
             voiceoverChain.Add(FMODManager.Instance.SoldOut);
             AudioManager.Instance.PlayVoiceOverChain(voiceoverChain);
             return;
         }
-        for (int i = 0; i < FMODManager.Instance.GetNumber(GameManager.Instance.ShopController.BaitShop.ShopStock.ShopStock[baitIndex].quantity).Count; i++)
+        for (int i = 0; i < FMODManager.Instance.GetNumber(GameManager.Instance.ShopController.BaitShop.ShopStock.Inventory[baitIndex].quantity).Count; i++)
         {
-            voiceoverChain.Add(FMODManager.Instance.GetNumber(GameManager.Instance.ShopController.BaitShop.ShopStock.ShopStock[baitIndex].quantity)[i]);
+            voiceoverChain.Add(FMODManager.Instance.GetNumber(GameManager.Instance.ShopController.BaitShop.ShopStock.Inventory[baitIndex].quantity)[i]);
         }
         voiceoverChain.Add(FMODManager.Instance.Left);
         AudioManager.Instance.PlayVoiceOverChain(voiceoverChain);

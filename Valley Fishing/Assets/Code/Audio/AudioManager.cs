@@ -38,6 +38,8 @@ public class AudioManager : Singleton<AudioManager>
 		} }
 	FMOD.Studio.Bus gameplayBus;
 
+	public Func<EventReference,bool> PlayLineInstead;
+
 	#endregion
 
 
@@ -93,6 +95,10 @@ public class AudioManager : Singleton<AudioManager>
 	}
 
 	public void PlayVoiceOver(EventReference voiceLineReference) {
+		if(PlayLineInstead != null && PlayLineInstead(voiceLineReference))
+		{
+			return;
+		}
 		if (!this.InVoiceOverChain) {
 			List<EventReference> voicelines = new List<EventReference>();
 			voicelines.Add(voiceLineReference);
@@ -306,6 +312,8 @@ public class AudioManager : Singleton<AudioManager>
 			} else {
 				if (!this.Paused) {
 					this.InVoiceOverChain = false;
+					this.VoiceLineInProgress = false;
+
 					this.OnVoiceLineOver?.Invoke(false);
 				}
 			}

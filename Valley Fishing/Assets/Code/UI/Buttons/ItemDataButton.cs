@@ -83,17 +83,17 @@ public class ItemDataButton : ButtonVoiceOverComponent
         {
 			if (GameManager.Instance.ShopController != null) {
 				int itemIndex = Array.IndexOf(InventoryManager.Instance.BaitDatas.Datas, this.ItemData.OwnedItemData);
-				int baitQuantity = GameManager.Instance.ShopController.BaitShop.ShopStock.ShopStock[itemIndex].quantity;
+				int baitQuantity = GameManager.Instance.ShopController.BaitShop.ShopStock.Inventory[itemIndex].quantity;
 				int itemValue = InventoryManager.Instance.OwnedBaitTypeDatas[itemIndex].OwnedItemData.ItemSellPrice * baitQuantity;
 				voiceoverChain.Add(this.ItemData.OwnedItemData.ItemNameEvent);
 				voiceoverChain.AddRange(FMODManager.Instance.GetNumber(itemValue));
 				voiceoverChain.Add(FMODManager.Instance.Gold);
-				if (GameManager.Instance.ShopController.BaitShop.ShopStock.ShopStock[itemIndex].quantity == 0) {
+				if (GameManager.Instance.ShopController.BaitShop.ShopStock.Inventory[itemIndex].quantity == 0) {
 					voiceoverChain.Add(FMODManager.Instance.SoldOut);
 					AudioManager.Instance.PlayVoiceOverChain(voiceoverChain);
 					return;
 				}
-				voiceoverChain.AddRange(FMODManager.Instance.GetNumber(GameManager.Instance.ShopController.BaitShop.ShopStock.ShopStock[itemIndex].quantity));
+				voiceoverChain.AddRange(FMODManager.Instance.GetNumber(GameManager.Instance.ShopController.BaitShop.ShopStock.Inventory[itemIndex].quantity));
 				voiceoverChain.Add(FMODManager.Instance.Left);
 			}
 			else {
@@ -131,7 +131,7 @@ public class ItemDataButton : ButtonVoiceOverComponent
 		if (this.ItemData.OwnedItemData is BaitDatas.BaitData) {
 			if (GameManager.Instance.ShopController != null) {
 				int baitIndex = System.Array.IndexOf(InventoryManager.Instance.BaitDatas.Datas, this.ItemData.OwnedItemData);
-				int baitQuantity = GameManager.Instance.ShopController.BaitShop.ShopStock.ShopStock[baitIndex].quantity;
+				int baitQuantity = GameManager.Instance.ShopController.BaitShop.ShopStock.Inventory[baitIndex].quantity;
 				GameManager.Instance.ShopController.BaitShop.BuyBait(baitIndex, baitQuantity);
 			}
 			else {

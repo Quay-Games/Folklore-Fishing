@@ -18,7 +18,9 @@ public class FishBoard : ItemDataButtonGenerator
 	public bool Initialized { get; set; }
     public override UIType ButtonType { get => UIType.BaitshopFishBoard; set => throw new System.NotImplementedException(); }
 
-    #endregion
+	#endregion
+
+	private int indexOfFirstEnabledGO = -1;
 
 
     #region Mono Behaviours
@@ -47,11 +49,22 @@ public class FishBoard : ItemDataButtonGenerator
 			}
 		} else {
 			AudioManager.Instance.SetMusicParameter("FishBoardVolume", 0);
-			for (int i = 0; i < baitshopComponents.Length; i++) {
-				baitshopComponents[i].SetActive(true);
-			}
-			GameManager.Instance.EventSystem.SetSelectedGameObject(baitshopComponents[0]);
-			this.Initialized = false;
+            indexOfFirstEnabledGO = -1;
+            for (int i = 0; i < baitshopComponents.Length; i++) {
+				if (!baitshopComponents[i].GetComponent<GameUIItem>().disabledFromNodeGraph)
+				{
+					if(indexOfFirstEnabledGO == -1)
+					{
+						indexOfFirstEnabledGO = i;
+					}
+                    baitshopComponents[i].SetActive(true);
+                }
+            }
+			if(indexOfFirstEnabledGO != -1)
+			{
+                GameManager.Instance.EventSystem.SetSelectedGameObject(baitshopComponents[indexOfFirstEnabledGO]);
+            }
+            this.Initialized = false;
 			fishBoardObject.SetActive(false);
 		}
 		AudioManager.Instance.PlayOneShot(FMODManager.Instance.BaitBoardOpenClose);

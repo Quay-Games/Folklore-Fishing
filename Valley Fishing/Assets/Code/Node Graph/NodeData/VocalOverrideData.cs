@@ -47,11 +47,13 @@ public class VocalOverrideData : BaseData
 
             AudioManager.Instance.OnVoiceLineOver += OnLineFinished;
             AudioManager.Instance.PlayVoiceOver(VoiceEvent.Value);
-            while(!lineFinished && !ProgressGraph.Value)
+            if(!ProgressGraph.Value)
             {
-                yield return null;
+                while (!lineFinished)
+                {
+                    yield return null;
+                }
             }
-
             AudioManager.Instance.OnVoiceLineOver -= OnLineFinished;
         }
         finally

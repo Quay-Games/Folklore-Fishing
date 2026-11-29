@@ -10,6 +10,6 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4746ab8cedd68ba47b4852ab2d30514a, type: 3}
-  m_Name: Go To Menu
+  m_Name: Progress Tutorial
   m_EditorClassIdentifier: 
   scene: 1

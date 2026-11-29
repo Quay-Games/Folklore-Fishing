@@ -10,7 +10,7 @@ public class BaitShopStockDrawer : PropertyDrawer
 
     public override VisualElement CreatePropertyGUI(SerializedProperty property)
     {
-        var list = property.FindPropertyRelative(nameof(BaitShopStock.ShopStock));
+        var list = property.FindPropertyRelative(nameof(BaitShopStock.Inventory));
         var field = new PropertyField(list, property.displayName);
         var targets = property.serializedObject.targetObjects;
         var path = property.propertyPath;
@@ -31,7 +31,7 @@ public class BaitShopStockDrawer : PropertyDrawer
 
                 using var serialized = new SerializedObject(target);
                 var stock = serialized.FindProperty(path);
-                var entries = stock?.FindPropertyRelative(nameof(BaitShopStock.ShopStock));
+                var entries = stock?.FindPropertyRelative(nameof(BaitShopStock.Inventory));
                 if (entries == null || entries.arraySize > 0)
                     continue;
 
@@ -39,7 +39,7 @@ public class BaitShopStockDrawer : PropertyDrawer
                 foreach (var bait in catalog.Datas)
                 {
                     if (bait != null)
-                        defaults.ShopStock.Add(new OwnedItemTypeData(0, bait));
+                        defaults.Inventory.Add(new OwnedItemTypeData(0, bait));
                 }
 
                 stock.boxedValue = defaults;

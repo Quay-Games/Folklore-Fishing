@@ -13,4 +13,5 @@ MonoBehaviour:
   m_Name: Empty Fish Inventory
   m_EditorClassIdentifier: 
   chosenInventory: 0
+  greaterThanOrLessThan: 1
   inventorySize: 0

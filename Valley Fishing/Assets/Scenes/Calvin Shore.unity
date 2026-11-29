@@ -2241,6 +2241,7 @@ MonoBehaviour:
     ReelSpeed: 0
   <SelectionManuallySet>k__BackingField: 0
   <ReelLevel>k__BackingField: 0
+  skipAllowed: 1
 --- !u!114 &1709173823
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3145,6 +3146,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b64e1ecfa4b8dc4fae5c109382afdc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  disabledFromNodeGraph: 0
   buttonType: 0
   HoverButtonSoundEventReference:
     Guid:
@@ -4115,6 +4117,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b64e1ecfa4b8dc4fae5c109382afdc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  disabledFromNodeGraph: 0
   buttonType: 18
   HoverButtonSoundEventReference:
     Guid:
@@ -4180,6 +4183,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b64e1ecfa4b8dc4fae5c109382afdc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  disabledFromNodeGraph: 0
   buttonType: 20
   HoverButtonSoundEventReference:
     Guid:
@@ -4230,6 +4234,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b64e1ecfa4b8dc4fae5c109382afdc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  disabledFromNodeGraph: 0
   buttonType: 19
   HoverButtonSoundEventReference:
     Guid:
@@ -5034,6 +5039,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1207674997514291951, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -23.874878
+      objectReference: {fileID: 0}
     - target: {fileID: 1520943541242630875, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
       propertyPath: listUsed
       value: 1
@@ -5087,8 +5096,164 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 436117398}
     - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.size
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
       propertyPath: <BaitQuantities>k__BackingField.Array.size
       value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[0].OwnedItemData.ItemName
+      value: Worm Bait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[1].OwnedItemData.ItemName
+      value: Cricket Bait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[2].OwnedItemData.ItemName
+      value: Leech Bait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[3].OwnedItemData.ItemName
+      value: Mussle Bait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[4].OwnedItemData.ItemName
+      value: Crank Bait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[0].OwnedItemData.ItemImage
+      value: 
+      objectReference: {fileID: 21300000, guid: 173b29e031601f646b14bed1ac5b6b20, type: 3}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[1].OwnedItemData.ItemImage
+      value: 
+      objectReference: {fileID: 21300000, guid: 740693aaf7561694eb4134fa998e79c4, type: 3}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[2].OwnedItemData.ItemImage
+      value: 
+      objectReference: {fileID: 21300000, guid: 5f948334cba15c94c8ba124439b3d17e, type: 3}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[3].OwnedItemData.ItemImage
+      value: 
+      objectReference: {fileID: 21300000, guid: 141bde58788d23d4ea9f13409c8ce67d, type: 3}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[4].OwnedItemData.ItemImage
+      value: 
+      objectReference: {fileID: 21300000, guid: 0465b08ee75ac1a41a484479919dfebe, type: 3}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[1].OwnedItemData.ItemSellPrice
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[2].OwnedItemData.ItemSellPrice
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[3].OwnedItemData.ItemSellPrice
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[0].OwnedItemData.ItemNameEvent.Path
+      value: event:/VoiceOver/Narrator/BaitLines/WormBait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[1].OwnedItemData.ItemNameEvent.Path
+      value: event:/VoiceOver/Narrator/BaitLines/CricketBait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[2].OwnedItemData.ItemNameEvent.Path
+      value: event:/VoiceOver/Narrator/BaitLines/LeechBait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[3].OwnedItemData.ItemNameEvent.Path
+      value: event:/VoiceOver/Narrator/BaitLines/MussleBait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[4].OwnedItemData.ItemNameEvent.Path
+      value: event:/VoiceOver/Narrator/BaitLines/CrankBait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[0].OwnedItemData.ItemNameEvent.Guid.Data1
+      value: 49789276
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[0].OwnedItemData.ItemNameEvent.Guid.Data2
+      value: 1251480174
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[0].OwnedItemData.ItemNameEvent.Guid.Data3
+      value: 4451746
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[0].OwnedItemData.ItemNameEvent.Guid.Data4
+      value: -1714487945
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[1].OwnedItemData.ItemNameEvent.Guid.Data1
+      value: -405547891
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[1].OwnedItemData.ItemNameEvent.Guid.Data2
+      value: 1105749996
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[1].OwnedItemData.ItemNameEvent.Guid.Data3
+      value: -304369528
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[1].OwnedItemData.ItemNameEvent.Guid.Data4
+      value: 2045004071
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[2].OwnedItemData.ItemNameEvent.Guid.Data1
+      value: 795249115
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[2].OwnedItemData.ItemNameEvent.Guid.Data2
+      value: 1197985167
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[2].OwnedItemData.ItemNameEvent.Guid.Data3
+      value: 1198171017
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[2].OwnedItemData.ItemNameEvent.Guid.Data4
+      value: -418920671
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[3].OwnedItemData.ItemNameEvent.Guid.Data1
+      value: 327485309
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[3].OwnedItemData.ItemNameEvent.Guid.Data2
+      value: 1173509868
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[3].OwnedItemData.ItemNameEvent.Guid.Data3
+      value: -1608766811
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[3].OwnedItemData.ItemNameEvent.Guid.Data4
+      value: 440353508
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[4].OwnedItemData.ItemNameEvent.Guid.Data1
+      value: -1283472119
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[4].OwnedItemData.ItemNameEvent.Guid.Data2
+      value: 1231152839
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[4].OwnedItemData.ItemNameEvent.Guid.Data3
+      value: 2002223751
+      objectReference: {fileID: 0}
+    - target: {fileID: 2393832143569554026, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: ShopStock.Inventory.Array.data[4].OwnedItemData.ItemNameEvent.Guid.Data4
+      value: 2078664347
       objectReference: {fileID: 0}
     - target: {fileID: 3024479349131905888, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
       propertyPath: m_IsActive
@@ -5511,6 +5676,322 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.size
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.size
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[1].quantity
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[0].OwnedItemData.ItemName
+      value: Worm Bait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[1].OwnedItemData.ItemName
+      value: Cricket Bait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[2].OwnedItemData.ItemName
+      value: Leech Bait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[3].OwnedItemData.ItemName
+      value: Mussle Bait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[4].OwnedItemData.ItemName
+      value: Crank Bait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[0].OwnedItemData.ItemImage
+      value: 
+      objectReference: {fileID: 21300000, guid: 173b29e031601f646b14bed1ac5b6b20, type: 3}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[1].OwnedItemData.ItemImage
+      value: 
+      objectReference: {fileID: 21300000, guid: 740693aaf7561694eb4134fa998e79c4, type: 3}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[2].OwnedItemData.ItemImage
+      value: 
+      objectReference: {fileID: 21300000, guid: 5f948334cba15c94c8ba124439b3d17e, type: 3}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[3].OwnedItemData.ItemImage
+      value: 
+      objectReference: {fileID: 21300000, guid: 141bde58788d23d4ea9f13409c8ce67d, type: 3}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[4].OwnedItemData.ItemImage
+      value: 
+      objectReference: {fileID: 21300000, guid: 0465b08ee75ac1a41a484479919dfebe, type: 3}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[0].OwnedItemData.ItemName
+      value: Worm Bait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[1].OwnedItemData.ItemName
+      value: Cricket Bait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[2].OwnedItemData.ItemName
+      value: Leech Bait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[3].OwnedItemData.ItemName
+      value: Mussle Bait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[4].OwnedItemData.ItemName
+      value: Crank Bait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[0].OwnedItemData.ItemImage
+      value: 
+      objectReference: {fileID: 21300000, guid: 173b29e031601f646b14bed1ac5b6b20, type: 3}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[1].OwnedItemData.ItemImage
+      value: 
+      objectReference: {fileID: 21300000, guid: 740693aaf7561694eb4134fa998e79c4, type: 3}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[2].OwnedItemData.ItemImage
+      value: 
+      objectReference: {fileID: 21300000, guid: 5f948334cba15c94c8ba124439b3d17e, type: 3}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[3].OwnedItemData.ItemImage
+      value: 
+      objectReference: {fileID: 21300000, guid: 141bde58788d23d4ea9f13409c8ce67d, type: 3}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[4].OwnedItemData.ItemImage
+      value: 
+      objectReference: {fileID: 21300000, guid: 0465b08ee75ac1a41a484479919dfebe, type: 3}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[1].OwnedItemData.ItemSellPrice
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[2].OwnedItemData.ItemSellPrice
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[3].OwnedItemData.ItemSellPrice
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[1].OwnedItemData.ItemSellPrice
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[2].OwnedItemData.ItemSellPrice
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[3].OwnedItemData.ItemSellPrice
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[0].OwnedItemData.ItemNameEvent.Path
+      value: event:/VoiceOver/Narrator/BaitLines/WormBait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[1].OwnedItemData.ItemNameEvent.Path
+      value: event:/VoiceOver/Narrator/BaitLines/CricketBait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[2].OwnedItemData.ItemNameEvent.Path
+      value: event:/VoiceOver/Narrator/BaitLines/LeechBait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[3].OwnedItemData.ItemNameEvent.Path
+      value: event:/VoiceOver/Narrator/BaitLines/MussleBait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[4].OwnedItemData.ItemNameEvent.Path
+      value: event:/VoiceOver/Narrator/BaitLines/CrankBait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[0].OwnedItemData.ItemNameEvent.Path
+      value: event:/VoiceOver/Narrator/BaitLines/WormBait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[1].OwnedItemData.ItemNameEvent.Path
+      value: event:/VoiceOver/Narrator/BaitLines/CricketBait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[2].OwnedItemData.ItemNameEvent.Path
+      value: event:/VoiceOver/Narrator/BaitLines/LeechBait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[3].OwnedItemData.ItemNameEvent.Path
+      value: event:/VoiceOver/Narrator/BaitLines/MussleBait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[4].OwnedItemData.ItemNameEvent.Path
+      value: event:/VoiceOver/Narrator/BaitLines/CrankBait
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[0].OwnedItemData.ItemNameEvent.Guid.Data1
+      value: 49789276
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[0].OwnedItemData.ItemNameEvent.Guid.Data2
+      value: 1251480174
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[0].OwnedItemData.ItemNameEvent.Guid.Data3
+      value: 4451746
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[0].OwnedItemData.ItemNameEvent.Guid.Data4
+      value: -1714487945
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[1].OwnedItemData.ItemNameEvent.Guid.Data1
+      value: -405547891
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[1].OwnedItemData.ItemNameEvent.Guid.Data2
+      value: 1105749996
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[1].OwnedItemData.ItemNameEvent.Guid.Data3
+      value: -304369528
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[1].OwnedItemData.ItemNameEvent.Guid.Data4
+      value: 2045004071
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[2].OwnedItemData.ItemNameEvent.Guid.Data1
+      value: 795249115
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[2].OwnedItemData.ItemNameEvent.Guid.Data2
+      value: 1197985167
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[2].OwnedItemData.ItemNameEvent.Guid.Data3
+      value: 1198171017
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[2].OwnedItemData.ItemNameEvent.Guid.Data4
+      value: -418920671
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[3].OwnedItemData.ItemNameEvent.Guid.Data1
+      value: 327485309
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[3].OwnedItemData.ItemNameEvent.Guid.Data2
+      value: 1173509868
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[3].OwnedItemData.ItemNameEvent.Guid.Data3
+      value: -1608766811
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[3].OwnedItemData.ItemNameEvent.Guid.Data4
+      value: 440353508
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[4].OwnedItemData.ItemNameEvent.Guid.Data1
+      value: -1283472119
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[4].OwnedItemData.ItemNameEvent.Guid.Data2
+      value: 1231152839
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[4].OwnedItemData.ItemNameEvent.Guid.Data3
+      value: 2002223751
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: firstShopTutorialStock.Inventory.Array.data[4].OwnedItemData.ItemNameEvent.Guid.Data4
+      value: 2078664347
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[0].OwnedItemData.ItemNameEvent.Guid.Data1
+      value: 49789276
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[0].OwnedItemData.ItemNameEvent.Guid.Data2
+      value: 1251480174
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[0].OwnedItemData.ItemNameEvent.Guid.Data3
+      value: 4451746
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[0].OwnedItemData.ItemNameEvent.Guid.Data4
+      value: -1714487945
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[1].OwnedItemData.ItemNameEvent.Guid.Data1
+      value: -405547891
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[1].OwnedItemData.ItemNameEvent.Guid.Data2
+      value: 1105749996
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[1].OwnedItemData.ItemNameEvent.Guid.Data3
+      value: -304369528
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[1].OwnedItemData.ItemNameEvent.Guid.Data4
+      value: 2045004071
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[2].OwnedItemData.ItemNameEvent.Guid.Data1
+      value: 795249115
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[2].OwnedItemData.ItemNameEvent.Guid.Data2
+      value: 1197985167
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[2].OwnedItemData.ItemNameEvent.Guid.Data3
+      value: 1198171017
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[2].OwnedItemData.ItemNameEvent.Guid.Data4
+      value: -418920671
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[3].OwnedItemData.ItemNameEvent.Guid.Data1
+      value: 327485309
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[3].OwnedItemData.ItemNameEvent.Guid.Data2
+      value: 1173509868
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[3].OwnedItemData.ItemNameEvent.Guid.Data3
+      value: -1608766811
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[3].OwnedItemData.ItemNameEvent.Guid.Data4
+      value: 440353508
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[4].OwnedItemData.ItemNameEvent.Guid.Data1
+      value: -1283472119
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[4].OwnedItemData.ItemNameEvent.Guid.Data2
+      value: 1231152839
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[4].OwnedItemData.ItemNameEvent.Guid.Data3
+      value: 2002223751
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: secondShopTutorialStock.Inventory.Array.data[4].OwnedItemData.ItemNameEvent.Guid.Data4
+      value: 2078664347
+      objectReference: {fileID: 0}
     - target: {fileID: 4718785101503844028, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

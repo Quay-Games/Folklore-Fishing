@@ -158,12 +158,16 @@ public class InputController : AbstractState<InputController.State> {
 	public float TimeSinceLastKeyboardReel { get; set; }
 	public bool IsSFXMuted { get; set; }
 
-	#endregion
+    #endregion
 
+    #region Variables
+    public bool skipAllowed = true;
 
-	#region Mono Behaviours
+    #endregion
 
-	public void Start() {
+    #region Mono Behaviours
+
+    public void Start() {
 		if (Mouse.current != null) {
 			InputSystem.DisableDevice(Mouse.current);
 		}
@@ -281,7 +285,7 @@ public class InputController : AbstractState<InputController.State> {
 
 	public void Skip(InputAction.CallbackContext context) {
 		if (context.performed) {
-			if (!AudioManager.Instance.VoiceLineInProgress) {
+			if (!AudioManager.Instance.VoiceLineInProgress && skipAllowed) {
 				OnSkip?.Invoke();
 			}
 			AudioManager.Instance.SkipVoiceOver();

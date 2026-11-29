@@ -7,10 +7,16 @@ using UnityEngine;
 [CreateAssetMenu(menuName = "ListenEvent/Listen for Inventory Size")]
 public class ListForInventoryOfSize : ListenEvent
 {
+    private enum GTLT
+    {
+        GreaterThan,
+        LessThan
+    }
     [SerializeField] public ItemCategory chosenInventory;
+    [SerializeField] private GTLT greaterThanOrLessThan;
     [SerializeField] public int inventorySize;
     private bool satisfied = false;
-    [SerializeReference] private List<OwnedItemTypeData> listToCheck;
+    private List<OwnedItemTypeData> listToCheck;
 
     public override IEnumerator StartListening()
     {
@@ -21,7 +27,13 @@ public class ListForInventoryOfSize : ListenEvent
 
     public void CheckStock()
     {
-        satisfied = Utilities.GetTotalItemsInInventoryCollection(GetCorrectInventory()) >= inventorySize;
+        if(greaterThanOrLessThan == GTLT.GreaterThan)
+        {
+            satisfied = Utilities.GetTotalItemsInInventoryCollection(listToCheck) >= inventorySize;
+        } else
+        {
+            satisfied = Utilities.GetTotalItemsInInventoryCollection(listToCheck) <= inventorySize;
+        }
     }
 
     private IEnumerator Run()
@@ -42,7 +54,7 @@ public class ListForInventoryOfSize : ListenEvent
             case (ItemCategory.Bait):
                 return InventoryManager.Instance.OwnedBaitTypeDatas;
             case (ItemCategory.BaitShopBait):
-                return GameManager.Instance.ShopController.BaitShop.ShopStock.ShopStock;
+                return GameManager.Instance.ShopController.BaitShop.ShopStock.Inventory;
         }
         return null;
     }

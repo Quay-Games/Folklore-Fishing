@@ -29,7 +29,7 @@ public class ListenForUIOpenClose : ListenEvent
 
     private void Satisfy(UIType listenType, bool isOpen)
     {
-        if(listenType == UiType && isOpen)
+        if (listenType == UiType && isOpen == Open)
         {
             satisfied = true;
         }

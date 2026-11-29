@@ -5,5 +5,5 @@ using UnityEngine;
 [System.Serializable]
 public class BaitShopStock
 {
-    public List<OwnedItemTypeData> ShopStock = new List<OwnedItemTypeData>();
+    public List<OwnedItemTypeData> Inventory = new List<OwnedItemTypeData>();
 }

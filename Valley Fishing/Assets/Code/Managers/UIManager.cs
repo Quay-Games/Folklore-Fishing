@@ -56,7 +56,7 @@ public class UIManager : Singleton<UIManager>
 
     public void ShowHideUIElement(UIType type, bool active)
     {
-        uiItems.Find(x => x.ButtonType == type)?.gameObject.SetActive(active);
+        uiItems.Find(x => x.ButtonType == type)?.ShowHide(active);
     }
     public GameUIItem GetUIItemByType(UIType type)
     {
