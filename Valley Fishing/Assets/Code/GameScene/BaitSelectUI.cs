@@ -59,6 +59,7 @@ public class BaitSelectUI : ItemDataButtonGenerator
         }
         else
         {
+
             if (InventoryManager.Instance.OneBaitTypeLeft)
             {
                 ClickLastBait();

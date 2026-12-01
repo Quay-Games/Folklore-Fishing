@@ -9,13 +9,16 @@ public class ProgressionManager : Singleton<ProgressionManager>
 	[SerializeField] public List<TutorialInstance> tutorialsCompleted;
 	[SerializeField] public BaitShopStock firstShopTutorialStock;
 	[SerializeField] public BaitShopStock secondShopTutorialStock;
-	public bool inTutorial = true;
+	[SerializeField] public bool inTutorial;
 
     public void Start()
     {
-		loadNodeGraph(SceneManager.GetActiveScene(), SceneManager.GetActiveScene());
-		SceneManager.activeSceneChanged += loadNodeGraph;
-	}
+		if(inTutorial)
+		{
+            loadNodeGraph(SceneManager.GetActiveScene(), SceneManager.GetActiveScene());
+        }
+        SceneManager.activeSceneChanged += loadNodeGraph;
+    }
 
     public BaitShopStock GetCurrentBaitShopStock()
 	{
@@ -63,6 +66,7 @@ public class ProgressionManager : Singleton<ProgressionManager>
         {
             tutorial.isCompleted = false;
         }
+        inTutorial = true;
         SceneManager.LoadScene((int)GetSceneNeededByLatestTutorial());
     }
 
@@ -73,7 +77,8 @@ public class ProgressionManager : Singleton<ProgressionManager>
 
 	private void loadNodeGraph(Scene oldScene, Scene newScene)
 	{
-        if (newScene.buildIndex == (int)GetSceneNeededByLatestTutorial())
+		//dont load node graphs if we arent in tutorial mode
+        if (newScene.buildIndex == (int)GetSceneNeededByLatestTutorial() && inTutorial)
         {
             TutorialInstance firstUncompleteTutorial = tutorialsCompleted.Find((item) => { return item.isCompleted == false; });
 			NodeGraphManager.Instance.LoadNewNodeGraph(firstUncompleteTutorial.nodeGraph);

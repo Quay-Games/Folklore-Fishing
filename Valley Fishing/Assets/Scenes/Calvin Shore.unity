@@ -5677,6 +5677,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: inTutorial
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
       propertyPath: tutorialsCompleted.Array.data[0].isCompleted
       value: 0
       objectReference: {fileID: 0}
