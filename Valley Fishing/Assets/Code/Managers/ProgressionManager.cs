@@ -36,8 +36,11 @@ public class ProgressionManager : Singleton<ProgressionManager>
 
 	public void progressTutorial()
 	{
-		TutorialInstance firstUncompleteTutorial = FindFirstIncompleteTutorial();
-		firstUncompleteTutorial.isCompleted = true;
+		CompleteLatestTutorial();
+		if(FindFirstIncompleteTutorial() == null)
+		{
+			return;
+		}
 		//either load a new scene so the progression manager can load the graph there or load the next graph
 		if((int)FindFirstIncompleteTutorial().sceneToLoad != SceneManager.GetActiveScene().buildIndex)
 		{
@@ -46,6 +49,21 @@ public class ProgressionManager : Singleton<ProgressionManager>
 		{
             loadNodeGraph(SceneManager.GetActiveScene(), SceneManager.GetActiveScene());
         }
+    }
+
+	public void CompleteLatestTutorial()
+	{
+        TutorialInstance firstUncompleteTutorial = FindFirstIncompleteTutorial();
+        firstUncompleteTutorial.isCompleted = true;
+    }
+
+	public void wipeProgressAndRestart()
+	{
+        foreach (TutorialInstance tutorial in tutorialsCompleted)
+        {
+            tutorial.isCompleted = false;
+        }
+        SceneManager.LoadScene((int)GetSceneNeededByLatestTutorial());
     }
 
 	private TutorialInstance FindFirstIncompleteTutorial()

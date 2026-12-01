@@ -50,7 +50,20 @@ public class LevelController : AbstractState<LevelController.State> {
 		FishCaught
 	}
 
-	protected override void EnterState(State state) {
+  //  public override void SetState(State state)
+  //  {
+		////Prevent the cutscene state from being exited unless we force it
+		//if(CurrentState != State.Cutscene)
+		//{
+  //          base.SetState(state);
+  //      }
+  //  }
+	public void ForceSetState(State state)
+    {
+        base.SetState(state);
+    }
+
+    protected override void EnterState(State state) {
 		switch (state) {
 			case State.Default:
 				GameManager.Instance.LevelController = this;
@@ -76,7 +89,7 @@ public class LevelController : AbstractState<LevelController.State> {
 				this.BaitSelectUI.EnableBaitUI(true);
 				break;
 			case State.IdleWithBait:
-				break;
+                break;
 			case State.WaitingForBite:
 				//this is the state that happens right after bait is attached, so im putting this here
 				OnBaitAttached?.Invoke();

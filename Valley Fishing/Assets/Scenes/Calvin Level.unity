@@ -650,6 +650,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: tutorialsCompleted.Array.data[0].isCompleted
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: tutorialsCompleted.Array.data[1].isCompleted
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: tutorialsCompleted.Array.data[2].isCompleted
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: tutorialsCompleted.Array.data[3].isCompleted
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4718785101503844028, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -1147,6 +1163,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b9016a0136ca6414d819e4ab79ff6436, type: 3}
+--- !u!114 &1160765444 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1650982490067806476, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+  m_PrefabInstance: {fileID: 1826855655696918473}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80642161a1c302746b2dddc34f695278, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!4 &1296795434 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2661308927965755550, guid: 854055ca5fe87dc4981440c052de869d, type: 3}
@@ -1512,7 +1539,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   uiItems:
   - {fileID: 723462215}
-  - {fileID: 0}
+  - {fileID: 1403793705}
   - {fileID: 163079790}
   - {fileID: 1445561318}
   - {fileID: 1801343678}
@@ -1546,6 +1573,10 @@ PrefabInstance:
     - target: {fileID: 571263217159520114, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
       propertyPath: useCheats
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 571263217159520114, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
+      propertyPath: superFastCatch
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 571263217159520114, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
       propertyPath: calvinLevel.Baits.Array.size
@@ -1763,9 +1794,45 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1365338981312840569, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1519452099630316482, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2044379584807896255, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2286675458634262787, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: buttonType
+      value: 35
+      objectReference: {fileID: 0}
+    - target: {fileID: 2286675458634262787, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: HoverButtonSoundEventReference.Path
+      value: event:/VoiceOver/Narrator/DemoEndScreen/Wishlist
+      objectReference: {fileID: 0}
+    - target: {fileID: 2286675458634262787, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: HoverButtonSoundEventReference.Guid.Data1
+      value: -1666214807
+      objectReference: {fileID: 0}
+    - target: {fileID: 2286675458634262787, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: HoverButtonSoundEventReference.Guid.Data2
+      value: 1123251471
+      objectReference: {fileID: 0}
+    - target: {fileID: 2286675458634262787, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: HoverButtonSoundEventReference.Guid.Data3
+      value: 248153747
+      objectReference: {fileID: 0}
+    - target: {fileID: 2286675458634262787, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: HoverButtonSoundEventReference.Guid.Data4
+      value: -607383618
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645819572176230936, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: buttonType
+      value: 35
       objectReference: {fileID: 0}
     - target: {fileID: 2912664980422327928, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
       propertyPath: buttonType
@@ -1791,9 +1858,69 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4139721287872843906, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: buttonType
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 4139721287872843906, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: clickEvent.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4139721287872843906, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: clickEvent.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4139721287872843906, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: clickEvent.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1160765444}
+    - target: {fileID: 4139721287872843906, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: clickEvent.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4139721287872843906, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: clickEvent.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Quit
+      objectReference: {fileID: 0}
+    - target: {fileID: 4139721287872843906, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: clickEvent.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: QuitButton, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4139721287872843906, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: clickEvent.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 4236189847059376896, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4928103611394656900, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6388753768217334359, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: buttonType
+      value: 34
+      objectReference: {fileID: 0}
+    - target: {fileID: 6388753768217334359, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: HoverButtonSoundEventReference.Path
+      value: event:/VoiceOver/Narrator/DemoEndScreen/Play again
+      objectReference: {fileID: 0}
+    - target: {fileID: 6388753768217334359, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: HoverButtonSoundEventReference.Guid.Data1
+      value: 817297751
+      objectReference: {fileID: 0}
+    - target: {fileID: 6388753768217334359, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: HoverButtonSoundEventReference.Guid.Data2
+      value: 1261230421
+      objectReference: {fileID: 0}
+    - target: {fileID: 6388753768217334359, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: HoverButtonSoundEventReference.Guid.Data3
+      value: -46185570
+      objectReference: {fileID: 0}
+    - target: {fileID: 6388753768217334359, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: HoverButtonSoundEventReference.Guid.Data4
+      value: 966585440
       objectReference: {fileID: 0}
     - target: {fileID: 6571493593516085787, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
       propertyPath: m_Pivot.x
@@ -1907,6 +2034,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FishImage
       objectReference: {fileID: 0}
+    - target: {fileID: 8463779198219585747, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: buttonType
+      value: 14
+      objectReference: {fileID: 0}
     - target: {fileID: 9121033386066951445, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
       propertyPath: m_Name
       value: LevelCanvas
@@ -1914,6 +2045,8 @@ PrefabInstance:
     m_RemovedComponents:
     - {fileID: 8424707600249137345, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
     - {fileID: 4378699412491670689, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+    - {fileID: 8463779198219585747, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+    - {fileID: 2645819572176230936, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
     m_RemovedGameObjects:
     - {fileID: 1978409900584288940, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
     - {fileID: 6313273526729662590, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}

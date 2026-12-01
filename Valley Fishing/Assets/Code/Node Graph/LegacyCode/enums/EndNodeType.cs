@@ -7,4 +7,5 @@ public enum EndNodeType
     End = 1,
 	Repeat = 2,
 	ReturnToStart = 3,
+    ProgressToNextTutorial = 4
 }

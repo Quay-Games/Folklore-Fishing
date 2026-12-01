@@ -49,6 +49,10 @@ public enum UIType{
 	LocationLavaPool,
 	//Utility
 	GENERATED,
-	DEFAULT
+	DEFAULT,
+	//MORE LEVEL (Put here to not ruin the indicies of already chosen enums)
+	DemoPlayAgain,
+	DemoWishList,
+	DemoQuit
 
 }

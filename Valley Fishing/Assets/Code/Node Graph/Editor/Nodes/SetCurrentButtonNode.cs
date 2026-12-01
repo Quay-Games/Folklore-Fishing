@@ -2,17 +2,17 @@ using UnityEngine;
 
 namespace Project.DialogueEditor
 {
-    [NodeDataType(typeof(SetInitialButtonData))]
-    public class SetInitialButtonNode : BaseNode
+    [NodeDataType(typeof(SetCurrentButtonData))]
+    public class SetCurrentButtonNode : BaseNode
     {
 
-        private SetInitialButtonData LIBData => (SetInitialButtonData)NodeData;
+        private SetCurrentButtonData LIBData => (SetCurrentButtonData)NodeData;
 
-        public SetInitialButtonNode()
+        public SetCurrentButtonNode()
         {
         }
 
-        public SetInitialButtonNode(Vector2 _position, NodeGraphEditorWindow _editorWindow, NodeGraphView _graphView, BaseData _data = null)
+        public SetCurrentButtonNode(Vector2 _position, NodeGraphEditorWindow _editorWindow, NodeGraphView _graphView, BaseData _data = null)
         : base(_position, _editorWindow, _graphView, "USS/Nodes/EventNodeStyleSheet", "Set Current Button", _data)
         {
             AddGenericPorts();
@@ -20,7 +20,7 @@ namespace Project.DialogueEditor
 
         public override BaseData Save()
         {
-            SetInitialButtonData nodeData = new SetInitialButtonData();
+            SetCurrentButtonData nodeData = new SetCurrentButtonData();
             SaveData(nodeData);
             nodeData.buttonToLink.Value = LIBData.buttonToLink.Value;
             return nodeData;

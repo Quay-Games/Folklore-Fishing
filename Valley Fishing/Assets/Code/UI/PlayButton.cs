@@ -12,7 +12,7 @@ public class PlayButton : ButtonVoiceOverComponent {
 		if (!buttonInteractable) {
 			return false;
 		}
-        SceneManager.LoadScene((int)ProgressionManager.Instance.GetSceneNeededByLatestTutorial());
+		ProgressionManager.Instance.wipeProgressAndRestart();
         return false;
 	}
 

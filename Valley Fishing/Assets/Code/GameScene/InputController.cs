@@ -284,8 +284,8 @@ public class InputController : AbstractState<InputController.State> {
 	}
 
 	public void Skip(InputAction.CallbackContext context) {
-		if (context.performed) {
-			if (!AudioManager.Instance.VoiceLineInProgress && skipAllowed) {
+		if (context.performed && skipAllowed) {
+			if (!AudioManager.Instance.VoiceLineInProgress) {
 				OnSkip?.Invoke();
 			}
 			AudioManager.Instance.SkipVoiceOver();

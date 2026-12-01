@@ -72,9 +72,18 @@ public class FishView : GameUIItem {
             if (InventoryManager.Instance.TotalOwnedBaits == 0 && !ProgressionManager.Instance.inTutorial) {
 				SceneManager.LoadScene(LevelManager.CalvinShore);
 				return;
-			}
-			GameManager.Instance.LevelController.SetState(LevelController.State.Idle);
-		}
+			} else
+			{
+				if(InventoryManager.Instance.TotalOwnedBaits == 0 && ProgressionManager.Instance.inTutorial)
+				{
+                    GameManager.Instance.LevelController.SetState(LevelController.State.Cutscene);
+                } else
+				{
+
+                    GameManager.Instance.LevelController.SetState(LevelController.State.Idle);
+                }
+            }
+        }
 	}
 
 	#endregion

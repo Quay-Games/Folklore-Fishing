@@ -16,15 +16,23 @@ namespace Project.DialogueEditor {
         #region Properties
         private BaseData CurrentNodeData { get; set; }
 
-		#endregion
+        #endregion
+        private Coroutine graphRun;
+        private bool tutorialChain = false;
 
-		public void LoadNewNodeGraph(NodeGraphDataContainer newGraph)
+        public void LoadNewNodeGraph(NodeGraphDataContainer newGraph)
 		{
-			currentGraph = newGraph;
-			CurrentNodeData = currentGraph.getStartData();
+            if(graphRun != null)
+            {
+                //kill old node graph instances
+                StopCoroutine(graphRun);
+            }
+            currentGraph = newGraph;
+            tutorialChain = false;
+            CurrentNodeData = currentGraph.getStartData();
 			if (CurrentNodeData != null)
 			{
-				StartCoroutine(RunNodeGraph());
+				graphRun = StartCoroutine(RunNodeGraph());
 			}
 
 		}
@@ -37,7 +45,12 @@ namespace Project.DialogueEditor {
 				yield return this.CurrentNodeData.Run();
 				running = ChooseNextNode();
 			}
-		}
+
+			if(tutorialChain)
+            {
+                ProgressionManager.Instance.progressTutorial();
+            }
+        }
 
 		//the idea here is to set the next instance of currentnode
 		private bool ChooseNextNode()
@@ -54,10 +67,14 @@ namespace Project.DialogueEditor {
 					case EndNodeType.ReturnToStart:
 						CurrentNodeData = currentGraph.getStartData();
 						break;
-					default:
+					case EndNodeType.ProgressToNextTutorial:
+                        tutorialChain = true;
+                        return false;
+                    default:
 						//this statement is what allows the end note to actually end
 						return false;
 				}
+				ProgressionManager.Instance.CompleteLatestTutorial();
 			}
 			else
 			{

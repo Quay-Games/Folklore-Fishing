@@ -20,7 +20,6 @@ public class BaitSelectUI : ItemDataButtonGenerator
     public void EnableBaitUI(bool enable)
     {
         this.gameObject.SetActive(enable);
-        //StartCoroutine(EnableUI(enable));
         EnableUI(enable);
         return;
     }

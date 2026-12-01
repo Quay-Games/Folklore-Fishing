@@ -14,10 +14,10 @@ public class LevelStateData : BaseData
             //this is the only case that needs to be handled specially atm
             case LevelController.State.ReelingFish:
                 AudioManager.Instance.PlayReelSound(FMODManager.Instance.ReelSound);
-                GameManager.Instance.LevelController.SetState(LevelController.State.ReelingFish);
+                GameManager.Instance.LevelController.ForceSetState(LevelController.State.ReelingFish);
                 break;
             default:
-                GameManager.Instance.LevelController.SetState(LevelStateValues.Value);
+                GameManager.Instance.LevelController.ForceSetState(LevelStateValues.Value);
                 break;
         }
         yield break;
