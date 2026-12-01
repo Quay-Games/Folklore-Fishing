@@ -20,8 +20,6 @@ public class FishView : GameUIItem {
     #endregion
 
     #region Public Properties
-    public Action OnFishUIEnabled { get; set; }
-	public Action OnFishUIDisabled { get; set; }
     public override UIType ButtonType { get => UIType.LevelCatchUI; set => throw new System.NotImplementedException(); }
     #endregion
 
@@ -57,7 +55,7 @@ public class FishView : GameUIItem {
 		fishText.text = fishCaughtTexts[randomCaughtTextIndex] + " " + GameManager.Instance.CurrentFish.FishData.ItemName + "!";
 		fishText.gameObject.SetActive(enable);
 		if (enable) {
-			OnFishUIEnabled?.Invoke();
+			base.OnEnable();
             PlayCorrectFishCatchSFX();
 			//if we have a vocal override node listening, then we fire the event for it to play its own line
 			if(FishCatchLineToPlay != null)
@@ -69,8 +67,9 @@ public class FishView : GameUIItem {
 			}
 
         }	else {
-			OnFishUIDisabled?.Invoke();
-            if (InventoryManager.Instance.TotalOwnedBaits == 0 && !GameManager.Instance.LevelController.isTutorialLevel) {
+            base.OnDisable();
+
+            if (InventoryManager.Instance.TotalOwnedBaits == 0 && !ProgressionManager.Instance.inTutorial) {
 				SceneManager.LoadScene(LevelManager.CalvinShore);
 				return;
 			}
@@ -84,7 +83,7 @@ public class FishView : GameUIItem {
 	#region Private Methods
 
 	private void DisableUI(bool value) {
-		if (GameManager.Instance.LevelController.CurrentState == LevelController.State.FishCaught) {
+		if (GameManager.Instance.LevelController.CurrentState == LevelController.State.FishCaught && AudioManager.Instance.CanSkip) {
 			EnableFishUI(false);
 		}
 	}

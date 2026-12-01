@@ -1,0 +1,426 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 632440f1395265642a70e59b49fbd4a4, type: 3}
+  m_Name: Shop Tutorial 2
+  m_EditorClassIdentifier: 
+  NodeLinkDatas:
+  - BaseNodeGuid: ddeb1183-08c6-4ac2-a1ab-54c45cae4ad0
+    BasePortName: Output
+    TargetNodeGuid: 22b9ba22-4479-4528-b693-496de8359b79
+    TargetPortName: Input
+  - BaseNodeGuid: fc72b8a5-02e7-4680-9399-d6b91fb3d118
+    BasePortName: Output
+    TargetNodeGuid: 6186b4b9-568d-459a-8902-443a41d1a867
+    TargetPortName: Input
+  - BaseNodeGuid: 6186b4b9-568d-459a-8902-443a41d1a867
+    BasePortName: Output
+    TargetNodeGuid: 9b76f00a-1929-43ed-830b-f9d70b8a1914
+    TargetPortName: Input
+  - BaseNodeGuid: 9b76f00a-1929-43ed-830b-f9d70b8a1914
+    BasePortName: Output
+    TargetNodeGuid: abae684e-2a77-45ad-99ba-dc3e946c52c2
+    TargetPortName: Input
+  - BaseNodeGuid: abae684e-2a77-45ad-99ba-dc3e946c52c2
+    BasePortName: Output
+    TargetNodeGuid: cdc63d59-862a-4cc6-9512-025c4d0ab702
+    TargetPortName: Input
+  - BaseNodeGuid: cdc63d59-862a-4cc6-9512-025c4d0ab702
+    BasePortName: Output
+    TargetNodeGuid: f99303c9-757f-4a12-b546-bfd1e979295e
+    TargetPortName: Input
+  - BaseNodeGuid: f99303c9-757f-4a12-b546-bfd1e979295e
+    BasePortName: Output
+    TargetNodeGuid: 2088aaa6-1053-4d08-9171-f16b24d0bad7
+    TargetPortName: Input
+  - BaseNodeGuid: 2088aaa6-1053-4d08-9171-f16b24d0bad7
+    BasePortName: Output
+    TargetNodeGuid: f0b1ce89-3f57-4ab8-8ac9-a4d6fcebb524
+    TargetPortName: Input
+  - BaseNodeGuid: f0b1ce89-3f57-4ab8-8ac9-a4d6fcebb524
+    BasePortName: Output
+    TargetNodeGuid: 8109de70-3ed3-45f0-b4e0-b1cd806be680
+    TargetPortName: Input
+  - BaseNodeGuid: 2501ee44-2c7f-4c20-a29a-e2ffa76ecc45
+    BasePortName: Output
+    TargetNodeGuid: 3f6e42f7-7cc7-4e88-9f05-49fe22c9d361
+    TargetPortName: Input
+  - BaseNodeGuid: 3f6e42f7-7cc7-4e88-9f05-49fe22c9d361
+    BasePortName: Output
+    TargetNodeGuid: 11514328-caa0-40fe-8733-711f5b548c67
+    TargetPortName: Input
+  - BaseNodeGuid: 11514328-caa0-40fe-8733-711f5b548c67
+    BasePortName: Output
+    TargetNodeGuid: d7f1cf72-3ca2-44d3-bad0-4a606d5a8aa9
+    TargetPortName: Input
+  - BaseNodeGuid: 22b9ba22-4479-4528-b693-496de8359b79
+    BasePortName: Output
+    TargetNodeGuid: 0e8fbc8b-b078-4dc4-b127-4aae7802493d
+    TargetPortName: Input
+  - BaseNodeGuid: 0e8fbc8b-b078-4dc4-b127-4aae7802493d
+    BasePortName: Output
+    TargetNodeGuid: d6081ccf-d7d5-477f-848a-b700902afcc1
+    TargetPortName: Input
+  - BaseNodeGuid: d6081ccf-d7d5-477f-848a-b700902afcc1
+    BasePortName: Output
+    TargetNodeGuid: 1145dd8f-69ca-4bb8-996d-a3b20c00e124
+    TargetPortName: Input
+  - BaseNodeGuid: 1145dd8f-69ca-4bb8-996d-a3b20c00e124
+    BasePortName: Output
+    TargetNodeGuid: fc72b8a5-02e7-4680-9399-d6b91fb3d118
+    TargetPortName: Input
+  - BaseNodeGuid: 8109de70-3ed3-45f0-b4e0-b1cd806be680
+    BasePortName: Output
+    TargetNodeGuid: dad82ef5-f70c-4f9c-9493-4ac449fb1728
+    TargetPortName: Input
+  - BaseNodeGuid: dad82ef5-f70c-4f9c-9493-4ac449fb1728
+    BasePortName: Output
+    TargetNodeGuid: 2501ee44-2c7f-4c20-a29a-e2ffa76ecc45
+    TargetPortName: Input
+  NodeDatas:
+  - rid: 605580909105643824
+  - rid: 605580909105643965
+  - rid: 605580909105643966
+  - rid: 605580909105643967
+  - rid: 605580909105643968
+  - rid: 605580909105643969
+  - rid: 605580909105643970
+  - rid: 605580909105643971
+  - rid: 605580909105643972
+  - rid: 605580909105643973
+  - rid: 605580909105643974
+  - rid: 605580909105643975
+  - rid: 605580909105643976
+  - rid: 605580909105643977
+  - rid: 605580909105643978
+  - rid: 605580909105643979
+  - rid: 605580909105643980
+  - rid: 605580909105643981
+  - rid: 605580909105643982
+  references:
+    version: 2
+    RefIds:
+    - rid: 605580909105643824
+      type: {class: StartData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: ddeb1183-08c6-4ac2-a1ab-54c45cae4ad0
+        Position: {x: 164.8, y: 205.6}
+    - rid: 605580909105643965
+      type: {class: ShowHideUIData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: fc72b8a5-02e7-4680-9399-d6b91fb3d118
+        Position: {x: 603.2, y: 205.6}
+        uiType:
+          Label: 
+          Value: 16
+        showContainer:
+          Label: Show/Hide
+          Value: 0
+    - rid: 605580909105643966
+      type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 6186b4b9-568d-459a-8902-443a41d1a867
+        Position: {x: 603.2, y: 333.6}
+        VoiceEvent:
+          Label: 
+          Value:
+            Guid:
+              Data1: 1592629458
+              Data2: 1294302486
+              Data3: 638291110
+              Data4: 222862762
+            Path: event:/VoiceOver/Captain/GameIntroduction/4-BaitShopTutorial2/1Backondryland
+        ProgressGraph:
+          Label: Progress Immediately
+          Value: 1
+        DialogueText:
+          ID:
+            Label: 
+            Value: 0
+          GuidID:
+            Value: 775fa97e-637a-4fe5-8e28-dd698cab9594
+          Text:
+          - LanguageType: 1
+            LanguageGenericType: Back on dry land
+          - LanguageType: 2
+            LanguageGenericType: 
+          - LanguageType: 3
+            LanguageGenericType: 
+          - LanguageType: 4
+            LanguageGenericType: 
+          - LanguageType: 5
+            LanguageGenericType: 
+          - LanguageType: 6
+            LanguageGenericType: 
+          - LanguageType: 7
+            LanguageGenericType: 
+          - LanguageType: 8
+            LanguageGenericType: 
+          - LanguageType: 9
+            LanguageGenericType: 
+    - rid: 605580909105643967
+      type: {class: ListenData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 9b76f00a-1929-43ed-830b-f9d70b8a1914
+        Position: {x: 603.2, y: 503.19998}
+        listenEventContainer:
+          Label: 
+          Value: {fileID: 11400000, guid: 263bed838a851fc41af756a28daf1575, type: 2}
+    - rid: 605580909105643968
+      type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: abae684e-2a77-45ad-99ba-dc3e946c52c2
+        Position: {x: 603.2, y: 620.8}
+        VoiceEvent:
+          Label: 
+          Value:
+            Guid:
+              Data1: 1790919730
+              Data2: 1273595437
+              Data3: -1991362175
+              Data4: 1438179345
+            Path: event:/VoiceOver/Captain/GameIntroduction/4-BaitShopTutorial2/2Getsomemorebait
+        ProgressGraph:
+          Label: Progress Immediately
+          Value: 1
+        DialogueText:
+          ID:
+            Label: 
+            Value: 0
+          GuidID:
+            Value: 66db8214-4563-4a69-8c2a-242f306b5caf
+          Text:
+          - LanguageType: 1
+            LanguageGenericType: Get some more bait
+          - LanguageType: 2
+            LanguageGenericType: 
+          - LanguageType: 3
+            LanguageGenericType: 
+          - LanguageType: 4
+            LanguageGenericType: 
+          - LanguageType: 5
+            LanguageGenericType: 
+          - LanguageType: 6
+            LanguageGenericType: 
+          - LanguageType: 7
+            LanguageGenericType: 
+          - LanguageType: 8
+            LanguageGenericType: 
+          - LanguageType: 9
+            LanguageGenericType: 
+    - rid: 605580909105643969
+      type: {class: ListenData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: cdc63d59-862a-4cc6-9512-025c4d0ab702
+        Position: {x: 948, y: 205.6}
+        listenEventContainer:
+          Label: 
+          Value: {fileID: 11400000, guid: d2ef83578b03fc5499e442c458d8e8e8, type: 2}
+    - rid: 605580909105643970
+      type: {class: DisableInputActionData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: f99303c9-757f-4a12-b546-bfd1e979295e
+        Position: {x: 948, y: 321.6}
+        ActionType:
+          Label: Action
+          Value: 0
+        DisableEnable:
+          Label: Enable/Disable
+          Value: 0
+    - rid: 605580909105643971
+      type: {class: ListenData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 2088aaa6-1053-4d08-9171-f16b24d0bad7
+        Position: {x: 948, y: 435.2}
+        listenEventContainer:
+          Label: 
+          Value: {fileID: 11400000, guid: e6e8ea123c8220641961e07d999db29c, type: 2}
+    - rid: 605580909105643972
+      type: {class: ShowHideUIData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: f0b1ce89-3f57-4ab8-8ac9-a4d6fcebb524
+        Position: {x: 959.2, y: 562.39996}
+        uiType:
+          Label: 
+          Value: 16
+        showContainer:
+          Label: Show/Hide
+          Value: 1
+    - rid: 605580909105643973
+      type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 8109de70-3ed3-45f0-b4e0-b1cd806be680
+        Position: {x: 959.2, y: 679.19995}
+        VoiceEvent:
+          Label: 
+          Value:
+            Guid:
+              Data1: 208066340
+              Data2: 1097301008
+              Data3: -778688896
+              Data4: 1488136846
+            Path: event:/VoiceOver/Captain/GameIntroduction/2-BaitShopTutorial1/3Great,We_vesoldallourfish
+        ProgressGraph:
+          Label: Progress Immediately
+          Value: 1
+        DialogueText:
+          ID:
+            Label: 
+            Value: 0
+          GuidID:
+            Value: 1ae0f31f-ac5f-4be0-9b20-c0dde4c960f6
+          Text:
+          - LanguageType: 1
+            LanguageGenericType: Great, weve sold all our fish and got some new baits
+          - LanguageType: 2
+            LanguageGenericType: 
+          - LanguageType: 3
+            LanguageGenericType: 
+          - LanguageType: 4
+            LanguageGenericType: 
+          - LanguageType: 5
+            LanguageGenericType: 
+          - LanguageType: 6
+            LanguageGenericType: 
+          - LanguageType: 7
+            LanguageGenericType: 
+          - LanguageType: 8
+            LanguageGenericType: 
+          - LanguageType: 9
+            LanguageGenericType: 
+    - rid: 605580909105643974
+      type: {class: GiveItemIfNotHadData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 22b9ba22-4479-4528-b693-496de8359b79
+        Position: {x: 312, y: 205.6}
+        ChosenItem:
+          Label: Item Category
+          listCategory: 0
+          enumTypeNames:
+          - FishName, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          - BaitName, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          - BaitName, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          selectedMemberName: Pike
+        amount:
+          Label: Amount
+          Value: 3
+    - rid: 605580909105643975
+      type: {class: GiveItemIfNotHadData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 0e8fbc8b-b078-4dc4-b127-4aae7802493d
+        Position: {x: 312, y: 333.6}
+        ChosenItem:
+          Label: Item Category
+          listCategory: 0
+          enumTypeNames:
+          - FishName, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          - BaitName, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          - BaitName, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          selectedMemberName: Eel
+        amount:
+          Label: Amount
+          Value: 2
+    - rid: 605580909105643976
+      type: {class: EnterShopData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: d6081ccf-d7d5-477f-848a-b700902afcc1
+        Position: {x: 312, y: 465.6}
+        selectedShop:
+          Label: Shop
+          Value: 0
+    - rid: 605580909105643977
+      type: {class: SetInitialButtonData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 1145dd8f-69ca-4bb8-996d-a3b20c00e124
+        Position: {x: 316.8, y: 581.6}
+        buttonToLink:
+          Label: Button
+          Value: 11
+    - rid: 605580909105643978
+      type: {class: EndData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: d7f1cf72-3ca2-44d3-bad0-4a606d5a8aa9
+        Position: {x: 1347.2, y: 723.19995}
+        EndNodeType:
+          Label: End State
+          Value: 1
+    - rid: 605580909105643979
+      type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 3f6e42f7-7cc7-4e88-9f05-49fe22c9d361
+        Position: {x: 1347.2, y: 435.2}
+        VoiceEvent:
+          Label: 
+          Value:
+            Guid:
+              Data1: 1897283032
+              Data2: 1306888824
+              Data3: 1730168463
+              Data4: -1967625427
+            Path: event:/VoiceOver/Narrator/Shop Prompts/LeaveShop
+        ProgressGraph:
+          Label: Progress Immediately
+          Value: 1
+        DialogueText:
+          ID:
+            Label: 
+            Value: 0
+          GuidID:
+            Value: 58dfe3cb-9ba1-45d5-b8a9-6abc336c0956
+          Text:
+          - LanguageType: 1
+            LanguageGenericType: 
+          - LanguageType: 2
+            LanguageGenericType: 
+          - LanguageType: 3
+            LanguageGenericType: 
+          - LanguageType: 4
+            LanguageGenericType: 
+          - LanguageType: 5
+            LanguageGenericType: 
+          - LanguageType: 6
+            LanguageGenericType: 
+          - LanguageType: 7
+            LanguageGenericType: 
+          - LanguageType: 8
+            LanguageGenericType: 
+          - LanguageType: 9
+            LanguageGenericType: 
+    - rid: 605580909105643980
+      type: {class: UIOverrideData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 11514328-caa0-40fe-8733-711f5b548c67
+        Position: {x: 1347.2, y: 586.39996}
+        overrideEvent:
+          Label: 
+          Value: {fileID: 11400000, guid: 1cfabfb9ede411847831b97ff9ad789a, type: 2}
+        buttonToOverride:
+          Label: 
+          Value: 16
+    - rid: 605580909105643981
+      type: {class: ListenData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 2501ee44-2c7f-4c20-a29a-e2ffa76ecc45
+        Position: {x: 1347.2, y: 321.6}
+        listenEventContainer:
+          Label: 
+          Value: {fileID: 11400000, guid: b2d340a40fbf54240afd367fe2ff873e, type: 2}
+    - rid: 605580909105643982
+      type: {class: DisableInputActionData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: dad82ef5-f70c-4f9c-9493-4ac449fb1728
+        Position: {x: 1347.2, y: 193.6}
+        ActionType:
+          Label: Action
+          Value: 0
+        DisableEnable:
+          Label: Enable/Disable
+          Value: 1

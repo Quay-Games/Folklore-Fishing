@@ -31,6 +31,13 @@ MonoBehaviour:
         SpawnChance: 0.33
       - FishName: 2
         SpawnChance: 0.34
+    BaitSelectAudio:
+      Guid:
+        Data1: -1751036424
+        Data2: 1219677751
+        Data3: -754223217
+        Data4: -75916562
+      Path: event:/SFX/BaitSFX/WormBaitIdle
   - ItemName: Cricket Bait
     ItemNameEvent:
       Guid:
@@ -48,6 +55,13 @@ MonoBehaviour:
       - FishName: 4
         SpawnChance: 0.5
     - PerLocationFishSpawnChance: []
+    BaitSelectAudio:
+      Guid:
+        Data1: -306073775
+        Data2: 1283962052
+        Data3: -347803755
+        Data4: 818896552
+      Path: event:/SFX/BaitSFX/CricketBaitIdle
   - ItemName: Leech Bait
     ItemNameEvent:
       Guid:
@@ -66,6 +80,13 @@ MonoBehaviour:
         SpawnChance: 0.33
       - FishName: 7
         SpawnChance: 0.34
+    BaitSelectAudio:
+      Guid:
+        Data1: -2134130286
+        Data2: 1214591248
+        Data3: 585164988
+        Data4: -178165460
+      Path: event:/SFX/BaitSFX/LeechBaitIdle
   - ItemName: Mussle Bait
     ItemNameEvent:
       Guid:
@@ -84,6 +105,13 @@ MonoBehaviour:
         SpawnChance: 0.33
       - FishName: 10
         SpawnChance: 0.34
+    BaitSelectAudio:
+      Guid:
+        Data1: 1812193420
+        Data2: 1175040479
+        Data3: 1880725685
+        Data4: -455227078
+      Path: event:/SFX/BaitSFX/Mussel
   - ItemName: Crank Bait
     ItemNameEvent:
       Guid:
@@ -98,3 +126,10 @@ MonoBehaviour:
     - PerLocationFishSpawnChance:
       - FishName: 11
         SpawnChance: 1
+    BaitSelectAudio:
+      Guid:
+        Data1: -1027771423
+        Data2: 1197377779
+        Data3: -1223549301
+        Data4: 1237785201
+      Path: event:/SFX/BaitSFX/CrankBaitIdle

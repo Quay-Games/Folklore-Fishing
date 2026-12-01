@@ -22,7 +22,7 @@ public class LevelController : AbstractState<LevelController.State> {
 
 	[field: SerializeField] public VoiceOverController VoiceOverController;
 	[field: SerializeField]	public FishView FishView { get; set; }
-	[field: SerializeField] public BaitView BaitView { get; set; }
+	[field: SerializeField] public BaitSelectUI BaitSelectUI { get; set; }
 	[field: SerializeField] public Transform LeftStrafeTransform { get; set; }
 	[field: SerializeField] public Transform RightStrafeTransform { get; set; }
 	[field: SerializeField] public Transform FishSpawnTransform { get; set; }
@@ -57,7 +57,8 @@ public class LevelController : AbstractState<LevelController.State> {
 				GameManager.Instance.EventSystem = eventSystem;
 				AudioManager.Instance.PlayMusic(levelMusic);
 				AudioManager.Instance.PlayAmbience(levelAmbience);
-				if(isTutorialLevel)
+				//THIS CURRENTLY IS ALWAYS TRUE FOR DEMO PURPOSES, BUT WILL NEED CHANGING LATER
+				if(ProgressionManager.Instance.inTutorial)
                 {
                     SetState(State.Cutscene);
                 }
@@ -72,7 +73,7 @@ public class LevelController : AbstractState<LevelController.State> {
 				SetState(State.AttatchBait);
 				break;
 			case State.AttatchBait:
-				this.BaitView.EnableBaitUI(true);
+				this.BaitSelectUI.EnableBaitUI(true);
 				break;
 			case State.IdleWithBait:
 				break;

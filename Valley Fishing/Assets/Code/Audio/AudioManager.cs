@@ -30,7 +30,7 @@ public class AudioManager : Singleton<AudioManager>
 	public List<EventReference> VoiceOverChain { get; set; } = new List<EventReference>();
 	public int VoiceOverChainPosition {	get; set; }
 	[field:SerializeField] public bool InVoiceOverChain { get; set;	}
-	private bool CanSkip { get; set; } = true;
+	public bool CanSkip { get; set; } = true;
 	private bool Paused { get {
 			bool paused;
 			gameplayBus.getPaused(out paused);
@@ -63,15 +63,16 @@ public class AudioManager : Singleton<AudioManager>
 		RuntimeManager.PlayOneShot(sound, position);
 	}
 
-	public void PlayBaitSound(bool play, int index) {
-		if (play) {
-			this.BaitEventInstance = CreateSFXInstance(FMODManager.Instance.BaitSounds[index]);
-			this.BaitEventInstance.start();
-		} else {
-			this.BaitEventInstance.stop(FMOD.Studio.STOP_MODE.IMMEDIATE);
-			this.BaitEventInstance.release();
-		}
+	public void PlayBaitSound(EventReference baitsound) {
+		this.BaitEventInstance = CreateSFXInstance(baitsound);
+		this.BaitEventInstance.start();
 	}
+
+	public void StopBaitSound()
+	{
+        this.BaitEventInstance.stop(FMOD.Studio.STOP_MODE.IMMEDIATE);
+        this.BaitEventInstance.release();
+    }
 
 	public void PlayUnspoolSound(bool play, float pitch) {
 		if (play) {

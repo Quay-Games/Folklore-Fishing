@@ -98,7 +98,7 @@ public class ItemDataButton : ButtonVoiceOverComponent
 			}
 			else {
 				int itemIndex = Array.IndexOf(InventoryManager.Instance.BaitDatas.Datas, this.ItemData.OwnedItemData);
-				GameManager.Instance.LevelController.BaitView.BaitSelected(itemIndex);
+				GameManager.Instance.LevelController.BaitSelectUI.BaitSelected(itemIndex);
 				int intemQuantity = InventoryManager.Instance.OwnedBaitTypeDatas[itemIndex].quantity;
 				for (int i = 0; i < FMODManager.Instance.GetNumber(intemQuantity).Count; i++) {
 					voiceoverChain.Add(FMODManager.Instance.GetNumber(intemQuantity)[i]);
@@ -135,7 +135,7 @@ public class ItemDataButton : ButtonVoiceOverComponent
 				GameManager.Instance.ShopController.BaitShop.BuyBait(baitIndex, baitQuantity);
 			}
 			else {
-				GameManager.Instance.LevelController.BaitView.BaitClicked(Array.IndexOf(InventoryManager.Instance.BaitDatas.Datas, this.ItemData.OwnedItemData));
+				GameManager.Instance.LevelController.BaitSelectUI.BaitClicked(Array.IndexOf(InventoryManager.Instance.BaitDatas.Datas, this.ItemData.OwnedItemData));
 			}
 		}
 		if (this.ItemData.OwnedItemData is InventionDatas.InventionData) {

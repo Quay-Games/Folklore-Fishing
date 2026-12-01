@@ -23,9 +23,10 @@ public class BaitDatas : ScriptableObject {
 	[System.Serializable]
 	public class BaitData : BaseItemData {
 		public FishSpawnChance[] FishSpawnChances;
-	}
+        public EventReference BaitSelectAudio;
+    }
 
-	public BaitData[] Datas;
+    public BaitData[] Datas;
     public void OnValidate()
     {
         List<string> baitNames = new List<string>();

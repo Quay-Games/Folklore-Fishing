@@ -791,11 +791,11 @@ MonoBehaviour:
   eventSystem: {fileID: 1015315668}
   levelMusic:
     Guid:
-      Data1: 1322761572
-      Data2: 1172901353
-      Data3: 1985929359
-      Data4: 942631019
-    Path: event:/Music/Boss Music
+      Data1: 655083191
+      Data2: 1176885309
+      Data3: -493826686
+      Data4: 363304719
+    Path: event:/Music/LevelOneMusic
   levelAmbience:
     Guid:
       Data1: 1146189055
@@ -807,7 +807,7 @@ MonoBehaviour:
   isTutorialLevel: 1
   VoiceOverController: {fileID: 0}
   <FishView>k__BackingField: {fileID: 723462215}
-  <BaitView>k__BackingField: {fileID: 1927175311}
+  <BaitSelectUI>k__BackingField: {fileID: 1403793705}
   <LeftStrafeTransform>k__BackingField: {fileID: 138858724}
   <RightStrafeTransform>k__BackingField: {fileID: 1474992087}
   <FishSpawnTransform>k__BackingField: {fileID: 1296795434}
@@ -1152,6 +1152,32 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2661308927965755550, guid: 854055ca5fe87dc4981440c052de869d, type: 3}
   m_PrefabInstance: {fileID: 4197993320271460983}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1403793703 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7066979999804064706, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+  m_PrefabInstance: {fileID: 1826855655696918473}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1403793705
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1403793703}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a56426d74d80d644b0b51b6bf47d8ce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  disabledFromNodeGraph: 0
+  itemButton: {fileID: 4867928617280849124, guid: b273168ea8c5bc846a5038a82ac85516, type: 3}
+  buttonParent: {fileID: 1403793703}
+  initialButton: {fileID: 0}
+  leaveShopButton: {fileID: 0}
+  listUsed: 1
+  navigationType: 0
+  ItemDataButtons: []
+  Buttons: []
 --- !u!114 &1420169550 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 9165407761711252546, guid: 854055ca5fe87dc4981440c052de869d, type: 3}
@@ -1486,7 +1512,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   uiItems:
   - {fileID: 723462215}
-  - {fileID: 1927175311}
+  - {fileID: 0}
   - {fileID: 163079790}
   - {fileID: 1445561318}
   - {fileID: 1801343678}
@@ -1599,17 +1625,6 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 49ec301f3bb22314295dbc13e684c442, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!114 &1927175311 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4378699412491670689, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
-  m_PrefabInstance: {fileID: 1826855655696918473}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 30fcc6cac09e41444898f26fbf05b456, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1001 &1932963184
@@ -1747,6 +1762,10 @@ PrefabInstance:
     - target: {fileID: 898201313859487033, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1519452099630316482, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2912664980422327928, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
       propertyPath: buttonType
@@ -1892,7 +1911,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: LevelCanvas
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 8424707600249137345, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+    - {fileID: 4378699412491670689, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
     m_RemovedGameObjects:
     - {fileID: 1978409900584288940, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
     - {fileID: 6313273526729662590, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
@@ -1911,7 +1932,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1173905145787020784, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1528413034}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7066979999804064706, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1403793705}
   m_SourcePrefab: {fileID: 100100000, guid: ed0993cd77f66f64cb34412caaaaa204, type: 3}
 --- !u!1001 &3142449377639618612
 PrefabInstance:

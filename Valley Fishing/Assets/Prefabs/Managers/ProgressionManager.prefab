@@ -49,14 +49,20 @@ MonoBehaviour:
   - isCompleted: 1
     nodeGraph: {fileID: 11400000, guid: f64bb5b40fc61bb45a1db8d394d12ae8, type: 2}
     sceneToLoad: 3
-  - isCompleted: 0
+  - isCompleted: 1
     nodeGraph: {fileID: 11400000, guid: f48bfc448021d43488b4ba1d845ca51e, type: 2}
     sceneToLoad: 2
-  - isCompleted: 0
+  - isCompleted: 1
     nodeGraph: {fileID: 11400000, guid: 15b953439b26087458fdaaac276f3dc2, type: 2}
     sceneToLoad: 3
+  - isCompleted: 1
+    nodeGraph: {fileID: 11400000, guid: b3acd22b7c054a6478cff1a646a26813, type: 2}
+    sceneToLoad: 2
+  - isCompleted: 0
+    nodeGraph: {fileID: 11400000, guid: d5c7a411e5d29874ba0da4b07d8a02f8, type: 2}
+    sceneToLoad: 3
   firstShopTutorialStock:
-    ShopStock:
+    Inventory:
     - quantity: 0
       OwnedItemData:
         ItemName: Worm Bait
@@ -118,7 +124,7 @@ MonoBehaviour:
         ItemSellPrice: 0
         ItemImage: {fileID: 21300000, guid: 0465b08ee75ac1a41a484479919dfebe, type: 3}
   secondShopTutorialStock:
-    ShopStock:
+    Inventory:
     - quantity: 0
       OwnedItemData:
         ItemName: Worm Bait
@@ -143,7 +149,7 @@ MonoBehaviour:
           Path: event:/VoiceOver/Narrator/BaitLines/CricketBait
         ItemSellPrice: 1
         ItemImage: {fileID: 21300000, guid: 740693aaf7561694eb4134fa998e79c4, type: 3}
-    - quantity: 5
+    - quantity: 3
       OwnedItemData:
         ItemName: Leech Bait
         ItemNameEvent:
@@ -155,7 +161,7 @@ MonoBehaviour:
           Path: event:/VoiceOver/Narrator/BaitLines/LeechBait
         ItemSellPrice: 2
         ItemImage: {fileID: 21300000, guid: 5f948334cba15c94c8ba124439b3d17e, type: 3}
-    - quantity: 5
+    - quantity: 3
       OwnedItemData:
         ItemName: Mussle Bait
         ItemNameEvent:
@@ -179,3 +185,4 @@ MonoBehaviour:
           Path: event:/VoiceOver/Narrator/BaitLines/CrankBait
         ItemSellPrice: 0
         ItemImage: {fileID: 21300000, guid: 0465b08ee75ac1a41a484479919dfebe, type: 3}
+  inTutorial: 1

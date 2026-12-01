@@ -9,8 +9,8 @@ public class ListForInventoryOfSize : ListenEvent
 {
     private enum GTLT
     {
-        GreaterThan,
-        LessThan
+        GreaterThanOrEqualTo,
+        LessThanOrEqualTo
     }
     [SerializeField] public ItemCategory chosenInventory;
     [SerializeField] private GTLT greaterThanOrLessThan;
@@ -27,7 +27,7 @@ public class ListForInventoryOfSize : ListenEvent
 
     public void CheckStock()
     {
-        if(greaterThanOrLessThan == GTLT.GreaterThan)
+        if(greaterThanOrLessThan == GTLT.GreaterThanOrEqualTo)
         {
             satisfied = Utilities.GetTotalItemsInInventoryCollection(listToCheck) >= inventorySize;
         } else

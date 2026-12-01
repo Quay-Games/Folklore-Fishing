@@ -13,18 +13,98 @@ MonoBehaviour:
   m_Name: Fishing Tutorial 2
   m_EditorClassIdentifier: 
   NodeLinkDatas:
+  - BaseNodeGuid: 6dd730c3-23d9-430d-a603-04f8bbce8f87
+    BasePortName: Output
+    TargetNodeGuid: 8662223a-735b-4992-a877-1b25cb5b52ff
+    TargetPortName: Input
   - BaseNodeGuid: 9f6f491b-4e78-4027-a658-37bcd228148f
     BasePortName: Output
-    TargetNodeGuid: ee5d2240-50b2-4132-a8a4-0133c0e514cd
+    TargetNodeGuid: 6dd730c3-23d9-430d-a603-04f8bbce8f87
     TargetPortName: Input
-  - BaseNodeGuid: ee5d2240-50b2-4132-a8a4-0133c0e514cd
+  - BaseNodeGuid: 8662223a-735b-4992-a877-1b25cb5b52ff
+    BasePortName: Output
+    TargetNodeGuid: a71f3cc1-cb66-441b-95d1-c2208b6c6fcb
+    TargetPortName: Input
+  - BaseNodeGuid: a71f3cc1-cb66-441b-95d1-c2208b6c6fcb
+    BasePortName: Output
+    TargetNodeGuid: 3b1d3f1c-00f0-40ce-9787-282d741b9dbf
+    TargetPortName: Input
+  - BaseNodeGuid: 9773d34d-72a1-4dce-a599-e6a2d323be11
+    BasePortName: Output
+    TargetNodeGuid: 36a84e96-67d6-4e89-be53-cf71aaa6f3c5
+    TargetPortName: Input
+  - BaseNodeGuid: 36a84e96-67d6-4e89-be53-cf71aaa6f3c5
+    BasePortName: Output
+    TargetNodeGuid: b90314d5-a8bf-4b68-a136-d33b1ce95e85
+    TargetPortName: Input
+  - BaseNodeGuid: 0084b359-6f89-4c32-9737-a59d8cd08aa7
+    BasePortName: Output
+    TargetNodeGuid: c4aafb79-b335-4e1b-8007-3d68b77ccf57
+    TargetPortName: Input
+  - BaseNodeGuid: c4aafb79-b335-4e1b-8007-3d68b77ccf57
+    BasePortName: Output
+    TargetNodeGuid: 40bbd634-ba44-4b79-8199-551fd1517fda
+    TargetPortName: Input
+  - BaseNodeGuid: 40bbd634-ba44-4b79-8199-551fd1517fda
+    BasePortName: Output
+    TargetNodeGuid: 7db87a01-744a-47f8-858c-75e20082a91f
+    TargetPortName: Input
+  - BaseNodeGuid: 7db87a01-744a-47f8-858c-75e20082a91f
+    BasePortName: Output
+    TargetNodeGuid: 42a4de80-af04-44bd-9acb-9da6b0739c46
+    TargetPortName: Input
+  - BaseNodeGuid: 42a4de80-af04-44bd-9acb-9da6b0739c46
+    BasePortName: Output
+    TargetNodeGuid: 4733feb0-951a-47a6-bdd5-8deca1f12b35
+    TargetPortName: Input
+  - BaseNodeGuid: 4733feb0-951a-47a6-bdd5-8deca1f12b35
+    BasePortName: Output
+    TargetNodeGuid: 29be1773-0757-414d-bdd5-62f1cbb1075e
+    TargetPortName: Input
+  - BaseNodeGuid: 29be1773-0757-414d-bdd5-62f1cbb1075e
     BasePortName: Output
     TargetNodeGuid: f36a8819-ed7d-4e3b-9807-47786ea24fb9
     TargetPortName: Input
+  - BaseNodeGuid: a3264a7f-09cb-4402-a8a3-8303118a91b5
+    BasePortName: Output
+    TargetNodeGuid: 9773d34d-72a1-4dce-a599-e6a2d323be11
+    TargetPortName: Input
+  - BaseNodeGuid: 3b1d3f1c-00f0-40ce-9787-282d741b9dbf
+    BasePortName: Output
+    TargetNodeGuid: a3264a7f-09cb-4402-a8a3-8303118a91b5
+    TargetPortName: Input
+  - BaseNodeGuid: 178589cd-397a-4b3d-8ed7-cbd45147857f
+    BasePortName: Output
+    TargetNodeGuid: 0084b359-6f89-4c32-9737-a59d8cd08aa7
+    TargetPortName: Input
+  - BaseNodeGuid: 7c7aeed0-5bc6-4c1f-a8d0-54a1ac639322
+    BasePortName: Output
+    TargetNodeGuid: 178589cd-397a-4b3d-8ed7-cbd45147857f
+    TargetPortName: Input
+  - BaseNodeGuid: b90314d5-a8bf-4b68-a136-d33b1ce95e85
+    BasePortName: Output
+    TargetNodeGuid: 7c7aeed0-5bc6-4c1f-a8d0-54a1ac639322
+    TargetPortName: Input
   NodeDatas:
+  - rid: 605580909105643804
   - rid: 605580595397656642
-  - rid: 605580667806810183
-  - rid: 605580667806810184
+  - rid: 605580909105643805
+  - rid: 605580909105643806
+  - rid: 605580909105643807
+  - rid: 605580909105643808
+  - rid: 605580909105643809
+  - rid: 605580909105643810
+  - rid: 605580909105643811
+  - rid: 605580909105643812
+  - rid: 605580909105643813
+  - rid: 605580909105643814
+  - rid: 605580909105643815
+  - rid: 605580909105643816
+  - rid: 605580909105643817
+  - rid: 605580909105643818
+  - rid: 605580909105643819
+  - rid: 605580909105643820
+  - rid: 605580909105643821
   references:
     version: 2
     RefIds:
@@ -32,20 +112,335 @@ MonoBehaviour:
       type: {class: StartData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 9f6f491b-4e78-4027-a658-37bcd228148f
-        Position: {x: 416, y: 316.80002}
-    - rid: 605580667806810183
+        Position: {x: 336, y: 188}
+    - rid: 605580909105643804
+      type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 6dd730c3-23d9-430d-a603-04f8bbce8f87
+        Position: {x: 336, y: 299.2}
+        VoiceEvent:
+          Label: 
+          Value:
+            Guid:
+              Data1: -529485050
+              Data2: 1135418676
+              Data3: -827329615
+              Data4: 2039422990
+            Path: event:/VoiceOver/Captain/GameIntroduction/3-GameplayTutorial2/1Backontheboat
+        ProgressGraph:
+          Label: Progress Immediately
+          Value: 0
+        DialogueText:
+          ID:
+            Label: 
+            Value: 0
+          GuidID:
+            Value: 49ec558b-ba2f-4677-8a89-92e7dc238fdc
+          Text:
+          - LanguageType: 1
+            LanguageGenericType: Back on the boat, lets use new baits
+          - LanguageType: 2
+            LanguageGenericType: 
+          - LanguageType: 3
+            LanguageGenericType: 
+          - LanguageType: 4
+            LanguageGenericType: 
+          - LanguageType: 5
+            LanguageGenericType: 
+          - LanguageType: 6
+            LanguageGenericType: 
+          - LanguageType: 7
+            LanguageGenericType: 
+          - LanguageType: 8
+            LanguageGenericType: 
+          - LanguageType: 9
+            LanguageGenericType: 
+    - rid: 605580909105643805
+      type: {class: GiveItemIfNotHadData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 8662223a-735b-4992-a877-1b25cb5b52ff
+        Position: {x: 336, y: 450.4}
+        ChosenItem:
+          Label: Item Category
+          listCategory: 1
+          enumTypeNames:
+          - FishName, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          - BaitName, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          - BaitName, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          selectedMemberName: CricketBait
+        amount:
+          Label: Amount
+          Value: 5
+    - rid: 605580909105643806
+      type: {class: LevelStateData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: a71f3cc1-cb66-441b-95d1-c2208b6c6fcb
+        Position: {x: 336, y: 578.39996}
+        LevelStateValues:
+          Label: Level State
+          Value: 3
+    - rid: 605580909105643807
+      type: {class: ListenData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 9773d34d-72a1-4dce-a599-e6a2d323be11
+        Position: {x: 576, y: 450.4}
+        listenEventContainer:
+          Label: 
+          Value: {fileID: 11400000, guid: 1eb7a3f995b819b449b441ce9e0b2b08, type: 2}
+    - rid: 605580909105643808
+      type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 36a84e96-67d6-4e89-be53-cf71aaa6f3c5
+        Position: {x: 576, y: 578.39996}
+        VoiceEvent:
+          Label: 
+          Value:
+            Guid:
+              Data1: -1192131168
+              Data2: 1216584918
+              Data3: -351600498
+              Data4: -1936340460
+            Path: event:/VoiceOver/Captain/GameIntroduction/3-GameplayTutorial2/2Theboataintmoving
+        ProgressGraph:
+          Label: Progress Immediately
+          Value: 0
+        DialogueText:
+          ID:
+            Label: 
+            Value: 0
+          GuidID:
+            Value: c11be561-39ce-40e3-a53a-073bcc3fa165
+          Text:
+          - LanguageType: 1
+            LanguageGenericType: Boat aint moving but the fish sure are
+          - LanguageType: 2
+            LanguageGenericType: 
+          - LanguageType: 3
+            LanguageGenericType: 
+          - LanguageType: 4
+            LanguageGenericType: 
+          - LanguageType: 5
+            LanguageGenericType: 
+          - LanguageType: 6
+            LanguageGenericType: 
+          - LanguageType: 7
+            LanguageGenericType: 
+          - LanguageType: 8
+            LanguageGenericType: 
+          - LanguageType: 9
+            LanguageGenericType: 
+    - rid: 605580909105643809
+      type: {class: ListenData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 0084b359-6f89-4c32-9737-a59d8cd08aa7
+        Position: {x: 1143.2, y: 200.8}
+        listenEventContainer:
+          Label: 
+          Value: {fileID: 11400000, guid: b9062f11ab5e8d44a938c67a1c540e74, type: 2}
+    - rid: 605580909105643810
+      type: {class: ListenData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: c4aafb79-b335-4e1b-8007-3d68b77ccf57
+        Position: {x: 1143.2, y: 300}
+        listenEventContainer:
+          Label: 
+          Value: {fileID: 11400000, guid: fc5180705e19aeb49b2f12655188d3be, type: 2}
+    - rid: 605580909105643811
+      type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 40bbd634-ba44-4b79-8199-551fd1517fda
+        Position: {x: 1143.2, y: 410.4}
+        VoiceEvent:
+          Label: 
+          Value:
+            Guid:
+              Data1: -2036832145
+              Data2: 1145466300
+              Data3: 361901478
+              Data4: -1435076460
+            Path: event:/VoiceOver/Captain/GameIntroduction/3-GameplayTutorial2/5I_llleaveyoutoit
+        ProgressGraph:
+          Label: Progress Immediately
+          Value: 0
+        DialogueText:
+          ID:
+            Label: 
+            Value: 0
+          GuidID:
+            Value: 2a21cd14-8daa-475e-8fcf-eab289037d29
+          Text:
+          - LanguageType: 1
+            LanguageGenericType: Ill leave you to it
+          - LanguageType: 2
+            LanguageGenericType: 
+          - LanguageType: 3
+            LanguageGenericType: 
+          - LanguageType: 4
+            LanguageGenericType: 
+          - LanguageType: 5
+            LanguageGenericType: 
+          - LanguageType: 6
+            LanguageGenericType: 
+          - LanguageType: 7
+            LanguageGenericType: 
+          - LanguageType: 8
+            LanguageGenericType: 
+          - LanguageType: 9
+            LanguageGenericType: 
+    - rid: 605580909105643812
+      type: {class: ListenData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 7db87a01-744a-47f8-858c-75e20082a91f
+        Position: {x: 1427.2, y: 201.6}
+        listenEventContainer:
+          Label: 
+          Value: {fileID: 11400000, guid: 0c44476ded1c1e6439000b7d2e5c19c0, type: 2}
+    - rid: 605580909105643813
+      type: {class: InputStateData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 42a4de80-af04-44bd-9acb-9da6b0739c46
+        Position: {x: 1427.2, y: 320}
+        InputStateValues:
+          Label: Input State
+          Value: 1
+    - rid: 605580909105643814
+      type: {class: VocalOverrideData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 4733feb0-951a-47a6-bdd5-8deca1f12b35
+        Position: {x: 1427.2, y: 435.2}
+        VoiceEvent:
+          Label: 
+          Value:
+            Guid:
+              Data1: 952113627
+              Data2: 1336054558
+              Data3: -100651892
+              Data4: -1086675410
+            Path: event:/VoiceOver/Captain/GameIntroduction/3-GameplayTutorial2/6Alright,allbaitusedup
+        VoiceEventScenario:
+          Label: Voice Line Scenario
+          Value: 0
+        ProgressGraph:
+          Label: Progress when line stars
+          Value: 0
+    - rid: 605580909105643815
+      type: {class: ProgressTutorialData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 29be1773-0757-414d-bdd5-62f1cbb1075e
+        Position: {x: 1740, y: 222.40001}
+    - rid: 605580909105643816
       type: {class: EndData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: f36a8819-ed7d-4e3b-9807-47786ea24fb9
-        Position: {x: 974.4, y: 316.80002}
+        Position: {x: 1750.4, y: 338.4}
         EndNodeType:
           Label: End State
           Value: 1
-    - rid: 605580667806810184
-      type: {class: EnterShopData, ns: , asm: Assembly-CSharp}
+    - rid: 605580909105643817
+      type: {class: CatchOverrideData, ns: , asm: Assembly-CSharp}
       data:
-        NodeGuid: ee5d2240-50b2-4132-a8a4-0133c0e514cd
-        Position: {x: 659.2, y: 296.80002}
-        selectedShop:
-          Label: Shop
+        NodeGuid: a3264a7f-09cb-4402-a8a3-8303118a91b5
+        Position: {x: 591.2, y: 338.4}
+        FishToCatch:
+          Label: Fish
+          Value: 4
+    - rid: 605580909105643818
+      type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 3b1d3f1c-00f0-40ce-9787-282d741b9dbf
+        Position: {x: 591.2, y: 188.8}
+        VoiceEvent:
+          Label: 
+          Value:
+            Guid:
+              Data1: -1687440807
+              Data2: 1321411644
+              Data3: -1629747283
+              Data4: 1530815386
+            Path: event:/VoiceOver/Narrator/Fishing Prompts/Cast rod prompt
+        ProgressGraph:
+          Label: Progress Immediately
+          Value: 1
+        DialogueText:
+          ID:
+            Label: 
+            Value: 0
+          GuidID:
+            Value: 67ac0764-a993-4d0e-9e0e-113b3a4aa13a
+          Text:
+          - LanguageType: 1
+            LanguageGenericType: Press to cast rod
+          - LanguageType: 2
+            LanguageGenericType: 
+          - LanguageType: 3
+            LanguageGenericType: 
+          - LanguageType: 4
+            LanguageGenericType: 
+          - LanguageType: 5
+            LanguageGenericType: 
+          - LanguageType: 6
+            LanguageGenericType: 
+          - LanguageType: 7
+            LanguageGenericType: 
+          - LanguageType: 8
+            LanguageGenericType: 
+          - LanguageType: 9
+            LanguageGenericType: 
+    - rid: 605580909105643819
+      type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 178589cd-397a-4b3d-8ed7-cbd45147857f
+        Position: {x: 850.4, y: 536.8}
+        VoiceEvent:
+          Label: 
+          Value:
+            Guid:
+              Data1: -2081797180
+              Data2: 1084815991
+              Data3: -1320036979
+              Data4: 481828737
+            Path: event:/VoiceOver/Captain/GameIntroduction/3-GameplayTutorial2/3Onyou_reright
+        ProgressGraph:
+          Label: Progress Immediately
           Value: 0
+        DialogueText:
+          ID:
+            Label: 
+            Value: 0
+          GuidID:
+            Value: 26363a51-8f94-4ff2-9153-522a5bebc6f9
+          Text:
+          - LanguageType: 1
+            LanguageGenericType: On your right
+          - LanguageType: 2
+            LanguageGenericType: 
+          - LanguageType: 3
+            LanguageGenericType: 
+          - LanguageType: 4
+            LanguageGenericType: 
+          - LanguageType: 5
+            LanguageGenericType: 
+          - LanguageType: 6
+            LanguageGenericType: 
+          - LanguageType: 7
+            LanguageGenericType: 
+          - LanguageType: 8
+            LanguageGenericType: 
+          - LanguageType: 9
+            LanguageGenericType: 
+    - rid: 605580909105643820
+      type: {class: ListenData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 7c7aeed0-5bc6-4c1f-a8d0-54a1ac639322
+        Position: {x: 861.6, y: 425.6}
+        listenEventContainer:
+          Label: 
+          Value: {fileID: 11400000, guid: 1eb7a3f995b819b449b441ce9e0b2b08, type: 2}
+    - rid: 605580909105643821
+      type: {class: CatchOverrideData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: b90314d5-a8bf-4b68-a136-d33b1ce95e85
+        Position: {x: 861.6, y: 320}
+        FishToCatch:
+          Label: Fish
+          Value: 3

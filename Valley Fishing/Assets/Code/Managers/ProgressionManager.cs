@@ -9,6 +9,7 @@ public class ProgressionManager : Singleton<ProgressionManager>
 	[SerializeField] public List<TutorialInstance> tutorialsCompleted;
 	[SerializeField] public BaitShopStock firstShopTutorialStock;
 	[SerializeField] public BaitShopStock secondShopTutorialStock;
+	public bool inTutorial = true;
 
     public void Start()
     {

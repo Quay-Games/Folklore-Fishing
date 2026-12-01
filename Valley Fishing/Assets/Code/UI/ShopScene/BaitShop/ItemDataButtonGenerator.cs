@@ -37,7 +37,7 @@ public abstract class ItemDataButtonGenerator : GameUIItem
 
 
 	#region Properties
-
+	protected List<OwnedItemTypeData> Items { get; set; }
 	[field:SerializeField]private List<ItemDataButton> ItemDataButtons = new List<ItemDataButton>();
    [field:SerializeField] private List<Button> Buttons = new List<Button>();
     private bool Initialized { get; set; }
@@ -80,8 +80,11 @@ public abstract class ItemDataButtonGenerator : GameUIItem
                 buttonType = UIType.BaitshopFish;
                 break;
         }
-		
-		List<bool> buttonsToEnable = new List<bool>();
+
+		//assign the list so we can use it later
+        Items = chosenList;
+
+        List<bool> buttonsToEnable = new List<bool>();
 		if (this.initialButton != null) {
 			if (!this.Initialized) {
 				this.Buttons.Add(initialButton);
