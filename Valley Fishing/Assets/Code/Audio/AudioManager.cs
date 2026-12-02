@@ -30,13 +30,15 @@ public class AudioManager : Singleton<AudioManager>
 	public List<EventReference> VoiceOverChain { get; set; } = new List<EventReference>();
 	public int VoiceOverChainPosition {	get; set; }
 	[field:SerializeField] public bool InVoiceOverChain { get; set;	}
-	private bool CanSkip { get; set; } = true;
+	public bool CanSkip { get; set; } = true;
 	private bool Paused { get {
 			bool paused;
 			gameplayBus.getPaused(out paused);
 			return paused;
 		} }
 	FMOD.Studio.Bus gameplayBus;
+
+	public Func<EventReference,bool> PlayLineInstead;
 
 	#endregion
 
@@ -61,15 +63,16 @@ public class AudioManager : Singleton<AudioManager>
 		RuntimeManager.PlayOneShot(sound, position);
 	}
 
-	public void PlayBaitSound(bool play, int index) {
-		if (play) {
-			this.BaitEventInstance = CreateSFXInstance(FMODManager.Instance.BaitSounds[index]);
-			this.BaitEventInstance.start();
-		} else {
-			this.BaitEventInstance.stop(FMOD.Studio.STOP_MODE.IMMEDIATE);
-			this.BaitEventInstance.release();
-		}
+	public void PlayBaitSound(EventReference baitsound) {
+		this.BaitEventInstance = CreateSFXInstance(baitsound);
+		this.BaitEventInstance.start();
 	}
+
+	public void StopBaitSound()
+	{
+        this.BaitEventInstance.stop(FMOD.Studio.STOP_MODE.IMMEDIATE);
+        this.BaitEventInstance.release();
+    }
 
 	public void PlayUnspoolSound(bool play, float pitch) {
 		if (play) {
@@ -92,7 +95,11 @@ public class AudioManager : Singleton<AudioManager>
 		}
 	}
 
-	public void PlayVoiceOver(EventReference voiceLineReference) {		
+	public void PlayVoiceOver(EventReference voiceLineReference) {
+		if(PlayLineInstead != null && PlayLineInstead(voiceLineReference))
+		{
+			return;
+		}
 		if (!this.InVoiceOverChain) {
 			List<EventReference> voicelines = new List<EventReference>();
 			voicelines.Add(voiceLineReference);
@@ -306,6 +313,8 @@ public class AudioManager : Singleton<AudioManager>
 			} else {
 				if (!this.Paused) {
 					this.InVoiceOverChain = false;
+					this.VoiceLineInProgress = false;
+
 					this.OnVoiceLineOver?.Invoke(false);
 				}
 			}

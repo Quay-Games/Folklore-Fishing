@@ -8,7 +8,6 @@ public class BaitBoard : ItemDataButtonGenerator {
 
 	[SerializeField] private GameObject baitBoardObject;
 	[SerializeField] private GameObject[] baitshopComponents;
-	
 
 	#endregion
 
@@ -16,13 +15,17 @@ public class BaitBoard : ItemDataButtonGenerator {
 	#region Properties
 
 	public bool Initialized { get; set; }
-	[field: SerializeField] public int[] BaitQuantities;
+    public override UIType ButtonType { get => UIType.BaitshopBaitBoard; set => throw new System.NotImplementedException(); }
 
-	#endregion
+    //[field: SerializeField] public int[] BaitQuantities;
 
-	#region Mono Behaviours
+    #endregion
+    private int indexOfFirstEnabledGO = -1;
 
-	public void Start() {
+
+    #region Mono Behaviours
+
+    public void Start() {
 		AudioManager.Instance.OnVoiceLineOver += InitiallizeBaitBoard;
 	}
 
@@ -46,11 +49,23 @@ public class BaitBoard : ItemDataButtonGenerator {
 			}
 		} else {
 			AudioManager.Instance.SetMusicParameter("BaitBoardVolume", 0);
-			for (int i = 0; i < baitshopComponents.Length; i++) {
-				baitshopComponents[i].SetActive(true);
-			}
-			GameManager.Instance.EventSystem.SetSelectedGameObject(baitshopComponents[0]);
-			this.Initialized = false;
+            indexOfFirstEnabledGO = -1;
+            for (int i = 0; i < baitshopComponents.Length; i++)
+            {
+                if (!baitshopComponents[i].GetComponent<GameUIItem>().disabledFromNodeGraph)
+                {
+                    if (indexOfFirstEnabledGO == -1)
+                    {
+                        indexOfFirstEnabledGO = i;
+                    }
+                    baitshopComponents[i].SetActive(true);
+                }
+            }
+            if (indexOfFirstEnabledGO != -1)
+            {
+                GameManager.Instance.EventSystem.SetSelectedGameObject(baitshopComponents[indexOfFirstEnabledGO]);
+            }
+            this.Initialized = false;
 			baitBoardObject.SetActive(false);
 		}
 		AudioManager.Instance.PlayOneShot(FMODManager.Instance.BaitBoardOpenClose);

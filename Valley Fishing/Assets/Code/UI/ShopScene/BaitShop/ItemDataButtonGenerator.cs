@@ -1,9 +1,11 @@
 using System.Collections.Generic;
+using System.Collections.ObjectModel;
 using System.Linq;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class ItemDataButtonGenerator : MonoBehaviour
+public abstract class ItemDataButtonGenerator : GameUIItem
+
 {
     #region Enums
 
@@ -35,7 +37,7 @@ public class ItemDataButtonGenerator : MonoBehaviour
 
 
 	#region Properties
-
+	protected List<OwnedItemTypeData> Items { get; set; }
 	[field:SerializeField]private List<ItemDataButton> ItemDataButtons = new List<ItemDataButton>();
    [field:SerializeField] private List<Button> Buttons = new List<Button>();
     private bool Initialized { get; set; }
@@ -45,30 +47,44 @@ public class ItemDataButtonGenerator : MonoBehaviour
 
     #region Mono Behaviours
 
-    public void OnEnable()
+    public new void OnEnable()
     {
+		base.OnEnable();
         List<OwnedItemTypeData> chosenList;
+		UIType buttonType;
         switch(listUsed)
         {
             case ListUsed.Fish:
                 chosenList = InventoryManager.Instance.OwnedFishTypeDatas;
+				buttonType = UIType.BaitshopFish;
                 break;
             case ListUsed.Bait:
+				//this if statement is actually an important distinction
 				if (GameManager.Instance.ShopController != null) {
-					chosenList = GetTempBaitListForSelling();
-				} else {
+					//this is the list of the bait shop's bait, and is used in the shop
+					chosenList = GameManager.Instance.ShopController.BaitShop.ShopStock.Inventory;
+                    buttonType = UIType.BaitshopBait;
+                }
+                else {
+					//this is the list of the player's bait, and is used in the level
 					chosenList = InventoryManager.Instance.OwnedBaitTypeDatas;
+					buttonType = UIType.LevelBaitSelect;
 				}
                 break;
 			case ListUsed.Inventions:
 				chosenList = InventionManager.Instance.CraftableInventions;
+				buttonType = UIType.InventorsItem;
 				break;
 			default:
                 chosenList = InventoryManager.Instance.OwnedFishTypeDatas;
+                buttonType = UIType.BaitshopFish;
                 break;
         }
-		
-		List<bool> buttonsToEnable = new List<bool>();
+
+		//assign the list so we can use it later
+        Items = chosenList;
+
+        List<bool> buttonsToEnable = new List<bool>();
 		if (this.initialButton != null) {
 			if (!this.Initialized) {
 				this.Buttons.Add(initialButton);
@@ -97,7 +113,9 @@ public class ItemDataButtonGenerator : MonoBehaviour
 				this.ItemDataButtons[i]= buttonInstance;
 				this.Buttons[i] = buttonInstance.Button;
 			}
-			buttonInstance.AssignData(chosenList[i]);				
+			//here is where we assign the button types to the buttons, needed for the UI types of nodes
+			buttonInstance.buttonType = buttonType;
+            buttonInstance.AssignData(chosenList[i]);				
 		}
 		Utilities.DisableUnusedButtons(buttonsToEnable, this.Buttons);
 		if (navigationType == NavigationType.Horizontal) {
@@ -119,25 +137,6 @@ public class ItemDataButtonGenerator : MonoBehaviour
                 return;
             }
         }
-    }
-
-    #endregion
-
-
-    #region Methods 
-    //This list is representative of the shopkeeper's stock, because we havent figured out representing it proper
-    //This will be removed
-
-    public virtual List<OwnedItemTypeData> GetTempBaitListForSelling(){
-		List<OwnedItemTypeData> tempBaitListForSelling = new List<OwnedItemTypeData>();
-		for (int i = 0; i < CheatManager.Instance.TempBaitBoardDatas.Count; i++) {
-			OwnedItemTypeData baitData = new OwnedItemTypeData();
-			baitData.OwnedItemData =	InventoryManager.Instance.OwnedBaitTypeDatas[CheatManager.Instance.TempBaitBoardDatas[i].BaitIndex].OwnedItemData;
-			baitData.quantity = CheatManager.Instance.TempBaitBoardDatas[i].BaitAmount;
-			tempBaitListForSelling.Add(baitData);
-			GameManager.Instance.ShopController.BaitShop.BaitBoard.BaitQuantities[CheatManager.Instance.TempBaitBoardDatas[i].BaitIndex] = CheatManager.Instance.TempBaitBoardDatas[i].BaitAmount;
-		}
-		return tempBaitListForSelling;
     }
 
     #endregion

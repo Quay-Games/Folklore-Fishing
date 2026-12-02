@@ -9,7 +9,6 @@ public class BaitButton : MonoBehaviour {
 	#region Serialized Fields
 
 	[SerializeField] private int baitIndex;
-	[SerializeField] private BaitView baitView;
 	[SerializeField] private ButtonVoiceOverComponent buttonVoiceOverComponent;
 	[SerializeField] private TMP_Text baitCountText;
 
@@ -36,8 +35,8 @@ public class BaitButton : MonoBehaviour {
 
 	#region Public Methods
 
-	public void SelectBait(ButtonType buttonType, ButtonVoiceOverComponent buttonVoiceOverComponent) {
-		baitView.BaitSelected(baitIndex);
+	public void SelectBait(UIType buttonType, ButtonVoiceOverComponent buttonVoiceOverComponent) {
+		GameManager.Instance.LevelController.BaitSelectUI.BaitSelected(baitIndex);
 		if (AudioManager.Instance.VoiceLineInProgress) {
 			return;
 		}
@@ -51,7 +50,7 @@ public class BaitButton : MonoBehaviour {
 	}
 
 	public void ClickBait() {
-		baitView.BaitClicked(baitIndex);
+        GameManager.Instance.LevelController.BaitSelectUI.BaitClicked(baitIndex);
 	}
 
 	#endregion

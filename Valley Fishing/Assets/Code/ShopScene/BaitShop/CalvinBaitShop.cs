@@ -10,7 +10,8 @@ public class CalvinBaitShop : Shop {
 
 	#region Serialized Fields
 
-	[SerializeField] private GameObject baitShopObject;
+	[SerializeField] public BaitShopStock ShopStock;
+    [SerializeField] private GameObject baitShopObject;
 	[SerializeField] protected FishBoard fishBoard;
 	[SerializeField] protected BaitBoard baitBoard;
 	[SerializeField] protected ButtonVoiceOverComponent fishBoardButton;
@@ -39,7 +40,15 @@ public class CalvinBaitShop : Shop {
     public override void Start()
     {
 		base.Start();
-		fishBoardButton.SelectAction += FishBoardSelected;
+		ShopStock = ProgressionManager.Instance.GetCurrentBaitShopStock();
+        var baitCatalog = InventoryManager.Instance.BaitDatas.Datas;
+
+        for (int i = 0; i < ShopStock.Inventory.Count; i++)
+        {
+            ShopStock.Inventory[i].OwnedItemData = baitCatalog[i];
+        }
+
+        fishBoardButton.SelectAction += FishBoardSelected;
 		fishBasketButton.SelectAction += FishBasketSelected;
 		baitBoardButton.SelectAction += BaitBoardSelected;
 		leaveShopButton.SelectAction += LeaveShopSelected;
@@ -123,19 +132,17 @@ public class CalvinBaitShop : Shop {
 	}
 
 	public virtual void BuyBait(int baitIndex, int sellQuantity) {
-		if(baitBoard.BaitQuantities[baitIndex] == 0) {
-			Debug.Log("here");
+		if (ShopStock.Inventory[baitIndex].quantity == 0) {
 			AudioManager.Instance.PlayOneShot(FMODManager.Instance.ClickError);
 			return;
 		}
 		if (InventoryManager.Instance.BaitDatas.Datas[baitIndex].ItemSellPrice * sellQuantity > GameManager.Instance.Money) {
-			Debug.Log("here");
 			AudioManager.Instance.PlayOneShot(FMODManager.Instance.ClickError);
 			return;
 		}
 		GameManager.Instance.Money -= InventoryManager.Instance.BaitDatas.Datas[baitIndex].ItemSellPrice * sellQuantity;
 		InventoryManager.Instance.OwnedBaitTypeDatas[baitIndex].quantity += sellQuantity;
-		baitBoard.BaitQuantities[baitIndex] -= sellQuantity;
+		ShopStock.Inventory[baitIndex].quantity -= sellQuantity;
 		AudioManager.Instance.PlayOneShot(FMODManager.Instance.MoneyEarnt);
 		List<EventReference> voiceOverChain = new List<EventReference>();
 		voiceOverChain.Add(FMODManager.Instance.BaitShopBoughtBait);
@@ -159,6 +166,7 @@ public class CalvinBaitShop : Shop {
 
 
 		#region Private Methods
+
 
 	private void PerformSellFish(int fishIndex) {
 		InventoryManager.Instance.OwnedFishTypeDatas[fishIndex].quantity = 0;
@@ -187,18 +195,18 @@ public class CalvinBaitShop : Shop {
 			OpenFishBoard();
 		}
 	}
-    public virtual void FishBasketSelected(ButtonType buttonType, ButtonVoiceOverComponent buttonVoiceOverComponent) {
+    public virtual void FishBasketSelected(UIType buttonType, ButtonVoiceOverComponent buttonVoiceOverComponent) {
 		StartCoroutine(RunBeginLerp(lerpTransforms[0]));
     }
 
-    public virtual void FishBoardSelected(ButtonType buttonType, ButtonVoiceOverComponent buttonVoiceOverComponent) {
+    public virtual void FishBoardSelected(UIType buttonType, ButtonVoiceOverComponent buttonVoiceOverComponent) {
         StartCoroutine(RunBeginLerp(lerpTransforms[1]));
     }	
 
-	public virtual void BaitBoardSelected(ButtonType buttonType, ButtonVoiceOverComponent buttonVoiceOverComponent) {
+	public virtual void BaitBoardSelected(UIType buttonType, ButtonVoiceOverComponent buttonVoiceOverComponent) {
         StartCoroutine(RunBeginLerp(lerpTransforms[2]));
     }
-	public virtual void LeaveShopSelected(ButtonType buttonType, ButtonVoiceOverComponent buttonVoiceOverComponent) {
+	public virtual void LeaveShopSelected(UIType buttonType, ButtonVoiceOverComponent buttonVoiceOverComponent) {
         StartCoroutine(RunBeginLerp(lerpTransforms[3]));
     }
     private IEnumerator RunBeginLerp(Transform lerpTransform) {

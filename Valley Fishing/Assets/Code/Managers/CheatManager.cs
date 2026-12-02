@@ -245,7 +245,6 @@ public class CheatManager : Singleton<CheatManager>
 
     private void ShowCalvinShopTutorialCheats() {
 		if (SceneManager.GetActiveScene().name == LevelManager.CalvinShore) {
-			Debug.Log("here");
             for (int i = 0; i < calvinShoreCheats.CaughtFish.Length; i++) {
                 foreach (var fish in calvinShoreCheats.CaughtFish) {
                     InventoryManager.Instance.OwnedFishTypeDatas[fish.FishIndex].quantity = fish.FishAmount;

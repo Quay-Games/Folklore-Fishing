@@ -17,19 +17,7 @@ public class FishDatas : ScriptableObject {
 		public float StrafeSpeed;
 		public float SwimAwaySpeed;
 		public float StrafedSwimAwaySpeed;
-		public enum ActivityLevel {
-			none,
-			calm,
-			medium,
-			active
-		}
 		public List<ActivityLevel> ActivityLevels;
-
-		public enum MovementDirection {
-			none,
-			left,
-			right
-		}
 		public List<MovementDirection> MovementDirections;
 		public EventReference fishCatchAudio;
 		public EventReference icthyologistInfoAudio;
@@ -59,7 +47,7 @@ public class FishDatas : ScriptableObject {
 		}
 
 		sb.AppendLine("}");
-		File.WriteAllText("Assets/Code/FishNames.cs", sb.ToString());
+		File.WriteAllText("Assets/Code/ScriptableObjects/Enums/FishNames.cs", sb.ToString());
 
 		AssetDatabase.Refresh();
 	}

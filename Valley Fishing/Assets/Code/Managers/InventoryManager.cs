@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Collections.ObjectModel;
 using System.Threading;
 using UnityEngine;
 using static InventoryManager;
@@ -8,8 +9,8 @@ public class InventoryManager : Singleton<InventoryManager> {
 
 
 	public FishDatas FishDatas;
-	public List<OwnedItemTypeData> OwnedFishTypeDatas;
-	public List<OwnedItemTypeData> OwnedLootTypeDatas;
+	public List<OwnedItemTypeData> OwnedFishTypeDatas = new List<OwnedItemTypeData>();
+	public List<OwnedItemTypeData> OwnedLootTypeDatas = new List<OwnedItemTypeData>();
     public int TotalOwnedFish
     {
         get
@@ -42,7 +43,7 @@ public class InventoryManager : Singleton<InventoryManager> {
 	}
 
 	public BaitDatas BaitDatas;
-	public List<OwnedItemTypeData> OwnedBaitTypeDatas;
+	public List<OwnedItemTypeData> OwnedBaitTypeDatas = new List<OwnedItemTypeData>();
 
 	public int TotalOwnedBaits { get
 		{
@@ -113,17 +114,58 @@ public class InventoryManager : Singleton<InventoryManager> {
             baitTypeData.quantity = 0;
             baitTypeData.OwnedItemData = this.BaitDatas.Datas[i];
 			OwnedBaitTypeDatas.Add(baitTypeData);
-
         }
 	}
 	public FishDatas.FishData GetLoot(FishName lootname) {
 		for (int i = 0; i < this.FishDatas.Datas.Length; i++) {
 			string itemName = this.FishDatas.Datas[i].ItemName.Replace(" ", "");
-			//Debug.Log(this.FishDatas.Datas[i].ItemName. + " " + lootname.ToString());
 			if (itemName == lootname.ToString()) {
 				return this.FishDatas.Datas[i];
 			}
 		}
 		return null;
 	}
+
+	public void GiveBait(BaitName name, int quantity)
+	{
+		for(int i = 0; i < this.OwnedBaitTypeDatas.Count; i++)
+        {
+            if (this.OwnedBaitTypeDatas[i].OwnedItemData.ItemName.Replace(" ", "").Equals(name.ToString()))
+            {
+                this.OwnedBaitTypeDatas[i].quantity += quantity;
+                return;
+            }
+        }
+    }
+
+	public void SetBaitIfNotHad(BaitName name, int quantity)
+    {
+        for (int i = 0; i < this.OwnedBaitTypeDatas.Count; i++)
+        {
+            if (this.OwnedBaitTypeDatas[i].OwnedItemData.ItemName.Replace(" ", "").Equals(name.ToString()))
+            {
+                if (this.OwnedBaitTypeDatas[i].quantity < quantity)
+                {
+                    this.OwnedBaitTypeDatas[i].quantity = quantity;
+                }
+                return;
+            }
+        }
+    }
+
+	public void SetFishIfNotHad(FishName name, int quantity)
+    {
+        for (int i = 0; i < this.OwnedFishTypeDatas.Count; i++)
+        {
+            if (this.OwnedFishTypeDatas[i].OwnedItemData.ItemName.Replace(" ", "").Equals(name.ToString()))
+            {
+                if (this.OwnedFishTypeDatas[i].quantity < quantity)
+                {
+                    this.OwnedFishTypeDatas[i].quantity = quantity;
+                }
+                return;
+            }
+        }
+    }
+
 }

@@ -13,7 +13,6 @@ GameObject:
   - component: {fileID: 1359991206313163371}
   - component: {fileID: 4810410356288079183}
   - component: {fileID: 1718675116493290000}
-  - component: {fileID: 1125419681295227850}
   - component: {fileID: 2155652875499448758}
   m_Layer: 5
   m_Name: IcthyollogistFishButton
@@ -166,53 +165,6 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
---- !u!114 &1125419681295227850
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 390272350428675476}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 18ba7f5e6d0a21645877ebc02e31c141, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Button: {fileID: 4810410356288079183}
-  FishName: {fileID: 7857655264246503709}
-  FishImage: {fileID: 4973910755937419676}
-  SellPrice: {fileID: 0}
-  FishData:
-    FishName: 
-    Sprite: {fileID: 0}
-    SellPrice: 0
-    IsFailable: 0
-    ReelInSpeed: 0
-    SwimAwaySpeed: 0
-    StrafedSwimAwaySpeed: 0
-    ActivityLevels: 
-    movementDirections: 
-    fishNameAudio:
-      Guid:
-        Data1: 0
-        Data2: 0
-        Data3: 0
-        Data4: 0
-      Path: 
-    fishCatchAudio:
-      Guid:
-        Data1: 0
-        Data2: 0
-        Data3: 0
-        Data4: 0
-      Path: 
-    icthyologistInfoAudio:
-      Guid:
-        Data1: 0
-        Data2: 0
-        Data3: 0
-        Data4: 0
-      Path: 
 --- !u!114 &2155652875499448758
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -225,6 +177,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ec62c5c0b77e46d4e8dfcc4e967fa96e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  disabledFromNodeGraph: 0
   buttonType: 0
   HoverButtonSoundEventReference:
     Guid:
@@ -233,8 +186,14 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
+  hoverEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  clickEvent:
+    m_PersistentCalls:
+      m_Calls: []
   fishDatas: {fileID: 11400000, guid: 61aa947a85ef66a4a9549ce4ed873bb6, type: 2}
-  fishDataButton: {fileID: 1125419681295227850}
+  itemDataButton: {fileID: 0}
 --- !u!1 &736030894137359783
 GameObject:
   m_ObjectHideFlags: 0

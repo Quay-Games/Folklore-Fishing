@@ -5,20 +5,22 @@ using UnityEngine.Events;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-public class ButtonVoiceOverComponent : MonoBehaviour, IPointerEnterHandler, ISelectHandler, IMoveHandler, ISubmitHandler 
+public class ButtonVoiceOverComponent : GameUIItem, IPointerEnterHandler, ISelectHandler, IMoveHandler, ISubmitHandler
 {
 	#region Serialised Fields
-	[SerializeField] protected ButtonType buttonType;
+	[SerializeField] public UIType buttonType;
     [SerializeField] protected EventReference HoverButtonSoundEventReference;
 	[SerializeField] protected UnityEvent hoverEvent;
 	[SerializeField] protected UnityEvent clickEvent;
+	//im just gonna keep this one separate so we dont unlink all the buttons in the scene
+    public override UIType ButtonType { get => buttonType; set => buttonType = value; }
 
     #endregion
 
 
     #region Properties
 
-    public Action<ButtonType, ButtonVoiceOverComponent> SelectAction { get; set; }
+    public Action<UIType, ButtonVoiceOverComponent> SelectAction { get; set; }
 	private Button ButtonReference { get; set; }
 	public bool TutorialTriggered { get; set; }
 	public Button Button {
@@ -30,9 +32,9 @@ public class ButtonVoiceOverComponent : MonoBehaviour, IPointerEnterHandler, ISe
 		}
 	}
 
-	#endregion
+    #endregion
 
-	public virtual void OnPointerEnter(PointerEventData eventData) {
+    public virtual void OnPointerEnter(PointerEventData eventData) {
 		GameManager.Instance.LastSelectedButton = gameObject;
 		DoHoverEffect(); 
 	}
@@ -94,7 +96,14 @@ public class ButtonVoiceOverComponent : MonoBehaviour, IPointerEnterHandler, ISe
 	}
 
 	public virtual bool ButtonClicked(bool buttonInteractable) {
-		clickEvent?.Invoke();
+		//this is where a UI override node could step in
+        if (!base.AllowUIPress(ButtonType))
+        {
+			//returns true because some subclasses of this will stop if true returns from this function,
+			//which is what we want
+            return true;
+        }
+        clickEvent?.Invoke();
 		return buttonInteractable;
 	}
 }

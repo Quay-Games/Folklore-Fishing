@@ -1,5 +1,6 @@
 using FMOD.Studio;
 using FMODUnity;
+using System;
 using System.Collections;
 using System.Linq;
 using TMPro;
@@ -7,31 +8,33 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-public class FishView : MonoBehaviour {
+public class FishView : GameUIItem {
 
 	#region Serialized Fields
 
 	[SerializeField] private Image fishImage;
-	[SerializeField] private GameObject star;
 	[SerializeField] private TMP_Text fishText;
 	[SerializeField]private string[] fishCaughtTexts;
-	[SerializeField] private float writeSpeed;
+    public Action FishCatchLineToPlay { get; set; }
 
-	#endregion
+    #endregion
 
+    #region Public Properties
+    public override UIType ButtonType { get => UIType.LevelCatchUI; set => throw new System.NotImplementedException(); }
+    #endregion
 
-	#region Mono Behaviours
+    #region Mono Behaviours
 
-	public void Start() {
-		GameManager.Instance.InputController.OnClick -= DisableFishUI;
+    public void Start() {
+        GameManager.Instance.InputController.OnClick -= DisableFishUI;
 		GameManager.Instance.InputController.OnSkip -= DisableFishUI;
 		GameManager.Instance.InputController.OnClick += DisableFishUI;
 		GameManager.Instance.InputController.OnSkip += DisableFishUI;
 		AudioManager.Instance.OnVoiceLineOver -= DisableUI;
 		AudioManager.Instance.OnVoiceLineOver += DisableUI;
-	}
+    }
 
-	public void OnDestroy() {
+    public void OnDestroy() {
 		if(GameManager.Instance == null) {
 			return;
 		}
@@ -40,29 +43,47 @@ public class FishView : MonoBehaviour {
 		AudioManager.Instance.OnVoiceLineOver -= DisableUI;
 	}
 
-	#endregion
+    #endregion
 
 
-	#region Public Methods
+    #region Public Methods
 
-	public void EnableFishUI(bool enable) {
+    public void EnableFishUI(bool enable) {
 		fishImage.sprite = GameManager.Instance.CurrentFish.FishData.ItemImage;
 		fishImage.gameObject.SetActive(enable);
-		star.SetActive(enable);
-		int randomCaughtTextIndex = Random.Range(0, fishCaughtTexts.Length);
+		int randomCaughtTextIndex = UnityEngine.Random.Range(0, fishCaughtTexts.Length);
 		fishText.text = fishCaughtTexts[randomCaughtTextIndex] + " " + GameManager.Instance.CurrentFish.FishData.ItemName + "!";
 		fishText.gameObject.SetActive(enable);
-		StartCoroutine(WriteText());		
 		if (enable) {
-			PlayCorrectFishCatchSFX();
-			AudioManager.Instance.PlayVoiceOver(GameManager.Instance.CurrentFish.FishData.fishCatchAudio);
-		}	else {
-			if(InventoryManager.Instance.TotalOwnedBaits == 0) {
+			base.OnEnable();
+            PlayCorrectFishCatchSFX();
+			//if we have a vocal override node listening, then we fire the event for it to play its own line
+			if(FishCatchLineToPlay != null)
+            {
+                FishCatchLineToPlay.Invoke();
+            } else
+			{
+				AudioManager.Instance.PlayVoiceOver(GameManager.Instance.CurrentFish.FishData.fishCatchAudio);
+			}
+
+        }	else {
+            base.OnDisable();
+
+            if (InventoryManager.Instance.TotalOwnedBaits == 0 && !ProgressionManager.Instance.inTutorial) {
 				SceneManager.LoadScene(LevelManager.CalvinShore);
 				return;
-			}
-			GameManager.Instance.LevelController.SetState(LevelController.State.Idle);
-		}
+			} else
+			{
+				if(InventoryManager.Instance.TotalOwnedBaits == 0 && ProgressionManager.Instance.inTutorial)
+				{
+                    GameManager.Instance.LevelController.SetState(LevelController.State.Cutscene);
+                } else
+				{
+
+                    GameManager.Instance.LevelController.SetState(LevelController.State.Idle);
+                }
+            }
+        }
 	}
 
 	#endregion
@@ -71,7 +92,7 @@ public class FishView : MonoBehaviour {
 	#region Private Methods
 
 	private void DisableUI(bool value) {
-		if (GameManager.Instance.LevelController.CurrentState == LevelController.State.FishCaught) {
+		if (GameManager.Instance.LevelController.CurrentState == LevelController.State.FishCaught && AudioManager.Instance.CanSkip) {
 			EnableFishUI(false);
 		}
 	}
@@ -109,17 +130,6 @@ public class FishView : MonoBehaviour {
                 break;
         }
     }
-
-	private IEnumerator WriteText() {
-		string text = fishText.text;
-		fishText.text = "";
-		string currentText = "";
-		for (int i = 0; i < text.ToCharArray().Length; i++) {
-			currentText += text.ToCharArray()[i];
-			yield return new WaitForSeconds(writeSpeed);
-			fishText.text = currentText;
-		}
-	}
 
 	#endregion
 

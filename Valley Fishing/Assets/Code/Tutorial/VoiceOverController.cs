@@ -145,6 +145,7 @@ public class VoiceOverController : MonoBehaviour
 	}
 
 	public virtual void VoiceOverFinished(bool skipped) {
+		Debug.Log("VOController thing");
 		switch (this.LevelController.CurrentState) {
 			case LevelController.State.Cutscene:
 				LevelController.SetState(LevelController.State.Idle);
@@ -157,7 +158,7 @@ public class VoiceOverController : MonoBehaviour
 		}
 	}
 
-	public virtual void FishStrafed(FishDatas.FishData.MovementDirection movementDirection) {
+	public virtual void FishStrafed(MovementDirection movementDirection) {
 
 	}
 

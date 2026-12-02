@@ -24,7 +24,8 @@ public class InputController : AbstractState<InputController.State> {
 			case State.Default:
 				GameManager.Instance.InputController = this;
 				this.InputTypes = new List<InputType> { keyboard, controller };
-				StartCoroutine(EnableSceneSwitching());
+				StartCoroutine(EnableSceneSwitching());	
+				//why is this set here?
 				SetState(State.ReelingLocked);
 				break;
 			case State.ReelingLocked:
@@ -157,12 +158,16 @@ public class InputController : AbstractState<InputController.State> {
 	public float TimeSinceLastKeyboardReel { get; set; }
 	public bool IsSFXMuted { get; set; }
 
-	#endregion
+    #endregion
 
+    #region Variables
+    public bool skipAllowed = true;
 
-	#region Mono Behaviours
+    #endregion
 
-	public void Start() {
+    #region Mono Behaviours
+
+    public void Start() {
 		if (Mouse.current != null) {
 			InputSystem.DisableDevice(Mouse.current);
 		}
@@ -279,7 +284,7 @@ public class InputController : AbstractState<InputController.State> {
 	}
 
 	public void Skip(InputAction.CallbackContext context) {
-		if (context.performed) {
+		if (context.performed && skipAllowed) {
 			if (!AudioManager.Instance.VoiceLineInProgress) {
 				OnSkip?.Invoke();
 			}

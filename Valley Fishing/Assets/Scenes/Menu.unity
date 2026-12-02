@@ -1545,6 +1545,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b64e1ecfa4b8dc4fae5c109382afdc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  disabledFromNodeGraph: 0
+  buttonType: 0
   HoverButtonSoundEventReference:
     Guid:
       Data1: 0
@@ -1552,6 +1554,12 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
+  hoverEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  clickEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &603940063
 GameObject:
   m_ObjectHideFlags: 0
@@ -1605,6 +1613,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 05880924bac352544a27967ee7337503, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  disabledFromNodeGraph: 0
+  buttonType: 0
   HoverButtonSoundEventReference:
     Guid:
       Data1: -647395532
@@ -1612,7 +1622,24 @@ MonoBehaviour:
       Data3: -547370820
       Data4: -1273160417
     Path: event:/VoiceOver/Narrator/Menus/Play
-  <LevelToLoad>k__BackingField: 1
+  hoverEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  clickEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2133821790}
+        m_TargetAssemblyTypeName: ProgressionManager, Assembly-CSharp
+        m_MethodName: wipeProgressAndRestart
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &603940066
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2270,6 +2297,67 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 83a52f5544583ba4087abec2f6ca1d2f, type: 3}
+--- !u!1001 &1159097404
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: inTutorial
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4718785101503844028, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4718785101503844028, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4718785101503844028, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4718785101503844028, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4718785101503844028, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4718785101503844028, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4718785101503844028, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4718785101503844028, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4718785101503844028, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4718785101503844028, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6575592843998661093, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: m_Name
+      value: ProgressionManager
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
 --- !u!1 &1180444898
 GameObject:
   m_ObjectHideFlags: 0
@@ -3106,6 +3194,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b64e1ecfa4b8dc4fae5c109382afdc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  disabledFromNodeGraph: 0
+  buttonType: 0
   HoverButtonSoundEventReference:
     Guid:
       Data1: 0
@@ -3113,6 +3203,12 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
+  hoverEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  clickEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1660997492
 GameObject:
   m_ObjectHideFlags: 0
@@ -3815,6 +3911,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2efe742fed2fa5745abf17f397eb3525, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  disabledFromNodeGraph: 0
+  buttonType: 0
   HoverButtonSoundEventReference:
     Guid:
       Data1: -1666214807
@@ -3822,6 +3920,12 @@ MonoBehaviour:
       Data3: 248153747
       Data4: -607383618
     Path: event:/VoiceOver/Narrator/DemoEndScreen/Wishlist
+  hoverEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  clickEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &2024738962
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3928,6 +4032,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b64e1ecfa4b8dc4fae5c109382afdc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  disabledFromNodeGraph: 0
+  buttonType: 0
   HoverButtonSoundEventReference:
     Guid:
       Data1: -1666214807
@@ -3935,6 +4041,12 @@ MonoBehaviour:
       Data3: 248153747
       Data4: -607383618
     Path: event:/VoiceOver/Narrator/DemoEndScreen/Wishlist
+  hoverEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  clickEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &2024738964
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4144,6 +4256,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   <CurrentState>k__BackingField: 0
+  lastKeyboardReelInput: 0
   clickVibration: {x: 0, y: 0}
   contrllerReelCalculationTime: 0
   playerInput: {fileID: 2085541160}
@@ -4151,7 +4264,7 @@ MonoBehaviour:
   blackObject: {fileID: 0}
   playerArms: {fileID: 0}
   rodLineComponent: {fileID: 0}
-  mouse:
+  keyboard:
     reelStateThresholds: []
     HorizontalSpeed: 0
     ReelInput: 0
@@ -4163,6 +4276,7 @@ MonoBehaviour:
     ReelSpeed: 0
   <SelectionManuallySet>k__BackingField: 0
   <ReelLevel>k__BackingField: 0
+  skipAllowed: 1
 --- !u!4 &2085541159
 Transform:
   m_ObjectHideFlags: 0
@@ -4419,6 +4533,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2117421069}
   m_CullTransparentMesh: 1
+--- !u!114 &2133821790 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+  m_PrefabInstance: {fileID: 1159097404}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68156e76730658143a1a4b23a4f66100, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -4438,3 +4563,4 @@ SceneRoots:
   - {fileID: 1260106328}
   - {fileID: 2032342142}
   - {fileID: 451215713}
+  - {fileID: 1159097404}

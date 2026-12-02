@@ -120,7 +120,7 @@ MonoBehaviour:
         Data3: 1339246760
         Data4: 1755121227
       Path: event:/VoiceOver/Narrator/Fish Lines/Eel
-    ItemSellPrice: 2
+    ItemSellPrice: 3
     ItemImage: {fileID: 21300000, guid: 860c3c0e34d19e341801e8967d5d423b, type: 3}
     IsLoot: 0
     IsFailable: 0

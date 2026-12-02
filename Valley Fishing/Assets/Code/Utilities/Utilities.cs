@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Collections.ObjectModel;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -76,6 +77,16 @@ public static class Utilities
 		//	leaveShopButton.navigation = leaveShopNavigation;
 		//}
 	}
+
+	public static int GetTotalItemsInInventoryCollection(List<OwnedItemTypeData> list)
+	{
+        int count = 0;
+        for (int i = 0; i < list.Count; i++)
+        {
+			count += list[i].quantity;
+        }
+        return count;
+    }
 
 	private static IEnumerator SelectButtonAfterOneFrame(GameObject button)
 	{
