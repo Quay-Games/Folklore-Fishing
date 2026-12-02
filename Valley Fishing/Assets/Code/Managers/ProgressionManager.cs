@@ -10,15 +10,22 @@ public class ProgressionManager : Singleton<ProgressionManager>
 	[SerializeField] public BaitShopStock firstShopTutorialStock;
 	[SerializeField] public BaitShopStock secondShopTutorialStock;
 	[SerializeField] public bool inTutorial;
+	[SerializeField] public bool loading;
 
     public void Start()
     {
 		if(inTutorial)
 		{
             loadNodeGraph(SceneManager.GetActiveScene(), SceneManager.GetActiveScene());
+			loading = FindFirstIncompleteTutorial().needsLoading;
         }
         SceneManager.activeSceneChanged += loadNodeGraph;
     }
+
+	public void FinishLoad()
+	{
+		loading = false;
+	}
 
     public BaitShopStock GetCurrentBaitShopStock()
 	{
@@ -47,6 +54,8 @@ public class ProgressionManager : Singleton<ProgressionManager>
 		//either load a new scene so the progression manager can load the graph there or load the next graph
 		if((int)FindFirstIncompleteTutorial().sceneToLoad != SceneManager.GetActiveScene().buildIndex)
 		{
+			//tell the loading screen to turn on if it needs to
+			loading = FindFirstIncompleteTutorial().needsLoading;
 			SceneManager.LoadScene((int)GetSceneNeededByLatestTutorial());
 		} else
 		{

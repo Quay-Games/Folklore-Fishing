@@ -27,10 +27,6 @@ public class FishView : GameUIItem {
     #region Mono Behaviours
 
     public void Start() {
-        GameManager.Instance.InputController.OnClick -= DisableFishUI;
-		GameManager.Instance.InputController.OnSkip -= DisableFishUI;
-		GameManager.Instance.InputController.OnClick += DisableFishUI;
-		GameManager.Instance.InputController.OnSkip += DisableFishUI;
 		AudioManager.Instance.OnVoiceLineOver -= DisableUI;
 		AudioManager.Instance.OnVoiceLineOver += DisableUI;
     }
@@ -39,8 +35,6 @@ public class FishView : GameUIItem {
 		if(GameManager.Instance == null) {
 			return;
 		}
-		GameManager.Instance.InputController.OnClick -= DisableFishUI;
-		GameManager.Instance.InputController.OnSkip -= DisableFishUI;
 		AudioManager.Instance.OnVoiceLineOver -= DisableUI;
 	}
 
@@ -97,27 +91,6 @@ public class FishView : GameUIItem {
 		if (GameManager.Instance.LevelController.CurrentState == LevelController.State.FishCaught && AudioManager.Instance.CanSkip) {
 			EnableFishUI(false);
 		}
-	}
-
-	public void DisableFishUI() {
-		//if (GameManager.Instance.LevelController.StateLocked) {
-		//	return;
-		//}
-		//bool allreadyDisabled = true;
-		//for (int i = 0; i < InventoryManager.Instance.FishDatas.Datas.Length; i++) {
-		//	if (fishUis[i].activeSelf) {
-		//		allreadyDisabled = false;
-		//	}
-		//}
-		//if (allreadyDisabled) {
-		//	return;
-		//}
-		//EnableFishUI(false);
-		//AudioManager.Instance.SkipVoiceOver();
-		//if (GameManager.Instance.LevelController.CurrentState == LevelController.State.FishCaught) {
-		//	AudioManager.Instance.PlayOneShot(FMODManager.Instance.BaitBoxOpen);
-		//	GameManager.Instance.LevelController.SetState(LevelController.State.Idle);
-		//}
 	}
 
 	private void PlayCorrectFishCatchSFX()

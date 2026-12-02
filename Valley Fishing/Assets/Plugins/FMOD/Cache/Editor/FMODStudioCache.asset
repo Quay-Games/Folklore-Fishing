@@ -1116,7 +1116,7 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639317729203113198
+  lastModified: 639309618430619484
   FileSizes:
   - Name: Desktop
     Value: 1340
@@ -3163,10 +3163,10 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/SFX.bank
   Name: SFX
   StudioPath: bank:/SFX
-  lastModified: 639317729809671011
+  lastModified: 639262894553639954
   FileSizes:
   - Name: Desktop
-    Value: 2533120
+    Value: 2521568
   Exists: 1
 --- !u!114 &-2861369043574654552
 MonoBehaviour:
@@ -5193,7 +5193,7 @@ MonoBehaviour:
   - {fileID: -6716361391410530883}
   StringsBanks:
   - {fileID: 7888339581714095944}
-  cacheTime: 639317729809671011
+  cacheTime: 639309618448578621
   cacheVersion: 131624
 --- !u!114 &31227456887572434
 MonoBehaviour:
@@ -6628,7 +6628,7 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/Ambience.bank
   Name: Ambience
   StudioPath: bank:/Ambience
-  lastModified: 639317729202883816
+  lastModified: 639230894933441188
   FileSizes:
   - Name: Desktop
     Value: 3997568
@@ -6756,10 +6756,10 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/VoiceLines.bank
   Name: VoiceLines
   StudioPath: bank:/VoiceLines
-  lastModified: 639317729248738206
+  lastModified: 639309618448578621
   FileSizes:
   - Name: Desktop
-    Value: 10748224
+    Value: 10642560
   Exists: 1
 --- !u!114 &2266324813074022349
 MonoBehaviour:
@@ -7556,7 +7556,7 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/Music.bank
   Name: Music
   StudioPath: bank:/Music
-  lastModified: 639317729203876268
+  lastModified: 639262894552578994
   FileSizes:
   - Name: Desktop
     Value: 4982784
@@ -9857,7 +9857,7 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639317729203143126
+  lastModified: 639309618430669269
   FileSizes:
   - Name: Desktop
     Value: 11914

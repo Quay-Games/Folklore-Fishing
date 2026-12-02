@@ -7,12 +7,16 @@ public class BaitSelectUI : ItemDataButtonGenerator
 
     public void Start()
     {
-        AudioManager.Instance.OnVoiceLineOver -= SkipBaitSelection;
-        AudioManager.Instance.OnVoiceLineOver += SkipBaitSelection;
+        //AudioManager.Instance.OnVoiceLineOver -= SkipBaitSelection;
+        //AudioManager.Instance.OnVoiceLineOver += SkipBaitSelection;
+        AudioManager.Instance.OnVoiceLineChainOver += ClickLastBait;
+        GameManager.Instance.InputController.OnSkip += ClickLastBait;
     }
     public void OnDestroy()
     {
-        AudioManager.Instance.OnVoiceLineOver -= SkipBaitSelection;
+        //AudioManager.Instance.OnVoiceLineOver -= SkipBaitSelection;
+        AudioManager.Instance.OnVoiceLineChainOver -= ClickLastBait;
+        GameManager.Instance.InputController.OnSkip -= ClickLastBait;
     }
 
     #region Public Methods
@@ -24,7 +28,8 @@ public class BaitSelectUI : ItemDataButtonGenerator
         return;
     }
 
-    public void BaitSelected(int baitIndex)
+    //A method that plays the right hover sound for the current bait
+    public void BaitHovered(int baitIndex)
     {
         BaitDatas.BaitData data = (BaitDatas.BaitData)this.Items[baitIndex].OwnedItemData;
         AudioManager.Instance.StopBaitSound();
@@ -59,59 +64,24 @@ public class BaitSelectUI : ItemDataButtonGenerator
         }
         else
         {
-
-            if (InventoryManager.Instance.OneBaitTypeLeft)
-            {
-                ClickLastBait();
-            }
-            else
-            {
-                //this.gameObject.SetActive(enable);
-
-                AudioManager.Instance.StopBaitSound();
-                AudioManager.Instance.PlayOneShot(FMODManager.Instance.BaitBoxOpen);
-                //WaitToOpenBaitBox();
-            }
+            AudioManager.Instance.StopBaitSound();
+            AudioManager.Instance.PlayOneShot(FMODManager.Instance.BaitBoxOpen);
         }
     }
 
     private void ClickLastBait()
     {
-        for (int i = 0; i < InventoryManager.Instance.OwnedBaitTypeDatas.Count; i++)
+        if(GameManager.Instance.LevelController.CurrentState == LevelController.State.AttatchBait &&
+            InventoryManager.Instance.OneBaitTypeLeft)
         {
-            if (InventoryManager.Instance.OwnedBaitTypeDatas[i].quantity > 0)
+            for (int i = 0; i < InventoryManager.Instance.OwnedBaitTypeDatas.Count; i++)
             {
-                BaitClicked(i);
+                if (InventoryManager.Instance.OwnedBaitTypeDatas[i].quantity > 0)
+                {
+                    BaitClicked(i);
+                }
             }
         }
-    }
-
-    private void SkipBaitSelection(bool value)
-    {
-        if (!this.gameObject.activeSelf)
-        {
-            return;
-        }
-        if (GameManager.Instance.LevelController.CurrentState != LevelController.State.AttatchBait)
-        {
-            return;
-        }
-        if (InventoryManager.Instance.OneBaitTypeLeft)
-        {
-            ClickLastBait();
-        }
-    }
-
-    private IEnumerator SelectButtonAfterOneFrame(GameObject button)
-    {
-        yield return new WaitForEndOfFrame();
-        GameManager.Instance.InputController.SelectButton(button);
-    }
-
-    private void WaitToOpenBaitBox()
-    {
-        //BaitDatas.BaitData data = (BaitDatas.BaitData)this.Items[baitIndex].OwnedItemData;
-        //AudioManager.Instance.PlayBaitSound(true, this.BaitIndex);
     }
 
     #endregion

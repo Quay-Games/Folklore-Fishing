@@ -36,7 +36,7 @@ public class BaitButton : MonoBehaviour {
 	#region Public Methods
 
 	public void SelectBait(UIType buttonType, ButtonVoiceOverComponent buttonVoiceOverComponent) {
-		GameManager.Instance.LevelController.BaitSelectUI.BaitSelected(baitIndex);
+		GameManager.Instance.LevelController.BaitSelectUI.BaitHovered(baitIndex);
 		if (AudioManager.Instance.VoiceLineInProgress) {
 			return;
 		}

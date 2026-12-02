@@ -6,15 +6,15 @@ using UnityEngine.UI;
 public class LoadingScreen : MonoBehaviour
 {
 	[SerializeField] private GameObject image;
-	public void Awake() {
-		image.SetActive(true);
-	}
-	public IEnumerator Start() {
-		while (NodeGraphManager.Instance.CurrentNodeData is not ShowHideUIData) {
-			yield return new WaitForEndOfFrame();
-		}
-		yield return new WaitForEndOfFrame();
-		while (NodeGraphManager.Instance.CurrentNodeData is ShowHideUIData) {
+	public void Start() {
+		if(ProgressionManager.Instance.loading)
+        {
+            image.SetActive(true);
+            StartCoroutine(ListenForLoadEnd());
+        }
+    }
+	public IEnumerator ListenForLoadEnd() {
+		while (ProgressionManager.Instance.loading) {
 			yield return new WaitForEndOfFrame();
 		}
 		yield return new WaitForEndOfFrame();

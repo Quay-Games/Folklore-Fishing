@@ -40,7 +40,12 @@ public class ButtonVoiceOverComponent : GameUIItem, IPointerEnterHandler, ISelec
 	}
 
 	public virtual void OnSelect(BaseEventData eventData) {
-		if (GameManager.Instance.InputController.SelectionManuallySet) {
+		//dont let button VOComponents play their line if we are loading
+		if(ProgressionManager.Instance.loading)
+		{
+            return;
+        }
+        if (GameManager.Instance.InputController.SelectionManuallySet) {
 			GameManager.Instance.InputController.SelectionManuallySet = false;
 			return;
 		}

@@ -487,6 +487,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7972869671351683554}
+  - component: {fileID: 7545508563364924499}
   m_Layer: 5
   m_Name: EndOfDemoScreen
   m_TagString: Untagged
@@ -508,7 +509,6 @@ RectTransform:
   m_Children:
   - {fileID: 3632942378419223150}
   - {fileID: 9018817643712365321}
-  - {fileID: 3857644337119328888}
   - {fileID: 5948504806496154711}
   m_Father: {fileID: 6571493593516085787}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -517,6 +517,19 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &7545508563364924499
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 898201313859487033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49ec301f3bb22314295dbc13e684c442, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  disabledFromNodeGraph: 0
 --- !u!1 &1012606300736175921
 GameObject:
   m_ObjectHideFlags: 0
@@ -920,7 +933,6 @@ GameObject:
   m_Component:
   - component: {fileID: 7748095452893516991}
   - component: {fileID: 5140540467938663634}
-  - component: {fileID: 4378699412491670689}
   m_Layer: 5
   m_Name: BaitUI
   m_TagString: Untagged
@@ -957,24 +969,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1519452099630316482}
   m_CullTransparentMesh: 1
---- !u!114 &4378699412491670689
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1519452099630316482}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 30fcc6cac09e41444898f26fbf05b456, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  eventSystem: {fileID: 0}
-  buttonsGameobject: {fileID: 7066979999804064706}
-  baitButtons: []
-  buttonMoveTime: 0.1
-  baitBoxOpeningTime: 0
-  <BaitIndex>k__BackingField: 0
 --- !u!1 &1531050889209216032
 GameObject:
   m_ObjectHideFlags: 0
@@ -987,7 +981,6 @@ GameObject:
   - component: {fileID: 7491309698955126745}
   - component: {fileID: 6752402270178195352}
   - component: {fileID: 1365338981312840569}
-  - component: {fileID: 2645819572176230936}
   - component: {fileID: 9000043371160484269}
   - component: {fileID: 2286675458634262787}
   m_Layer: 5
@@ -1012,9 +1005,9 @@ RectTransform:
   - {fileID: 6407822673438287210}
   m_Father: {fileID: 5948504806496154711}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 415.88956, y: -324.55}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 642.3143, y: 170.537}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7491309698955126745
@@ -1097,44 +1090,6 @@ MonoBehaviour:
   m_Interactable: 1
   m_TargetGraphic: {fileID: 6752402270178195352}
   m_OnClick:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2286675458634262787}
-        m_TargetAssemblyTypeName: WishlistButton, Assembly-CSharp
-        m_MethodName: Wishlist
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
---- !u!114 &2645819572176230936
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1531050889209216032}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b64e1ecfa4b8dc4fae5c109382afdc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  buttonType: 0
-  HoverButtonSoundEventReference:
-    Guid:
-      Data1: -1666214807
-      Data2: 1123251471
-      Data3: 248153747
-      Data4: -607383618
-    Path: event:/VoiceOver/Narrator/DemoEndScreen/Wishlist
-  hoverEvent:
-    m_PersistentCalls:
-      m_Calls: []
-  clickEvent:
     m_PersistentCalls:
       m_Calls: []
 --- !u!114 &9000043371160484269
@@ -1243,14 +1198,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2efe742fed2fa5745abf17f397eb3525, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  buttonType: 0
+  disabledFromNodeGraph: 0
+  buttonType: 35
   HoverButtonSoundEventReference:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -1666214807
+      Data2: 1123251471
+      Data3: 248153747
+      Data4: -607383618
+    Path: event:/VoiceOver/Narrator/DemoEndScreen/Wishlist
   hoverEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -2008,7 +1964,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &8151376872347176924
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2194,142 +2150,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!1 &4191702851232782713
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 912709467698742342}
-  - component: {fileID: 3513655223126943423}
-  - component: {fileID: 8438886565126892431}
-  m_Layer: 5
-  m_Name: Text (TMP)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &912709467698742342
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4191702851232782713}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 3857644337119328888}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!222 &3513655223126943423
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4191702851232782713}
-  m_CullTransparentMesh: 1
---- !u!114 &8438886565126892431
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4191702851232782713}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_text: Button
-  m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_fontSharedMaterials: []
-  m_fontMaterial: {fileID: 0}
-  m_fontMaterials: []
-  m_fontColor32:
-    serializedVersion: 2
-    rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
-  m_enableVertexGradient: 0
-  m_colorMode: 3
-  m_fontColorGradient:
-    topLeft: {r: 1, g: 1, b: 1, a: 1}
-    topRight: {r: 1, g: 1, b: 1, a: 1}
-    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
-    bottomRight: {r: 1, g: 1, b: 1, a: 1}
-  m_fontColorGradientPreset: {fileID: 0}
-  m_spriteAsset: {fileID: 0}
-  m_tintAllSprites: 0
-  m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
-  m_overrideHtmlColors: 0
-  m_faceColor:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontSize: 24
-  m_fontSizeBase: 24
-  m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 2
-  m_VerticalAlignment: 512
-  m_textAlignment: 65535
-  m_characterSpacing: 0
-  m_wordSpacing: 0
-  m_lineSpacing: 0
-  m_lineSpacingMax: 0
-  m_paragraphSpacing: 0
-  m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
-  m_wordWrappingRatios: 0.4
-  m_overflowMode: 0
-  m_linkedTextComponent: {fileID: 0}
-  parentLinkedComponent: {fileID: 0}
-  m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
-  m_enableExtraPadding: 0
-  checkPaddingRequired: 0
-  m_isRichText: 1
-  m_EmojiFallbackSupport: 1
-  m_parseCtrlCharacters: 1
-  m_isOrthographic: 1
-  m_isCullingEnabled: 0
-  m_horizontalMapping: 0
-  m_verticalMapping: 0
-  m_uvLineOffset: 0
-  m_geometrySortingOrder: 0
-  m_IsTextObjectScaleStatic: 0
-  m_VertexBufferAutoSizeReduction: 0
-  m_useMaxVisibleDescender: 1
-  m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
-  m_isUsingLegacyAnimationComponent: 0
-  m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_baseMaterial: {fileID: 0}
-  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!1 &4260210638772494517
 GameObject:
   m_ObjectHideFlags: 0
@@ -2381,13 +2201,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 367633640b1dc5549bf99ee813cdb04b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  disabledFromNodeGraph: 0
   fishImage: {fileID: 8043123641406073919}
   star: {fileID: 3709872910280728887}
   fishText: {fileID: 8991887586384270673}
   fishCaughtTexts:
   - Wow, you caught a
   - Nice, its a
-  writeSpeed: 0.05
 --- !u!1 &4502386295639608693
 GameObject:
   m_ObjectHideFlags: 0
@@ -2535,6 +2355,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b64e1ecfa4b8dc4fae5c109382afdc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  disabledFromNodeGraph: 0
   buttonType: 0
   HoverButtonSoundEventReference:
     Guid:
@@ -2929,127 +2750,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!1 &5158730698810456138
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 3857644337119328888}
-  - component: {fileID: 239136266977378466}
-  - component: {fileID: 807688903120768867}
-  - component: {fileID: 2377609772139048784}
-  m_Layer: 5
-  m_Name: Button
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &3857644337119328888
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5158730698810456138}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 912709467698742342}
-  m_Father: {fileID: 7972869671351683554}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 989.1526, y: -430.80127}
-  m_SizeDelta: {x: 160, y: 30}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!222 &239136266977378466
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5158730698810456138}
-  m_CullTransparentMesh: 1
---- !u!114 &807688903120768867
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5158730698810456138}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 0.003921569}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!114 &2377609772139048784
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5158730698810456138}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Navigation:
-    m_Mode: 4
-    m_WrapAround: 0
-    m_SelectOnUp: {fileID: 0}
-    m_SelectOnDown: {fileID: 4236189847059376896}
-    m_SelectOnLeft: {fileID: 0}
-    m_SelectOnRight: {fileID: 0}
-  m_Transition: 1
-  m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
-    m_ColorMultiplier: 1
-    m_FadeDuration: 0.1
-  m_SpriteState:
-    m_HighlightedSprite: {fileID: 0}
-    m_PressedSprite: {fileID: 0}
-    m_SelectedSprite: {fileID: 0}
-    m_DisabledSprite: {fileID: 0}
-  m_AnimationTriggers:
-    m_NormalTrigger: Normal
-    m_HighlightedTrigger: Highlighted
-    m_PressedTrigger: Pressed
-    m_SelectedTrigger: Selected
-    m_DisabledTrigger: Disabled
-  m_Interactable: 1
-  m_TargetGraphic: {fileID: 807688903120768867}
-  m_OnClick:
-    m_PersistentCalls:
-      m_Calls: []
 --- !u!1 &5286329345894095030
 GameObject:
   m_ObjectHideFlags: 0
@@ -3296,6 +2996,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b64e1ecfa4b8dc4fae5c109382afdc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  disabledFromNodeGraph: 0
   buttonType: 0
   HoverButtonSoundEventReference:
     Guid:
@@ -3416,6 +3117,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 80642161a1c302746b2dddc34f695278, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  disabledFromNodeGraph: 0
+  buttonType: 0
+  HoverButtonSoundEventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  hoverEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  clickEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &5885706983431661503
 GameObject:
   m_ObjectHideFlags: 0
@@ -3429,7 +3145,6 @@ GameObject:
   - component: {fileID: 4367357899680264511}
   - component: {fileID: 4236189847059376896}
   - component: {fileID: 6388753768217334359}
-  - component: {fileID: 8463779198219585747}
   - component: {fileID: 7264072317143570285}
   m_Layer: 5
   m_Name: Play Again
@@ -3453,9 +3168,9 @@ RectTransform:
   - {fileID: 5976251123871216052}
   m_Father: {fileID: 5948504806496154711}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 415.88956, y: -108.18333}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 642.3143, y: 170.537}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2260666969214737386
@@ -3564,34 +3279,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 05880924bac352544a27967ee7337503, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  buttonType: 0
-  HoverButtonSoundEventReference:
-    Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
-  hoverEvent:
-    m_PersistentCalls:
-      m_Calls: []
-  clickEvent:
-    m_PersistentCalls:
-      m_Calls: []
-  <LevelToLoad>k__BackingField: 1
---- !u!114 &8463779198219585747
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5885706983431661503}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b64e1ecfa4b8dc4fae5c109382afdc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  buttonType: 0
+  disabledFromNodeGraph: 0
+  buttonType: 34
   HoverButtonSoundEventReference:
     Guid:
       Data1: 817297751
@@ -3711,7 +3400,6 @@ GameObject:
   - component: {fileID: 2732185195987379997}
   - component: {fileID: 7663191472230544147}
   - component: {fileID: 2044379584807896255}
-  - component: {fileID: 4139721287872843906}
   - component: {fileID: 7255339497859999744}
   - component: {fileID: 1650982490067806476}
   m_Layer: 5
@@ -3736,9 +3424,9 @@ RectTransform:
   - {fileID: 3410350701596220107}
   m_Father: {fileID: 5948504806496154711}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 415.88956, y: -540.9166}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 642.3143, y: 170.537}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2732185195987379997
@@ -3821,44 +3509,6 @@ MonoBehaviour:
   m_Interactable: 1
   m_TargetGraphic: {fileID: 7663191472230544147}
   m_OnClick:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1650982490067806476}
-        m_TargetAssemblyTypeName: QuitButton, Assembly-CSharp
-        m_MethodName: Quit
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
---- !u!114 &4139721287872843906
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5959170496825242793}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b64e1ecfa4b8dc4fae5c109382afdc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  buttonType: 0
-  HoverButtonSoundEventReference:
-    Guid:
-      Data1: -52675017
-      Data2: 1149963125
-      Data3: 954960030
-      Data4: -1457171384
-    Path: event:/VoiceOver/Narrator/DemoEndScreen/Quit
-  hoverEvent:
-    m_PersistentCalls:
-      m_Calls: []
-  clickEvent:
     m_PersistentCalls:
       m_Calls: []
 --- !u!114 &7255339497859999744
@@ -3967,6 +3617,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 80642161a1c302746b2dddc34f695278, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  disabledFromNodeGraph: 0
+  buttonType: 36
+  HoverButtonSoundEventReference:
+    Guid:
+      Data1: -52675017
+      Data2: 1149963125
+      Data3: 954960030
+      Data4: -1457171384
+    Path: event:/VoiceOver/Narrator/DemoEndScreen/Quit
+  hoverEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  clickEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &6275563470789241364
 GameObject:
   m_ObjectHideFlags: 0
@@ -4103,7 +3768,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1538342490590946894}
   - component: {fileID: 5427278758555683197}
-  - component: {fileID: 8424707600249137345}
+  - component: {fileID: 7983829650404009183}
   m_Layer: 5
   m_Name: BaitButtons
   m_TagString: Untagged
@@ -4156,7 +3821,7 @@ MonoBehaviour:
   m_ChildScaleWidth: 1
   m_ChildScaleHeight: 1
   m_ReverseArrangement: 0
---- !u!114 &8424707600249137345
+--- !u!114 &7983829650404009183
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -4165,9 +3830,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 7066979999804064706}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a9f3ad90b4504b141b3f4f173fc152dd, type: 3}
+  m_Script: {fileID: 11500000, guid: 8a56426d74d80d644b0b51b6bf47d8ce, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  disabledFromNodeGraph: 0
   itemButton: {fileID: 4867928617280849124, guid: b273168ea8c5bc846a5038a82ac85516, type: 3}
   buttonParent: {fileID: 7066979999804064706}
   initialButton: {fileID: 0}

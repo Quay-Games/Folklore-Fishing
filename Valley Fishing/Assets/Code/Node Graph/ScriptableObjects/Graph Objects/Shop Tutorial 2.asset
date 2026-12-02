@@ -17,10 +17,6 @@ MonoBehaviour:
     BasePortName: Output
     TargetNodeGuid: 22b9ba22-4479-4528-b693-496de8359b79
     TargetPortName: Input
-  - BaseNodeGuid: fc72b8a5-02e7-4680-9399-d6b91fb3d118
-    BasePortName: Output
-    TargetNodeGuid: 6186b4b9-568d-459a-8902-443a41d1a867
-    TargetPortName: Input
   - BaseNodeGuid: 6186b4b9-568d-459a-8902-443a41d1a867
     BasePortName: Output
     TargetNodeGuid: 9b76f00a-1929-43ed-830b-f9d70b8a1914
@@ -85,26 +81,35 @@ MonoBehaviour:
     BasePortName: Output
     TargetNodeGuid: 2501ee44-2c7f-4c20-a29a-e2ffa76ecc45
     TargetPortName: Input
+  - BaseNodeGuid: fc72b8a5-02e7-4680-9399-d6b91fb3d118
+    BasePortName: Output
+    TargetNodeGuid: 2a407fc3-f3c1-4392-8cfa-7da0c2decba2
+    TargetPortName: Input
+  - BaseNodeGuid: 2a407fc3-f3c1-4392-8cfa-7da0c2decba2
+    BasePortName: Output
+    TargetNodeGuid: 6186b4b9-568d-459a-8902-443a41d1a867
+    TargetPortName: Input
   NodeDatas:
   - rid: 605580909105643824
-  - rid: 5057872273086874221
-  - rid: 5057872273086874222
-  - rid: 5057872273086874223
-  - rid: 5057872273086874224
-  - rid: 5057872273086874225
-  - rid: 5057872273086874226
-  - rid: 5057872273086874227
-  - rid: 5057872273086874228
-  - rid: 5057872273086874229
-  - rid: 5057872273086874230
-  - rid: 5057872273086874231
-  - rid: 5057872273086874232
-  - rid: 5057872273086874233
-  - rid: 5057872273086874234
-  - rid: 5057872273086874235
-  - rid: 5057872273086874236
-  - rid: 5057872273086874237
-  - rid: 5057872273086874238
+  - rid: 5057872293939642630
+  - rid: 5057872293939642631
+  - rid: 5057872293939642632
+  - rid: 5057872293939642633
+  - rid: 5057872293939642634
+  - rid: 5057872293939642635
+  - rid: 5057872293939642636
+  - rid: 5057872293939642637
+  - rid: 5057872293939642638
+  - rid: 5057872293939642639
+  - rid: 5057872293939642640
+  - rid: 5057872293939642641
+  - rid: 5057872293939642642
+  - rid: 5057872293939642643
+  - rid: 5057872293939642644
+  - rid: 5057872293939642645
+  - rid: 5057872293939642646
+  - rid: 5057872293939642647
+  - rid: 5057872293939642629
   references:
     version: 2
     RefIds:
@@ -113,18 +118,12 @@ MonoBehaviour:
       data:
         NodeGuid: ddeb1183-08c6-4ac2-a1ab-54c45cae4ad0
         Position: {x: 164.8, y: 205.6}
-    - rid: 5057872273086874221
-      type: {class: ShowHideUIData, ns: , asm: Assembly-CSharp}
+    - rid: 5057872293939642629
+      type: {class: LoadingFinishedData, ns: , asm: Assembly-CSharp}
       data:
-        NodeGuid: fc72b8a5-02e7-4680-9399-d6b91fb3d118
+        NodeGuid: 2a407fc3-f3c1-4392-8cfa-7da0c2decba2
         Position: {x: 603.2, y: 205.6}
-        uiType:
-          Label: 
-          Value: 16
-        showContainer:
-          Label: Show/Hide
-          Value: 0
-    - rid: 5057872273086874222
+    - rid: 5057872293939642630
       type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 6186b4b9-568d-459a-8902-443a41d1a867
@@ -166,7 +165,7 @@ MonoBehaviour:
             LanguageGenericType: 
           - LanguageType: 9
             LanguageGenericType: 
-    - rid: 5057872273086874223
+    - rid: 5057872293939642631
       type: {class: ListenData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 9b76f00a-1929-43ed-830b-f9d70b8a1914
@@ -174,7 +173,7 @@ MonoBehaviour:
         listenEventContainer:
           Label: 
           Value: {fileID: 11400000, guid: 263bed838a851fc41af756a28daf1575, type: 2}
-    - rid: 5057872273086874224
+    - rid: 5057872293939642632
       type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: abae684e-2a77-45ad-99ba-dc3e946c52c2
@@ -216,7 +215,7 @@ MonoBehaviour:
             LanguageGenericType: 
           - LanguageType: 9
             LanguageGenericType: 
-    - rid: 5057872273086874225
+    - rid: 5057872293939642633
       type: {class: ListenData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: cdc63d59-862a-4cc6-9512-025c4d0ab702
@@ -224,7 +223,7 @@ MonoBehaviour:
         listenEventContainer:
           Label: 
           Value: {fileID: 11400000, guid: d2ef83578b03fc5499e442c458d8e8e8, type: 2}
-    - rid: 5057872273086874226
+    - rid: 5057872293939642634
       type: {class: DisableInputActionData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: f99303c9-757f-4a12-b546-bfd1e979295e
@@ -235,7 +234,7 @@ MonoBehaviour:
         DisableEnable:
           Label: Enable/Disable
           Value: 0
-    - rid: 5057872273086874227
+    - rid: 5057872293939642635
       type: {class: ListenData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 2088aaa6-1053-4d08-9171-f16b24d0bad7
@@ -243,7 +242,7 @@ MonoBehaviour:
         listenEventContainer:
           Label: 
           Value: {fileID: 11400000, guid: e6e8ea123c8220641961e07d999db29c, type: 2}
-    - rid: 5057872273086874228
+    - rid: 5057872293939642636
       type: {class: ShowHideUIData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: f0b1ce89-3f57-4ab8-8ac9-a4d6fcebb524
@@ -254,7 +253,7 @@ MonoBehaviour:
         showContainer:
           Label: Show/Hide
           Value: 1
-    - rid: 5057872273086874229
+    - rid: 5057872293939642637
       type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 8109de70-3ed3-45f0-b4e0-b1cd806be680
@@ -296,7 +295,7 @@ MonoBehaviour:
             LanguageGenericType: 
           - LanguageType: 9
             LanguageGenericType: 
-    - rid: 5057872273086874230
+    - rid: 5057872293939642638
       type: {class: GiveItemIfNotHadData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 22b9ba22-4479-4528-b693-496de8359b79
@@ -312,7 +311,7 @@ MonoBehaviour:
         amount:
           Label: Amount
           Value: 3
-    - rid: 5057872273086874231
+    - rid: 5057872293939642639
       type: {class: GiveItemIfNotHadData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 0e8fbc8b-b078-4dc4-b127-4aae7802493d
@@ -328,7 +327,7 @@ MonoBehaviour:
         amount:
           Label: Amount
           Value: 2
-    - rid: 5057872273086874232
+    - rid: 5057872293939642640
       type: {class: EnterShopData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: d6081ccf-d7d5-477f-848a-b700902afcc1
@@ -336,7 +335,7 @@ MonoBehaviour:
         selectedShop:
           Label: Shop
           Value: 0
-    - rid: 5057872273086874233
+    - rid: 5057872293939642641
       type: {class: SetCurrentButtonData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 1145dd8f-69ca-4bb8-996d-a3b20c00e124
@@ -344,7 +343,7 @@ MonoBehaviour:
         buttonToLink:
           Label: Button
           Value: 11
-    - rid: 5057872273086874234
+    - rid: 5057872293939642642
       type: {class: EndData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: d7f1cf72-3ca2-44d3-bad0-4a606d5a8aa9
@@ -352,7 +351,7 @@ MonoBehaviour:
         EndNodeType:
           Label: End State
           Value: 4
-    - rid: 5057872273086874235
+    - rid: 5057872293939642643
       type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 3f6e42f7-7cc7-4e88-9f05-49fe22c9d361
@@ -394,7 +393,7 @@ MonoBehaviour:
             LanguageGenericType: 
           - LanguageType: 9
             LanguageGenericType: 
-    - rid: 5057872273086874236
+    - rid: 5057872293939642644
       type: {class: UIOverrideData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 11514328-caa0-40fe-8733-711f5b548c67
@@ -405,7 +404,7 @@ MonoBehaviour:
         buttonToOverride:
           Label: 
           Value: 16
-    - rid: 5057872273086874237
+    - rid: 5057872293939642645
       type: {class: ListenData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 2501ee44-2c7f-4c20-a29a-e2ffa76ecc45
@@ -413,7 +412,7 @@ MonoBehaviour:
         listenEventContainer:
           Label: 
           Value: {fileID: 11400000, guid: b2d340a40fbf54240afd367fe2ff873e, type: 2}
-    - rid: 5057872273086874238
+    - rid: 5057872293939642646
       type: {class: DisableInputActionData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: dad82ef5-f70c-4f9c-9493-4ac449fb1728
@@ -424,3 +423,14 @@ MonoBehaviour:
         DisableEnable:
           Label: Enable/Disable
           Value: 1
+    - rid: 5057872293939642647
+      type: {class: ShowHideUIData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: fc72b8a5-02e7-4680-9399-d6b91fb3d118
+        Position: {x: 316, y: 678.39996}
+        uiType:
+          Label: 
+          Value: 16
+        showContainer:
+          Label: Show/Hide
+          Value: 0

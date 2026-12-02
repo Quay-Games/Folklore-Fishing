@@ -41,6 +41,10 @@ MonoBehaviour:
     BasePortName: Output
     TargetNodeGuid: edfc5990-742c-4bca-bc2b-f40e499d0e13
     TargetPortName: Input
+  - BaseNodeGuid: dbd6399b-5550-4d09-b607-9de486baf249
+    BasePortName: Output
+    TargetNodeGuid: 859b11cf-e213-41b5-baec-33797b5203d8
+    TargetPortName: Input
   - BaseNodeGuid: 67253a28-bd5e-4dac-82af-be9ef9692d32
     BasePortName: Output
     TargetNodeGuid: dbd6399b-5550-4d09-b607-9de486baf249
@@ -60,10 +64,6 @@ MonoBehaviour:
   - BaseNodeGuid: 381c2570-72fb-4665-9ad4-c4d894e9280f
     BasePortName: Output
     TargetNodeGuid: a85786ef-d65c-4b36-94f4-cccff58c6456
-    TargetPortName: Input
-  - BaseNodeGuid: a85786ef-d65c-4b36-94f4-cccff58c6456
-    BasePortName: Output
-    TargetNodeGuid: 9d344e29-3d64-4070-8e07-1320420d5617
     TargetPortName: Input
   - BaseNodeGuid: 03464619-5664-4a01-a39b-b357421a7a11
     BasePortName: Output
@@ -93,33 +93,38 @@ MonoBehaviour:
     BasePortName: Output
     TargetNodeGuid: c064b217-042d-4ef5-a229-1f58c303d545
     TargetPortName: Input
-  - BaseNodeGuid: dbd6399b-5550-4d09-b607-9de486baf249
+  - BaseNodeGuid: a85786ef-d65c-4b36-94f4-cccff58c6456
     BasePortName: Output
-    TargetNodeGuid: 859b11cf-e213-41b5-baec-33797b5203d8
+    TargetNodeGuid: a0ca5d43-7df6-4a5c-93af-14370d6f7a79
+    TargetPortName: Input
+  - BaseNodeGuid: a0ca5d43-7df6-4a5c-93af-14370d6f7a79
+    BasePortName: Output
+    TargetNodeGuid: 9d344e29-3d64-4070-8e07-1320420d5617
     TargetPortName: Input
   NodeDatas:
   - rid: 605580909105643983
-  - rid: 5112900638077092001
-  - rid: 5112900638077092002
-  - rid: 5112900638077092003
-  - rid: 5112900638077092004
-  - rid: 5112900638077092005
-  - rid: 5112900638077092006
-  - rid: 5112900638077092007
-  - rid: 5112900638077092008
-  - rid: 5112900638077092009
-  - rid: 5112900638077092010
-  - rid: 5112900638077092011
-  - rid: 5112900638077092012
-  - rid: 5112900638077092013
-  - rid: 5112900638077092014
-  - rid: 5112900638077092015
-  - rid: 5112900638077092016
-  - rid: 5112900638077092017
-  - rid: 5112900638077092018
-  - rid: 5112900638077092019
-  - rid: 5112900638077092020
-  - rid: 5112900638077092021
+  - rid: 5057872293939642474
+  - rid: 5057872293939642475
+  - rid: 5057872293939642476
+  - rid: 5057872293939642477
+  - rid: 5057872293939642478
+  - rid: 5057872293939642479
+  - rid: 5057872293939642480
+  - rid: 5057872293939642481
+  - rid: 5057872293939642482
+  - rid: 5057872293939642483
+  - rid: 5057872293939642484
+  - rid: 5057872293939642485
+  - rid: 5057872293939642486
+  - rid: 5057872293939642487
+  - rid: 5057872293939642488
+  - rid: 5057872293939642489
+  - rid: 5057872293939642490
+  - rid: 5057872293939642491
+  - rid: 5057872293939642492
+  - rid: 5057872293939642493
+  - rid: 5057872293939642494
+  - rid: 5057872293939642495
   references:
     version: 2
     RefIds:
@@ -127,12 +132,12 @@ MonoBehaviour:
       type: {class: StartData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: ea655524-ea17-450c-bc1d-5de7131ebf10
-        Position: {x: 245, y: 257}
-    - rid: 5112900638077092001
+        Position: {x: 244.8, y: 256.80002}
+    - rid: 5057872293939642474
       type: {class: GiveItemIfNotHadData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 0981ba04-ee47-4161-8bd2-47e6b231e72f
-        Position: {x: 372, y: 257}
+        Position: {x: 372, y: 256.80002}
         ChosenItem:
           Label: Item Category
           listCategory: 1
@@ -144,11 +149,11 @@ MonoBehaviour:
         amount:
           Label: Amount
           Value: 3
-    - rid: 5112900638077092002
+    - rid: 5057872293939642475
       type: {class: GiveItemIfNotHadData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 3e64f154-956c-4e76-9a5e-88fa76300260
-        Position: {x: 367, y: 401}
+        Position: {x: 367.2, y: 400.80002}
         ChosenItem:
           Label: Item Category
           listCategory: 1
@@ -160,11 +165,11 @@ MonoBehaviour:
         amount:
           Label: Amount
           Value: 3
-    - rid: 5112900638077092003
+    - rid: 5057872293939642476
       type: {class: GiveItemIfNotHadData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 76209d25-bf7b-464b-9b1e-bfd7a7204e8f
-        Position: {x: 990, y: 246}
+        Position: {x: 990.4, y: 245.6}
         ChosenItem:
           Label: Item Category
           listCategory: 1
@@ -176,19 +181,19 @@ MonoBehaviour:
         amount:
           Label: Amount
           Value: 1
-    - rid: 5112900638077092004
+    - rid: 5057872293939642477
       type: {class: PlayMusicData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 5478d5b2-c527-453c-b591-fe7a97280a91
-        Position: {x: 990, y: 401}
+        Position: {x: 990.4, y: 400.80002}
         MusicTrackHolder:
           Label: Track
           Value: 1
-    - rid: 5112900638077092005
+    - rid: 5057872293939642478
       type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: b383de6a-1b78-400f-a1fd-1791afb469ad
-        Position: {x: 990, y: 508}
+        Position: {x: 990.4, y: 508.00003}
         VoiceEvent:
           Label: 
           Value:
@@ -226,27 +231,11 @@ MonoBehaviour:
             LanguageGenericType: 
           - LanguageType: 9
             LanguageGenericType: 
-    - rid: 5112900638077092006
-      type: {class: ListenData, ns: , asm: Assembly-CSharp}
-      data:
-        NodeGuid: 859b11cf-e213-41b5-baec-33797b5203d8
-        Position: {x: 684, y: 419}
-        listenEventContainer:
-          Label: 
-          Value: {fileID: 11400000, guid: e95a5bcdddf714046a03c270494b12c9, type: 2}
-    - rid: 5112900638077092007
-      type: {class: LevelStateData, ns: , asm: Assembly-CSharp}
-      data:
-        NodeGuid: dbd6399b-5550-4d09-b607-9de486baf249
-        Position: {x: 390, y: 778}
-        LevelStateValues:
-          Label: Level State
-          Value: 3
-    - rid: 5112900638077092008
+    - rid: 5057872293939642479
       type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 67253a28-bd5e-4dac-82af-be9ef9692d32
-        Position: {x: 390, y: 537}
+        Position: {x: 390.4, y: 536.8}
         VoiceEvent:
           Label: 
           Value:
@@ -284,11 +273,11 @@ MonoBehaviour:
             LanguageGenericType: 
           - LanguageType: 9
             LanguageGenericType: 
-    - rid: 5112900638077092009
+    - rid: 5057872293939642480
       type: {class: VocalOverrideData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: daddc2ec-0383-4e21-8c36-aced6e07ccd3
-        Position: {x: 1593, y: 257}
+        Position: {x: 1592.8, y: 256.80002}
         VoiceEvent:
           Label: 
           Value:
@@ -304,169 +293,11 @@ MonoBehaviour:
         ProgressGraph:
           Label: Progress when line stars
           Value: 0
-    - rid: 5112900638077092010
-      type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
-      data:
-        NodeGuid: 261f1a29-6677-4aa4-9950-d736bc5e5a5c
-        Position: {x: 990, y: 761}
-        VoiceEvent:
-          Label: 
-          Value:
-            Guid:
-              Data1: 1897020937
-              Data2: 1098993638
-              Data3: -144721280
-              Data4: -48055372
-            Path: event:/VoiceOver/Captain/GameIntroduction/6-BossEncounter/2Don_tforgetwhatyouhavelearnt
-        ProgressGraph:
-          Label: Progress Immediately
-          Value: 0
-        DialogueText:
-          ID:
-            Label: 
-            Value: 0
-          GuidID:
-            Value: ceaf1393-5d61-42d1-b3c6-f59df6f92b1a
-          Text:
-          - LanguageType: 1
-            LanguageGenericType: Dont forget what youve learnt
-          - LanguageType: 2
-            LanguageGenericType: 
-          - LanguageType: 3
-            LanguageGenericType: 
-          - LanguageType: 4
-            LanguageGenericType: 
-          - LanguageType: 5
-            LanguageGenericType: 
-          - LanguageType: 6
-            LanguageGenericType: 
-          - LanguageType: 7
-            LanguageGenericType: 
-          - LanguageType: 8
-            LanguageGenericType: 
-          - LanguageType: 9
-            LanguageGenericType: 
-    - rid: 5112900638077092011
-      type: {class: InputStateData, ns: , asm: Assembly-CSharp}
-      data:
-        NodeGuid: 7c62f82b-708d-4760-be32-2e92740b31bd
-        Position: {x: 1289, y: 911}
-        InputStateValues:
-          Label: Input State
-          Value: 1
-    - rid: 5112900638077092012
-      type: {class: ShowHideUIData, ns: , asm: Assembly-CSharp}
-      data:
-        NodeGuid: 381c2570-72fb-4665-9ad4-c4d894e9280f
-        Position: {x: 1584, y: 545}
-        uiType:
-          Label: 
-          Value: 3
-        showContainer:
-          Label: Show/Hide
-          Value: 1
-    - rid: 5112900638077092013
-      type: {class: SetCurrentButtonData, ns: , asm: Assembly-CSharp}
-      data:
-        NodeGuid: a85786ef-d65c-4b36-94f4-cccff58c6456
-        Position: {x: 1571, y: 681}
-        buttonToLink:
-          Label: Button
-          Value: 34
-    - rid: 5112900638077092014
-      type: {class: ListenData, ns: , asm: Assembly-CSharp}
-      data:
-        NodeGuid: 03464619-5664-4a01-a39b-b357421a7a11
-        Position: {x: 1298, y: 716}
-        listenEventContainer:
-          Label: 
-          Value: {fileID: 11400000, guid: 3b9b6b029514eb9489fa540c2f38a3f4, type: 2}
-    - rid: 5112900638077092015
-      type: {class: InputStateData, ns: , asm: Assembly-CSharp}
-      data:
-        NodeGuid: edfc5990-742c-4bca-bc2b-f40e499d0e13
-        Position: {x: 684, y: 518}
-        InputStateValues:
-          Label: Input State
-          Value: 1
-    - rid: 5112900638077092016
-      type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
-      data:
-        NodeGuid: 9d344e29-3d64-4070-8e07-1320420d5617
-        Position: {x: 1571, y: 778}
-        VoiceEvent:
-          Label: 
-          Value:
-            Guid:
-              Data1: 1038272160
-              Data2: 1079516469
-              Data3: 991179952
-              Data4: -1141465174
-            Path: event:/VoiceOver/Narrator/DemoEndScreen/ThanksForPlaying
-        ProgressGraph:
-          Label: Progress Immediately
-          Value: 0
-        DialogueText:
-          ID:
-            Label: 
-            Value: 0
-          GuidID:
-            Value: 5d4a2199-8200-448e-b153-7c686c52eb91
-          Text:
-          - LanguageType: 1
-            LanguageGenericType: 
-          - LanguageType: 2
-            LanguageGenericType: 
-          - LanguageType: 3
-            LanguageGenericType: 
-          - LanguageType: 4
-            LanguageGenericType: 
-          - LanguageType: 5
-            LanguageGenericType: 
-          - LanguageType: 6
-            LanguageGenericType: 
-          - LanguageType: 7
-            LanguageGenericType: 
-          - LanguageType: 8
-            LanguageGenericType: 
-          - LanguageType: 9
-            LanguageGenericType: 
-    - rid: 5112900638077092017
-      type: {class: DisableInputActionData, ns: , asm: Assembly-CSharp}
-      data:
-        NodeGuid: 077434db-1d0c-4e52-8b89-7cc6449eed0d
-        Position: {x: 684, y: 606}
-        ActionType:
-          Label: Action
-          Value: 0
-        DisableEnable:
-          Label: Enable/Disable
-          Value: 0
-    - rid: 5112900638077092018
-      type: {class: VocalOverrideData, ns: , asm: Assembly-CSharp}
-      data:
-        NodeGuid: bf66e316-7963-4f02-bbc7-73e7709a8ad7
-        Position: {x: 684, y: 716}
-        VoiceEvent:
-          Label: 
-          Value:
-            Guid:
-              Data1: -560633272
-              Data2: 1173002849
-              Data3: 2026342534
-              Data4: -804082757
-            Path: event:/VoiceOver/Captain/GameIntroduction/5-GameplayTutorial3/2Caughtallthosefishagain
-        VoiceEventScenario:
-          Label: Voice Line Scenario
-          Value: 0
-        ProgressGraph:
-          Label: Progress when line stars
-          Value: 0
-    - rid: 5112900638077092019
+    - rid: 5057872293939642481
       type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: c064b217-042d-4ef5-a229-1f58c303d545
-        Position: {x: 1310, y: 467}
+        Position: {x: 1310.4, y: 466.4}
         VoiceEvent:
           Label: 
           Value:
@@ -504,19 +335,201 @@ MonoBehaviour:
             LanguageGenericType: 
           - LanguageType: 9
             LanguageGenericType: 
-    - rid: 5112900638077092020
+    - rid: 5057872293939642482
       type: {class: LevelStateData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: d6a91d27-1e30-44ca-b1da-ce7a80daa875
-        Position: {x: 1289, y: 257}
+        Position: {x: 1288.8, y: 256.80002}
         LevelStateValues:
           Label: Level State
           Value: 3
-    - rid: 5112900638077092021
+    - rid: 5057872293939642483
       type: {class: EndData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: e6258064-1926-44b9-9931-ff5ee80254f0
-        Position: {x: 1918, y: 257}
+        Position: {x: 1918.4, y: 256.80002}
         EndNodeType:
           Label: End State
           Value: 1
+    - rid: 5057872293939642484
+      type: {class: ShowHideUIData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 381c2570-72fb-4665-9ad4-c4d894e9280f
+        Position: {x: 1592.8, y: 408.80002}
+        uiType:
+          Label: 
+          Value: 3
+        showContainer:
+          Label: Show/Hide
+          Value: 1
+    - rid: 5057872293939642485
+      type: {class: SetCurrentButtonData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: a85786ef-d65c-4b36-94f4-cccff58c6456
+        Position: {x: 1592.8, y: 524.8}
+        buttonToLink:
+          Label: Button
+          Value: 34
+    - rid: 5057872293939642486
+      type: {class: PlayMusicData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: a0ca5d43-7df6-4a5c-93af-14370d6f7a79
+        Position: {x: 1592.8, y: 636}
+        MusicTrackHolder:
+          Label: Track
+          Value: 2
+    - rid: 5057872293939642487
+      type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 9d344e29-3d64-4070-8e07-1320420d5617
+        Position: {x: 1592.8, y: 738.39996}
+        VoiceEvent:
+          Label: 
+          Value:
+            Guid:
+              Data1: 1038272160
+              Data2: 1079516469
+              Data3: 991179952
+              Data4: -1141465174
+            Path: event:/VoiceOver/Narrator/DemoEndScreen/ThanksForPlaying
+        ProgressGraph:
+          Label: Progress Immediately
+          Value: 0
+        DialogueText:
+          ID:
+            Label: 
+            Value: 0
+          GuidID:
+            Value: 5d4a2199-8200-448e-b153-7c686c52eb91
+          Text:
+          - LanguageType: 1
+            LanguageGenericType: Thanks for playing the demo
+          - LanguageType: 2
+            LanguageGenericType: 
+          - LanguageType: 3
+            LanguageGenericType: 
+          - LanguageType: 4
+            LanguageGenericType: 
+          - LanguageType: 5
+            LanguageGenericType: 
+          - LanguageType: 6
+            LanguageGenericType: 
+          - LanguageType: 7
+            LanguageGenericType: 
+          - LanguageType: 8
+            LanguageGenericType: 
+          - LanguageType: 9
+            LanguageGenericType: 
+    - rid: 5057872293939642488
+      type: {class: ListenData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 03464619-5664-4a01-a39b-b357421a7a11
+        Position: {x: 1310.4, y: 628}
+        listenEventContainer:
+          Label: 
+          Value: {fileID: 11400000, guid: 3b9b6b029514eb9489fa540c2f38a3f4, type: 2}
+    - rid: 5057872293939642489
+      type: {class: InputStateData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 7c62f82b-708d-4760-be32-2e92740b31bd
+        Position: {x: 1310.4, y: 726.39996}
+        InputStateValues:
+          Label: Input State
+          Value: 1
+    - rid: 5057872293939642490
+      type: {class: ListenData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 859b11cf-e213-41b5-baec-33797b5203d8
+        Position: {x: 684, y: 256.80002}
+        listenEventContainer:
+          Label: 
+          Value: {fileID: 11400000, guid: e95a5bcdddf714046a03c270494b12c9, type: 2}
+    - rid: 5057872293939642491
+      type: {class: InputStateData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: edfc5990-742c-4bca-bc2b-f40e499d0e13
+        Position: {x: 684, y: 400.80002}
+        InputStateValues:
+          Label: Input State
+          Value: 1
+    - rid: 5057872293939642492
+      type: {class: DisableInputActionData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 077434db-1d0c-4e52-8b89-7cc6449eed0d
+        Position: {x: 684, y: 524.8}
+        ActionType:
+          Label: Action
+          Value: 0
+        DisableEnable:
+          Label: Enable/Disable
+          Value: 0
+    - rid: 5057872293939642493
+      type: {class: VocalOverrideData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: bf66e316-7963-4f02-bbc7-73e7709a8ad7
+        Position: {x: 684, y: 664.8}
+        VoiceEvent:
+          Label: 
+          Value:
+            Guid:
+              Data1: -560633272
+              Data2: 1173002849
+              Data3: 2026342534
+              Data4: -804082757
+            Path: event:/VoiceOver/Captain/GameIntroduction/5-GameplayTutorial3/2Caughtallthosefishagain
+        VoiceEventScenario:
+          Label: Voice Line Scenario
+          Value: 0
+        ProgressGraph:
+          Label: Progress when line stars
+          Value: 0
+    - rid: 5057872293939642494
+      type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: 261f1a29-6677-4aa4-9950-d736bc5e5a5c
+        Position: {x: 990.4, y: 665.6}
+        VoiceEvent:
+          Label: 
+          Value:
+            Guid:
+              Data1: 1897020937
+              Data2: 1098993638
+              Data3: -144721280
+              Data4: -48055372
+            Path: event:/VoiceOver/Captain/GameIntroduction/6-BossEncounter/2Don_tforgetwhatyouhavelearnt
+        ProgressGraph:
+          Label: Progress Immediately
+          Value: 0
+        DialogueText:
+          ID:
+            Label: 
+            Value: 0
+          GuidID:
+            Value: ceaf1393-5d61-42d1-b3c6-f59df6f92b1a
+          Text:
+          - LanguageType: 1
+            LanguageGenericType: Dont forget what youve learnt
+          - LanguageType: 2
+            LanguageGenericType: 
+          - LanguageType: 3
+            LanguageGenericType: 
+          - LanguageType: 4
+            LanguageGenericType: 
+          - LanguageType: 5
+            LanguageGenericType: 
+          - LanguageType: 6
+            LanguageGenericType: 
+          - LanguageType: 7
+            LanguageGenericType: 
+          - LanguageType: 8
+            LanguageGenericType: 
+          - LanguageType: 9
+            LanguageGenericType: 
+    - rid: 5057872293939642495
+      type: {class: LevelStateData, ns: , asm: Assembly-CSharp}
+      data:
+        NodeGuid: dbd6399b-5550-4d09-b607-9de486baf249
+        Position: {x: 390.4, y: 726.39996}
+        LevelStateValues:
+          Label: Level State
+          Value: 3

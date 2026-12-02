@@ -25,6 +25,7 @@ public class AudioManager : Singleton<AudioManager>
 	public StudioEventEmitter FishActivityLevelInstance { get; set;	}
 	private List<EventInstance> SFXEventInstances {	get; set; } = new List<EventInstance>();
     public Action<bool> OnVoiceLineOver { get; set; }
+	public Action OnVoiceLineChainOver { get; set; }
 	public Action OnVoiceLineStarted { get; set; }
 	[field: SerializeField] public bool VoiceLineInProgress { get; set;	}
 	public List<EventReference> VoiceOverChain { get; set; } = new List<EventReference>();
@@ -314,8 +315,9 @@ public class AudioManager : Singleton<AudioManager>
 				if (!this.Paused) {
 					this.InVoiceOverChain = false;
 					this.VoiceLineInProgress = false;
-
-					this.OnVoiceLineOver?.Invoke(false);
+					//signify end of chain
+					this.OnVoiceLineChainOver?.Invoke();
+                    this.OnVoiceLineOver?.Invoke(false);
 				}
 			}
 		} else {

@@ -1987,6 +1987,17 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!114 &1562456612 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5512212177948548526, guid: e8932269b8482ac43b82c2542d7294df, type: 3}
+  m_PrefabInstance: {fileID: 2668517356498677869}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1562456607}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 487dbcbf8f3827743bda48864ee1f243, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &1603164107
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3078,12 +3089,15 @@ MonoBehaviour:
   - {fileID: 7787871729259879164}
   - {fileID: 7787871729259879165}
   - {fileID: 7787871729259879166}
+  - {fileID: 7787871729259879160}
+  - {fileID: 7787871729259879159}
   - {fileID: 3059253654963157547}
   - {fileID: 3059253654963157552}
   - {fileID: 3059253654963157551}
   - {fileID: 1909816850}
   - {fileID: 6048745784510180922}
   - {fileID: 2668517356498677870}
+  - {fileID: 1562456612}
   - {fileID: 98811918190297477}
   - {fileID: 1603164110}
   - {fileID: 699485066}
@@ -5807,24 +5821,20 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
-      propertyPath: inTutorial
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
       propertyPath: tutorialsCompleted.Array.data[0].isCompleted
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
       propertyPath: tutorialsCompleted.Array.data[1].isCompleted
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
       propertyPath: tutorialsCompleted.Array.data[2].isCompleted
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
-      propertyPath: tutorialsCompleted.Array.data[3].isCompleted
-      value: 0
+      propertyPath: tutorialsCompleted.Array.data[0].needsLoading
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4718785101503844028, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
       propertyPath: m_LocalPosition.x

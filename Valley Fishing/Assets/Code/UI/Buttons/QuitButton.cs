@@ -1,8 +1,15 @@
 using UnityEngine;
 
-public class QuitButton : MonoBehaviour
+public class QuitButton : ButtonVoiceOverComponent
 {
-    public void Quit() {
-		Application.Quit();
-	}
+    public override bool ButtonClicked(bool buttonInteractable)
+    {
+        if (base.ButtonClicked(buttonInteractable))
+        {
+            return false;
+        }
+        Application.Quit();
+        return false;
+    }
+
 }

@@ -98,7 +98,7 @@ public class ItemDataButton : ButtonVoiceOverComponent
 			}
 			else {
 				int itemIndex = Array.IndexOf(InventoryManager.Instance.BaitDatas.Datas, this.ItemData.OwnedItemData);
-				GameManager.Instance.LevelController.BaitSelectUI.BaitSelected(itemIndex);
+				GameManager.Instance.LevelController.BaitSelectUI.BaitHovered(itemIndex);
 				int intemQuantity = InventoryManager.Instance.OwnedBaitTypeDatas[itemIndex].quantity;
 				for (int i = 0; i < FMODManager.Instance.GetNumber(intemQuantity).Count; i++) {
 					voiceoverChain.Add(FMODManager.Instance.GetNumber(intemQuantity)[i]);
