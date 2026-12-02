@@ -14,7 +14,7 @@ namespace Project.DialogueEditor {
         [SerializeField] public NodeGraphDataContainer currentGraph;
 
         #region Properties
-        private BaseData CurrentNodeData { get; set; }
+        public BaseData CurrentNodeData { get; set; }
 
         #endregion
         private Coroutine graphRun;

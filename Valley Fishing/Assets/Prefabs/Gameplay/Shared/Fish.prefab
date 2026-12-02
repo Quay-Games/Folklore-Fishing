@@ -745,21 +745,23 @@ MonoBehaviour:
   uiAppearTime: 0.7
   FishData:
     ItemName: 
+    ItemNameEvent:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
     ItemSellPrice: 0
     ItemImage: {fileID: 0}
+    IsLoot: 0
     IsFailable: 0
     ReelInSpeed: 2
+    StrafeSpeed: 0
     SwimAwaySpeed: 100
     StrafedSwimAwaySpeed: 30
     ActivityLevels: 01000000
     MovementDirections: 
-    fishNameAudio:
-      Guid:
-        Data1: -1444365287
-        Data2: 1183918570
-        Data3: 183735209
-        Data4: 536203139
-      Path: event:/VoiceLines/Misc/Captain/Fish Names/CommonCarps
     fishCatchAudio:
       Guid:
         Data1: -953698523
@@ -775,6 +777,7 @@ MonoBehaviour:
         Data4: -494359701
       Path: event:/VoiceLines/Shop Scene/Itchologists/FishInfos/CommonCarpInfo
     catchSFX: 0
+  <FailedCatchTime>k__BackingField: 0
   <ReelSpeed>k__BackingField: 100
 --- !u!54 &6682323996151832369
 Rigidbody:
@@ -1155,7 +1158,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &5094252593593451403
 Transform:
   m_ObjectHideFlags: 0

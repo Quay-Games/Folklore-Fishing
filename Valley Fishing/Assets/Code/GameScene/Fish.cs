@@ -211,7 +211,11 @@ public class Fish : MonoBehaviour
 			}
 			VibrationManager.Instance.SetVibrationFrequency(true, DistanceAsPercentage(), Mathf.Infinity);
 			VibrationManager.Instance.SetVibrationFrequency(false, 0, Mathf.Infinity);
-			rb.AddForce(0, 0, -this.ReelSpeed * UpgradeManager.Instance.RodShopData.ReelSpeedData.UpgradeValues[UpgradeManager.Instance.ReelSpeed]);
+			Vector3 directionToPlayer = GameManager.Instance.LevelController.FishSpawnTransform.position - GameManager.Instance.LevelController.PlayerTransform.position;
+			directionToPlayer.Normalize();
+			directionToPlayer *= -this.ReelSpeed * UpgradeManager.Instance.RodShopData.ReelSpeedData.UpgradeValues[UpgradeManager.Instance.ReelSpeed];
+			directionToPlayer.x = 0;
+			rb.AddForce(directionToPlayer);
 			AudioManager.Instance.PlayUnspoolSound(false, 0);
 			this.IsUnspooling = false;
 		} else {
@@ -223,9 +227,17 @@ public class Fish : MonoBehaviour
 				return;
 			}
 			if (this.IsCentred) {
-				rb.AddForce(0, 0, this.FishData.SwimAwaySpeed);
+				Vector3 directionToPlayer = GameManager.Instance.LevelController.FishSpawnTransform.position - GameManager.Instance.LevelController.PlayerTransform.position;
+				directionToPlayer.Normalize();
+				directionToPlayer *= this.FishData.SwimAwaySpeed;
+				directionToPlayer.x = 0;
+				rb.AddForce(directionToPlayer);
 			} else {
-				rb.AddForce(0, 0, this.FishData.StrafedSwimAwaySpeed);
+				Vector3 directionToPlayer = GameManager.Instance.LevelController.FishSpawnTransform.position - GameManager.Instance.LevelController.PlayerTransform.position;
+				directionToPlayer.Normalize();
+				directionToPlayer *= this.FishData.StrafedSwimAwaySpeed;
+				directionToPlayer.x = 0;
+				rb.AddForce(directionToPlayer);
 			}
 			if (!this.IsUnspooling) {
 				AudioManager.Instance.PlayUnspoolSound(true, 1);

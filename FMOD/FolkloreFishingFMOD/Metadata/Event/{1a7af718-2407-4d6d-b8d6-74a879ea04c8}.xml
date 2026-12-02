@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.02.00">
 	<object class="Event" id="{1a7af718-2407-4d6d-b8d6-74a879ea04c8}">
 		<property name="name">
-			<value>BaitBoxUnlatch</value>
+			<value>BaitBoxOpen</value>
 		</property>
 		<property name="outputFormat">
 			<value>1</value>
@@ -72,9 +72,6 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{7cb7abb7-2333-4c79-8556-728f418d8d57}">
-		<property name="volume">
-			<value>10</value>
-		</property>
 		<relationship name="effectChain">
 			<destination>{4165ac97-302c-4a45-b70b-5beb08d53d2e}</destination>
 		</relationship>
@@ -87,7 +84,7 @@
 	</object>
 	<object class="MultiSound" id="{49ed9923-2d96-47b3-8df5-4028ad5e35d8}">
 		<relationship name="sounds">
-			<destination>{4ff647bd-f8b5-4cbb-b53e-575ed7df6253}</destination>
+			<destination>{3c072668-24a9-4109-ae3d-c5ac8c88c37a}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusEffectChain" id="{38150137-f02c-4520-82c1-9859407a46c6}">
@@ -102,9 +99,9 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{67f92505-e991-426d-9b6f-a44333c54e89}" />
-	<object class="SingleSound" id="{4ff647bd-f8b5-4cbb-b53e-575ed7df6253}">
+	<object class="SingleSound" id="{3c072668-24a9-4109-ae3d-c5ac8c88c37a}">
 		<relationship name="audioFile">
-			<destination>{b9fdc913-97cf-429a-a1f1-f48bde2cb5b2}</destination>
+			<destination>{702c6b1b-12b3-4123-b1de-3a545e0206c9}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{36469727-8151-42f9-849e-5cfbb3f5664c}" />

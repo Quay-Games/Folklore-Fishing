@@ -24,6 +24,30 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-9149140188808850753
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Unspool/Pitch
+  m_EditorClassIdentifier: 
+  Name: Pitch
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 1310734593
+    data2: 3558953973
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &-9136047476516922843
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -76,30 +100,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
---- !u!114 &-9039806820201140568
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
-  m_Name: parameter:/ReelSound/ActivityLevel
-  m_EditorClassIdentifier: 
-  Name: ActivityLevel
-  StudioPath: 
-  Min: 0
-  Max: 3
-  Default: 0
-  ID:
-    data1: 3569198777
-    data2: 789260755
-  Type: 1
-  IsGlobal: 0
-  Labels: []
-  Exists: 1
 --- !u!114 &-9025438031788028061
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -124,7 +124,7 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
---- !u!114 &-8925497517482562095
+--- !u!114 &-8954468954446626596
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -134,14 +134,14 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/LevelSFX/Splashes/RodLandSplash
+  m_Name: event:/SFX/LevelSFX/Catch Sounds/Fish Catch
   m_EditorClassIdentifier: 
-  Path: event:/SFX/LevelSFX/Splashes/RodLandSplash
+  Path: event:/SFX/LevelSFX/Catch Sounds/Fish Catch
   Guid:
-    Data1: 1165659761
-    Data2: 1205779008
-    Data3: -640880454
-    Data4: -1017645718
+    Data1: -1537860913
+    Data2: 1132541236
+    Data3: -390000235
+    Data4: 469100929
   Banks:
   - {fileID: -3050361269639544874}
   IsStream: 0
@@ -315,33 +315,6 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
---- !u!114 &-8629823974043755427
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/BaitSFX/BaitAttatch/Leech Attach
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/BaitSFX/BaitAttatch/Leech Attach
-  Guid:
-    Data1: 317461095
-    Data2: 1107634609
-    Data3: -1650043261
-    Data4: -917599921
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
 --- !u!114 &-8555995720599795677
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -593,33 +566,6 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
---- !u!114 &-7834619059118384389
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/BaitSFX/BaitAttatch/Crank Attach
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/BaitSFX/BaitAttatch/Crank Attach
-  Guid:
-    Data1: -1658926635
-    Data2: 1296883073
-    Data3: -143576957
-    Data4: -1249681519
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
 --- !u!114 &-7721238649285532496
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -756,33 +702,6 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
---- !u!114 &-7630657610613927642
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/ShopSFX/ShopEnter
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/ShopSFX/ShopEnter
-  Guid:
-    Data1: -620656940
-    Data2: 1243797251
-    Data3: -2119039865
-    Data4: -214391883
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
 --- !u!114 &-7625855485334395520
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -944,33 +863,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
---- !u!114 &-7226608381962037805
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/BaitSFX/WormBaitIdle
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/BaitSFX/WormBaitIdle
-  Guid:
-    Data1: -1751036424
-    Data2: 1219677751
-    Data3: -754223217
-    Data4: -75916562
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 0
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 7318
 --- !u!114 &-7185983930871479328
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1023,60 +915,6 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
---- !u!114 &-7063659054101121422
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/UI/NavigationError
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/UI/NavigationError
-  Guid:
-    Data1: -2021822312
-    Data2: 1191596676
-    Data3: 2125792927
-    Data4: 1366034535
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 1000
---- !u!114 &-7044207906318932902
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/UI/ClickError
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/UI/ClickError
-  Guid:
-    Data1: 945747673
-    Data2: 1159966070
-    Data3: -645524591
-    Data4: 164685518
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 1000
 --- !u!114 &-7007459588054405836
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1102,6 +940,33 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: 8102094108143194344}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-6954401529913030007
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/LevelSFX/Seagull/SeagullWarning
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/LevelSFX/Seagull/SeagullWarning
+  Guid:
+    Data1: 595644067
+    Data2: 1108216077
+    Data3: -730336597
+    Data4: -54611442
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -1209,6 +1074,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-6729331711505939122
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/UI/ClickError
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/UI/ClickError
+  Guid:
+    Data1: 945747673
+    Data2: 1159966070
+    Data3: -645524591
+    Data4: 164685518
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1000
 --- !u!114 &-6716361391410530883
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1224,38 +1116,11 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639309759526081590
+  lastModified: 639317729203113198
   FileSizes:
   - Name: Desktop
     Value: 1340
   Exists: 1
---- !u!114 &-6654305895465708430
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/BaitSFX/LeechBaitIdle
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/BaitSFX/LeechBaitIdle
-  Guid:
-    Data1: -2134130286
-    Data2: 1214591248
-    Data3: 585164988
-    Data4: -178165460
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 0
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 6585
 --- !u!114 &-6623645008478238700
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1600,6 +1465,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-6093956208700942730
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/LevelSFX/Seagull/SeagullMiss
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/LevelSFX/Seagull/SeagullMiss
+  Guid:
+    Data1: 999368361
+    Data2: 1223184575
+    Data3: -690521927
+    Data4: -276461464
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-6047014716766386837
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1704,6 +1596,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-5890537072554722734
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/BaitSFX/Mussel
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/BaitSFX/Mussel
+  Guid:
+    Data1: 1812193420
+    Data2: 1175040479
+    Data3: 1880725685
+    Data4: -455227078
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3375
 --- !u!114 &-5853794852422440405
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1728,33 +1647,6 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
---- !u!114 &-5788624456737476852
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/LevelSFX/Rod Sounds/ThrowRod
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/LevelSFX/Rod Sounds/ThrowRod
-  Guid:
-    Data1: 1108943515
-    Data2: 1297155993
-    Data3: 553058722
-    Data4: -1595256626
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
 --- !u!114 &-5757533651085402622
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1807,33 +1699,6 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
---- !u!114 &-5646331410386003829
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/BaitSFX/BaitAttatch/Worm Attach
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/BaitSFX/BaitAttatch/Worm Attach
-  Guid:
-    Data1: -1631767121
-    Data2: 1257645929
-    Data3: 1034785169
-    Data4: 1988389102
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
 --- !u!114 &-5549968742313887801
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1886,33 +1751,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
---- !u!114 &-5442994167898512440
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/LevelSFX/CorrectSFX
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/LevelSFX/CorrectSFX
-  Guid:
-    Data1: 1746112363
-    Data2: 1116740273
-    Data3: -565658736
-    Data4: 67525630
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
 --- !u!114 &-5441246933514579306
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1962,33 +1800,6 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: 8356911807494382489}
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
---- !u!114 &-5415853520447202995
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/BaitSFX/AttatchBait
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/BaitSFX/AttatchBait
-  Guid:
-    Data1: -1561571289
-    Data2: 1177583210
-    Data3: -336593267
-    Data4: 1816793257
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -2112,33 +1923,6 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
---- !u!114 &-5076181190020802408
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/LevelSFX/Catch Sounds/Fish Catch
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/LevelSFX/Catch Sounds/Fish Catch
-  Guid:
-    Data1: -1537860913
-    Data2: 1132541236
-    Data3: -390000235
-    Data4: 469100929
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
 --- !u!114 &-5069844017024622120
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2167,6 +1951,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-5057160472573522319
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/BaitSFX/LeechBaitIdle
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/BaitSFX/LeechBaitIdle
+  Guid:
+    Data1: -2134130286
+    Data2: 1214591248
+    Data3: 585164988
+    Data4: -178165460
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 6585
 --- !u!114 &-5003077456784811910
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2351,6 +2162,33 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-4668695772000757055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/LevelSFX/Seagull/SeagullAttack
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/LevelSFX/Seagull/SeagullAttack
+  Guid:
+    Data1: 709301830
+    Data2: 1289651429
+    Data3: 90536069
+    Data4: 2110932389
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-4640382302726587409
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2424,33 +2262,6 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: -530835927870370360}
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
---- !u!114 &-4531065550590793644
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/LevelSFX/Flies/FliesAttack
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/LevelSFX/Flies/FliesAttack
-  Guid:
-    Data1: -1322636004
-    Data2: 1178726990
-    Data3: -2089260127
-    Data4: 575393874
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -2535,6 +2346,33 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: 7031292057639301868}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-4403069037450090491
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/LevelSFX/Rod Sounds/ThrowRod
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/LevelSFX/Rod Sounds/ThrowRod
+  Guid:
+    Data1: 1108943515
+    Data2: 1297155993
+    Data3: 553058722
+    Data4: -1595256626
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -2710,6 +2548,30 @@ MonoBehaviour:
   ID:
     data1: 4086690009
     data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-4100131631417217029
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/ReelSound/ActivityLevel
+  m_EditorClassIdentifier: 
+  Name: ActivityLevel
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 3569198777
+    data2: 789260755
   Type: 1
   IsGlobal: 0
   Labels: []
@@ -3110,33 +2972,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
---- !u!114 &-3437383605778065757
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/BaitSFX/CricketBaitIdle
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/BaitSFX/CricketBaitIdle
-  Guid:
-    Data1: -306073775
-    Data2: 1283962052
-    Data3: -347803755
-    Data4: 818896552
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 0
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 4937
 --- !u!114 &-3410320509290712712
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3328,38 +3163,11 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/SFX.bank
   Name: SFX
   StudioPath: bank:/SFX
-  lastModified: 639309767766814552
+  lastModified: 639317729809671011
   FileSizes:
   - Name: Desktop
-    Value: 2641568
+    Value: 2533120
   Exists: 1
---- !u!114 &-2950855273389622076
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/BaitSFX/BaitBoxUnlatch
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/BaitSFX/BaitBoxUnlatch
-  Guid:
-    Data1: 444266264
-    Data2: 1298998279
-    Data3: -1468737864
-    Data4: -939201927
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
 --- !u!114 &-2861369043574654552
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3385,6 +3193,33 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: -8116137385965190011}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-2832305986515525549
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/LevelSFX/Splashes/RodLandSplash
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/LevelSFX/Splashes/RodLandSplash
+  Guid:
+    Data1: 1165659761
+    Data2: 1205779008
+    Data3: -640880454
+    Data4: -1017645718
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -3524,33 +3359,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
---- !u!114 &-2658403326731025985
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/ShopSFX/MoneyEarnt
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/ShopSFX/MoneyEarnt
-  Guid:
-    Data1: 1982487354
-    Data2: 1173658775
-    Data3: 1445627044
-    Data4: -1294180087
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
 --- !u!114 &-2646440841866453447
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3603,30 +3411,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
---- !u!114 &-2582388480041116684
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
-  m_Name: parameter:/Unspool/Pitch
-  m_EditorClassIdentifier: 
-  Name: Pitch
-  StudioPath: 
-  Min: 0
-  Max: 1
-  Default: 0
-  ID:
-    data1: 1310734593
-    data2: 3558953973
-  Type: 0
-  IsGlobal: 0
-  Labels: []
-  Exists: 1
 --- !u!114 &-2571286697415956751
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3651,33 +3435,6 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
---- !u!114 &-2539116574060298986
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/LevelSFX/Seagull/SeagullWarning
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/LevelSFX/Seagull/SeagullWarning
-  Guid:
-    Data1: 595644067
-    Data2: 1108216077
-    Data3: -730336597
-    Data4: -54611442
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
 --- !u!114 &-2458079769236122076
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3802,33 +3559,6 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
---- !u!114 &-2315245278242392592
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/ShopSFX/BaitBoardOpenClose
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/ShopSFX/BaitBoardOpenClose
-  Guid:
-    Data1: 944131615
-    Data2: 1200731949
-    Data3: -1916424778
-    Data4: -1970939162
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
 --- !u!114 &-2236411531399922021
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3978,33 +3708,6 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: 4573366953700810073}
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
---- !u!114 &-2058470205976856170
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/BaitSFX/BaitAttatch/Cricket Attach
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/BaitSFX/BaitAttatch/Cricket Attach
-  Guid:
-    Data1: -1870769130
-    Data2: 1247952028
-    Data3: -1498451316
-    Data4: 1623143381
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -4188,6 +3891,33 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-1669590181776234372
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/LevelSFX/Splashes/StrafeSplash
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/LevelSFX/Splashes/StrafeSplash
+  Guid:
+    Data1: 78199899
+    Data2: 1158532160
+    Data3: 1302710919
+    Data4: -802973126
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 13949
 --- !u!114 &-1647269847046394548
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4264,34 +3994,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
---- !u!114 &-1480598258634758906
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/LevelSFX/Splashes/ActivitySplash
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/LevelSFX/Splashes/ActivitySplash
-  Guid:
-    Data1: -202002278
-    Data2: 1292392546
-    Data3: -413234560
-    Data4: -1417980924
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 1
-  Is3D: 1
-  IsOneShot: 0
-  Parameters:
-  - {fileID: 1733250493043694185}
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 180501
 --- !u!114 &-1421253838357031434
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4319,33 +4021,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 68000
---- !u!114 &-1393778134628160494
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/LevelSFX/Flies/FliesIdle
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/LevelSFX/Flies/FliesIdle
-  Guid:
-    Data1: 1819487815
-    Data2: 1105552908
-    Data3: 1056258203
-    Data4: 2089940217
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 0
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 1973
 --- !u!114 &-1324620709339412733
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4669,6 +4344,33 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-938982849710850811
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/BaitSFX/BaitBoxOpen
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/BaitSFX/BaitBoxOpen
+  Guid:
+    Data1: 444266264
+    Data2: 1298998279
+    Data3: -1468737864
+    Data4: -939201927
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-884522898072026747
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4853,6 +4555,33 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-529772789014918184
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/ShopSFX/ItemBuy
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/ShopSFX/ItemBuy
+  Guid:
+    Data1: 815617258
+    Data2: 1078289329
+    Data3: 959533475
+    Data4: 1866417758
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-486771058032665784
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4957,6 +4686,33 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-302083263131110206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/ShopSFX/MoneyEarnt
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/ShopSFX/MoneyEarnt
+  Guid:
+    Data1: 1982487354
+    Data2: 1173658775
+    Data3: 1445627044
+    Data4: -1294180087
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-232137067981388680
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5141,6 +4897,33 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-41737674683700337
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/LevelSFX/CorrectSFX
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/LevelSFX/CorrectSFX
+  Guid:
+    Data1: 1746112363
+    Data2: 1116740273
+    Data3: -565658736
+    Data4: 67525630
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-2208958263752514
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5192,38 +4975,9 @@ MonoBehaviour:
   - {fileID: 3819229753728521633}
   - {fileID: -7625855485334395520}
   - {fileID: -1421253838357031434}
-  - {fileID: -4531065550590793644}
-  - {fileID: -5415853520447202995}
-  - {fileID: -2658403326731025985}
-  - {fileID: 4116127650538621483}
-  - {fileID: -1393778134628160494}
-  - {fileID: -3437383605778065757}
-  - {fileID: 4738956816280000040}
-  - {fileID: -5442994167898512440}
-  - {fileID: -8925497517482562095}
-  - {fileID: 7005599296153537333}
-  - {fileID: 6119313464890586230}
-  - {fileID: -6654305895465708430}
-  - {fileID: -7063659054101121422}
-  - {fileID: -1480598258634758906}
-  - {fileID: -5788624456737476852}
-  - {fileID: -2539116574060298986}
-  - {fileID: 5674807416411908248}
-  - {fileID: -7630657610613927642}
-  - {fileID: -7044207906318932902}
-  - {fileID: 209999036483885373}
-  - {fileID: 5256912226549097946}
-  - {fileID: 4375876406847133186}
-  - {fileID: 3336269127706453910}
-  - {fileID: -7226608381962037805}
   - {fileID: -1055194225927857900}
   - {fileID: -8231568409194564187}
   - {fileID: 6899153928062639294}
-  - {fileID: -2315245278242392592}
-  - {fileID: 8335148981472667034}
-  - {fileID: -5076181190020802408}
-  - {fileID: 7731863711842845339}
-  - {fileID: 2526356619055023644}
   - {fileID: 5484162064615900425}
   - {fileID: 1382304126058053810}
   - {fileID: 124743422257646914}
@@ -5404,18 +5158,42 @@ MonoBehaviour:
   - {fileID: -6244283839273185878}
   - {fileID: -1730075301215306509}
   - {fileID: 304966837481436152}
-  - {fileID: -2058470205976856170}
-  - {fileID: 4689256233742059656}
-  - {fileID: -8629823974043755427}
-  - {fileID: -5646331410386003829}
-  - {fileID: -7834619059118384389}
-  - {fileID: -2950855273389622076}
+  - {fileID: -938982849710850811}
+  - {fileID: 283134901605451397}
+  - {fileID: 1379336662385656609}
+  - {fileID: 7979290877046497172}
+  - {fileID: -302083263131110206}
+  - {fileID: -4668695772000757055}
+  - {fileID: 6523213612682949522}
+  - {fileID: 176387142765809582}
+  - {fileID: -1669590181776234372}
+  - {fileID: -41737674683700337}
+  - {fileID: -2832305986515525549}
+  - {fileID: 8426623276220832778}
+  - {fileID: -5890537072554722734}
+  - {fileID: -5057160472573522319}
+  - {fileID: 1545766423831797809}
+  - {fileID: 7898876688753515266}
+  - {fileID: -4403069037450090491}
+  - {fileID: 7550467903296979817}
+  - {fileID: -6954401529913030007}
+  - {fileID: -6093956208700942730}
+  - {fileID: -8954468954446626596}
+  - {fileID: 5087006815845286733}
+  - {fileID: -6729331711505939122}
+  - {fileID: 5559082498678391986}
+  - {fileID: -529772789014918184}
+  - {fileID: 1372676405653787415}
+  - {fileID: 544051287917282929}
+  - {fileID: 8302184566016462439}
+  - {fileID: 7809798824571094302}
+  - {fileID: 8884188502134790867}
   EditorParameters: []
   MasterBanks:
   - {fileID: -6716361391410530883}
   StringsBanks:
   - {fileID: 7888339581714095944}
-  cacheTime: 639309767766814552
+  cacheTime: 639317729809671011
   cacheVersion: 131624
 --- !u!114 &31227456887572434
 MonoBehaviour:
@@ -5525,6 +5303,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &176387142765809582
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/BaitSFX/CricketBaitIdle
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/BaitSFX/CricketBaitIdle
+  Guid:
+    Data1: -306073775
+    Data2: 1283962052
+    Data3: -347803755
+    Data4: 818896552
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 4937
 --- !u!114 &196996033232988186
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5549,33 +5354,6 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
---- !u!114 &209999036483885373
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/ShopSFX/ItemBuy
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/ShopSFX/ItemBuy
-  Guid:
-    Data1: 815617258
-    Data2: 1078289329
-    Data3: 959533475
-    Data4: 1866417758
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
 --- !u!114 &278223641920920878
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5601,6 +5379,33 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: 8759501578253840815}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &283134901605451397
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/LevelSFX/Flies/FliesAttack
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/LevelSFX/Flies/FliesAttack
+  Guid:
+    Data1: -1322636004
+    Data2: 1178726990
+    Data3: -2089260127
+    Data4: 575393874
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -5713,6 +5518,33 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: -4177286603210342101}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &544051287917282929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/LevelSFX/Seagull/Duck
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/LevelSFX/Seagull/Duck
+  Guid:
+    Data1: -1832721167
+    Data2: 1118083288
+    Data3: 918996358
+    Data4: -1012808492
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -5904,6 +5736,30 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &790162458343683175
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/ActivitySplash/ActivityLevel
+  m_EditorClassIdentifier: 
+  Name: ActivityLevel
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 3569198777
+    data2: 789260755
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &881463746474173899
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6224,6 +6080,60 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &1372676405653787415
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/LevelSFX/Flies/FliesDead
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/LevelSFX/Flies/FliesDead
+  Guid:
+    Data1: -1848672274
+    Data2: 1276233027
+    Data3: 1222757014
+    Data4: 1983304655
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &1379336662385656609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/ShopSFX/BaitBoardOpenClose
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/ShopSFX/BaitBoardOpenClose
+  Guid:
+    Data1: 944131615
+    Data2: 1200731949
+    Data3: -1916424778
+    Data4: -1970939162
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &1382304126058053810
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6380,6 +6290,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &1545766423831797809
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/UI/NavigationError
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/UI/NavigationError
+  Guid:
+    Data1: -2021822312
+    Data2: 1191596676
+    Data3: 2125792927
+    Data4: 1366034535
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1000
 --- !u!114 &1567511650208433161
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6500,30 +6437,6 @@ MonoBehaviour:
   ID:
     data1: 4086690009
     data2: 3914322847
-  Type: 1
-  IsGlobal: 0
-  Labels: []
-  Exists: 1
---- !u!114 &1733250493043694185
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
-  m_Name: parameter:/ActivitySplash/ActivityLevel
-  m_EditorClassIdentifier: 
-  Name: ActivityLevel
-  StudioPath: 
-  Min: 0
-  Max: 3
-  Default: 0
-  ID:
-    data1: 3569198777
-    data2: 789260755
   Type: 1
   IsGlobal: 0
   Labels: []
@@ -6715,7 +6628,7 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/Ambience.bank
   Name: Ambience
   StudioPath: bank:/Ambience
-  lastModified: 639251144404481796
+  lastModified: 639317729202883816
   FileSizes:
   - Name: Desktop
     Value: 3997568
@@ -6843,10 +6756,10 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/VoiceLines.bank
   Name: VoiceLines
   StudioPath: bank:/VoiceLines
-  lastModified: 639297528434927342
+  lastModified: 639317729248738206
   FileSizes:
   - Name: Desktop
-    Value: 10444832
+    Value: 10748224
   Exists: 1
 --- !u!114 &2266324813074022349
 MonoBehaviour:
@@ -7053,33 +6966,6 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: 6443171216000084963}
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
---- !u!114 &2526356619055023644
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/LevelSFX/Catch Sounds/Rod Catch Sound
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/LevelSFX/Catch Sounds/Rod Catch Sound
-  Guid:
-    Data1: -204911619
-    Data2: 1308377120
-    Data3: 275212943
-    Data4: -2005881874
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -7443,34 +7329,6 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
---- !u!114 &3336269127706453910
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/LevelSFX/Rod Sounds/Unspool
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/LevelSFX/Rod Sounds/Unspool
-  Guid:
-    Data1: 2066811122
-    Data2: 1314893420
-    Data3: -1916274767
-    Data4: -1599929813
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 0
-  Parameters:
-  - {fileID: -2582388480041116684}
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 557
 --- !u!114 &3342943183615933419
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7698,7 +7556,7 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/Music.bank
   Name: Music
   StudioPath: bank:/Music
-  lastModified: 639251144406083766
+  lastModified: 639317729203876268
   FileSizes:
   - Name: Desktop
     Value: 4982784
@@ -7890,33 +7748,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
---- !u!114 &4116127650538621483
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/LevelSFX/Seagull/SeagullAttack
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/LevelSFX/Seagull/SeagullAttack
-  Guid:
-    Data1: 709301830
-    Data2: 1289651429
-    Data3: 90536069
-    Data4: 2110932389
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
 --- !u!114 &4158820155993939256
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8053,33 +7884,6 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
---- !u!114 &4375876406847133186
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/LevelSFX/Seagull/Duck
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/LevelSFX/Seagull/Duck
-  Guid:
-    Data1: -1832721167
-    Data2: 1118083288
-    Data3: 918996358
-    Data4: -1012808492
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
 --- !u!114 &4405041083799170640
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8260,33 +8064,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
---- !u!114 &4689256233742059656
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/BaitSFX/BaitAttatch/Mussel Attach
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/BaitSFX/BaitAttatch/Mussel Attach
-  Guid:
-    Data1: 2074202684
-    Data2: 1160008045
-    Data3: 1364622480
-    Data4: 350636604
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
 --- !u!114 &4727864946573754646
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8311,33 +8088,6 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
---- !u!114 &4738956816280000040
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/LevelSFX/Splashes/StrafeSplash
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/LevelSFX/Splashes/StrafeSplash
-  Guid:
-    Data1: 78199899
-    Data2: 1158532160
-    Data3: 1302710919
-    Data4: -802973126
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 1
-  Is3D: 1
-  IsOneShot: 0
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 13949
 --- !u!114 &4758337980287393853
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8494,6 +8244,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &5087006815845286733
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/ShopSFX/ShopEnter
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/ShopSFX/ShopEnter
+  Guid:
+    Data1: -620656940
+    Data2: 1243797251
+    Data3: -2119039865
+    Data4: -214391883
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &5160208203740188053
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8595,33 +8372,6 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: 1620212006185392211}
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
---- !u!114 &5256912226549097946
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/LevelSFX/Flies/FliesDead
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/LevelSFX/Flies/FliesDead
-  Guid:
-    Data1: -1848672274
-    Data2: 1276233027
-    Data3: 1222757014
-    Data4: 1983304655
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -8853,7 +8603,7 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
---- !u!114 &5674807416411908248
+--- !u!114 &5559082498678391986
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8863,23 +8613,23 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/LevelSFX/Seagull/SeagullMiss
+  m_Name: event:/SFX/BaitSFX/CrankBaitIdle
   m_EditorClassIdentifier: 
-  Path: event:/SFX/LevelSFX/Seagull/SeagullMiss
+  Path: event:/SFX/BaitSFX/CrankBaitIdle
   Guid:
-    Data1: 999368361
-    Data2: 1223184575
-    Data3: -690521927
-    Data4: -276461464
+    Data1: -1027771423
+    Data2: 1197377779
+    Data3: -1223549301
+    Data4: 1237785201
   Banks:
   - {fileID: -3050361269639544874}
   IsStream: 0
   Is3D: 0
-  IsOneShot: 1
+  IsOneShot: 0
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 0
+  Length: 2737
 --- !u!114 &5744576780063748236
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9104,33 +8854,6 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
---- !u!114 &6119313464890586230
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/BaitSFX/Mussel
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/BaitSFX/Mussel
-  Guid:
-    Data1: 1812193420
-    Data2: 1175040479
-    Data3: 1880725685
-    Data4: -455227078
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 0
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 3375
 --- !u!114 &6140354870303053406
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9335,6 +9058,33 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &6523213612682949522
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/LevelSFX/Flies/FliesIdle
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/LevelSFX/Flies/FliesIdle
+  Guid:
+    Data1: 1819487815
+    Data2: 1105552908
+    Data3: 1056258203
+    Data4: 2089940217
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1973
 --- !u!114 &6526969378020210807
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9578,34 +9328,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
---- !u!114 &7005599296153537333
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/LevelSFX/Rod Sounds/ReelSound
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/LevelSFX/Rod Sounds/ReelSound
-  Guid:
-    Data1: 1721864051
-    Data2: 1315658186
-    Data3: -420499557
-    Data4: -533285298
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 0
-  Parameters:
-  - {fileID: -9039806820201140568}
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 10468
 --- !u!114 &7009309939595947041
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9938,6 +9660,33 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &7550467903296979817
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/LevelSFX/Catch Sounds/Boss Catch
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/LevelSFX/Catch Sounds/Boss Catch
+  Guid:
+    Data1: 1649584802
+    Data2: 1095380526
+    Data3: -527014002
+    Data4: 627297732
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &7584965052317921424
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9990,33 +9739,6 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
---- !u!114 &7731863711842845339
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/BaitSFX/CrankBaitIdle
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/BaitSFX/CrankBaitIdle
-  Guid:
-    Data1: -1027771423
-    Data2: 1197377779
-    Data3: -1223549301
-    Data4: 1237785201
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 0
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 2737
 --- !u!114 &7785583202564387239
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10065,6 +9787,33 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &7809798824571094302
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/BaitSFX/WormBaitIdle
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/BaitSFX/WormBaitIdle
+  Guid:
+    Data1: -1751036424
+    Data2: 1219677751
+    Data3: -754223217
+    Data4: -75916562
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 7318
 --- !u!114 &7881078248630257810
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10108,11 +9857,39 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639309759526111535
+  lastModified: 639317729203143126
   FileSizes:
   - Name: Desktop
-    Value: 12176
+    Value: 11914
   Exists: 1
+--- !u!114 &7898876688753515266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/LevelSFX/Splashes/ActivitySplash
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/LevelSFX/Splashes/ActivitySplash
+  Guid:
+    Data1: -202002278
+    Data2: 1292392546
+    Data3: -413234560
+    Data4: -1417980924
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 790162458343683175}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 180501
 --- !u!114 &7911918505699605081
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10189,6 +9966,33 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &7979290877046497172
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/BaitSFX/AttatchBait
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/BaitSFX/AttatchBait
+  Guid:
+    Data1: -1561571289
+    Data2: 1177583210
+    Data3: -336593267
+    Data4: 1816793257
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &8102094108143194344
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10365,6 +10169,34 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &8302184566016462439
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/LevelSFX/Rod Sounds/Unspool
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/LevelSFX/Rod Sounds/Unspool
+  Guid:
+    Data1: 2066811122
+    Data2: 1314893420
+    Data3: -1916274767
+    Data4: -1599929813
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: -9149140188808850753}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 557
 --- !u!114 &8333429315132385339
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10390,33 +10222,6 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: 7911918505699605081}
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
---- !u!114 &8335148981472667034
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/LevelSFX/Catch Sounds/Boss Catch
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/LevelSFX/Catch Sounds/Boss Catch
-  Guid:
-    Data1: 1649584802
-    Data2: 1095380526
-    Data3: -527014002
-    Data4: 627297732
-  Banks:
-  - {fileID: -3050361269639544874}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
   MinDistance: 1
   MaxDistance: 20
   Length: 0
@@ -10548,6 +10353,34 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &8426623276220832778
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/LevelSFX/Rod Sounds/ReelSound
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/LevelSFX/Rod Sounds/ReelSound
+  Guid:
+    Data1: 1721864051
+    Data2: 1315658186
+    Data3: -420499557
+    Data4: -533285298
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: -4100131631417217029}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 10468
 --- !u!114 &8471750315050053262
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10784,6 +10617,33 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &8884188502134790867
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/LevelSFX/Catch Sounds/Rod Catch Sound
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/LevelSFX/Catch Sounds/Rod Catch Sound
+  Guid:
+    Data1: -204911619
+    Data2: 1308377120
+    Data3: 275212943
+    Data4: -2005881874
+  Banks:
+  - {fileID: -3050361269639544874}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &8903968033154175421
 MonoBehaviour:
   m_ObjectHideFlags: 0

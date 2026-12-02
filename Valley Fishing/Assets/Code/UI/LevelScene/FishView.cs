@@ -13,6 +13,7 @@ public class FishView : GameUIItem {
 	#region Serialized Fields
 
 	[SerializeField] private Image fishImage;
+	[SerializeField] private GameObject star;
 	[SerializeField] private TMP_Text fishText;
 	[SerializeField]private string[] fishCaughtTexts;
     public Action FishCatchLineToPlay { get; set; }
@@ -51,6 +52,7 @@ public class FishView : GameUIItem {
     public void EnableFishUI(bool enable) {
 		fishImage.sprite = GameManager.Instance.CurrentFish.FishData.ItemImage;
 		fishImage.gameObject.SetActive(enable);
+		star.SetActive(enable);
 		int randomCaughtTextIndex = UnityEngine.Random.Range(0, fishCaughtTexts.Length);
 		fishText.text = fishCaughtTexts[randomCaughtTextIndex] + " " + GameManager.Instance.CurrentFish.FishData.ItemName + "!";
 		fishText.gameObject.SetActive(enable);

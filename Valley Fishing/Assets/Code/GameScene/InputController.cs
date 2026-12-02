@@ -261,9 +261,9 @@ public class InputController : AbstractState<InputController.State> {
 			}
 			this.IsSwitchingScenes = true;
 			if (SceneManager.GetActiveScene().name == "Shop") {
-				SceneManager.LoadScene("Game");
+				//SceneManager.LoadScene("Game");
 			} else {
-				SceneManager.LoadScene("Shop");
+				//SceneManager.LoadScene("Shop");
 			}
 		}
 	}
@@ -278,7 +278,7 @@ public class InputController : AbstractState<InputController.State> {
 	public void RT(InputAction.CallbackContext context) {
 		if (context.performed) {
 			if (GameManager.Instance.EventController != null) {
-				GameManager.Instance.EventController.Duck();
+				//GameManager.Instance.EventController.Duck();
 			}
 		}
 	}
