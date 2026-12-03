@@ -122,5 +122,6 @@ public class FMODManager : Singleton<FMODManager>
 	[Header("Music")]
 	public EventReference NormalLevelMusic;
 	public EventReference BossLevelMusic;
+	public EventReference BossOverMusic;
 	public EventReference MenuMusic;
 }

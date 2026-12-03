@@ -15,6 +15,7 @@ public class InputManager : Singleton<InputManager>
 	public bool InputSwitched;
 	public event System.Action OnInputSwitched;
 	public List<string> LastButtons = new List<string>();
+	public InputTypes InputType { get; set; }
 
 	public override void Awake() {
 		base.Awake();
@@ -46,8 +47,7 @@ public class InputManager : Singleton<InputManager>
 		}
 		this.InputSwitched = true;
 		this.InputRecieved = true;
-		CurrentDevice = device;		
-
+		CurrentDevice = device;
 		OnInputSwitched?.Invoke();
 	}
 

@@ -187,7 +187,6 @@ public class CalvinBaitShop : Shop {
 
 	public override void Skip() {
 		base.Skip();
-		AudioManager.Instance.DisableSkipping();
 		if (baitBoard.gameObject.activeInHierarchy && !AudioManager.Instance.VoiceLineInProgress) {
 			OpenBaitBoard();
 		}

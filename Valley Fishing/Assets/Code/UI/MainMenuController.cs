@@ -22,7 +22,7 @@ public class MainMenuController : MonoBehaviour
     {
 		GameManager.Instance.MainMenuController = this;
 		GameManager.Instance.EventSystem = eventSystem;
-		GameManager.Instance.InputController.SelectButton(initialMenuButton);
+		eventSystem.SetSelectedGameObject(initialMenuButton);
 		List<EventReference> voiceOverChain = new List<EventReference>();
 		voiceOverChain.Add(FMODManager.Instance.MenuGreeting);
 		voiceOverChain.Add(FMODManager.Instance.SkipVoiceLine);
@@ -34,7 +34,7 @@ public class MainMenuController : MonoBehaviour
 	public void EnterMainMenu() {
 		mainMenuObject.SetActive(true);
 		settingsMenuObject.SetActive(false);
-		GameManager.Instance.InputController.SelectButton(initialMenuButton);
+		eventSystem.SetSelectedGameObject(initialMenuButton); ;
 	}
 
 	public void EnterSettingsMenu() {

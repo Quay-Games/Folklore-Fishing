@@ -6,7 +6,7 @@ using System.Text.RegularExpressions;
 using System.Xml.Linq;
 using UnityEditor;
 
-[InitializeOnLoad]
+//[InitializeOnLoad]
 //A quirky little class that keeps the Scene Names enum up to date.
 public static class SceneListUpdate
 {

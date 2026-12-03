@@ -892,6 +892,13 @@ MonoBehaviour:
       Data3: 1985929359
       Data4: 942631019
     Path: event:/Music/Boss Music
+  BossOverMusic:
+    Guid:
+      Data1: -472893756
+      Data2: 1298647971
+      Data3: 429077677
+      Data4: 269460919
+    Path: event:/Music/Boss Over Music
   MenuMusic:
     Guid:
       Data1: -672558036

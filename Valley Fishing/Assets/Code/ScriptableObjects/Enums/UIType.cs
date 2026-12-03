@@ -6,6 +6,10 @@ public enum UIType{
 	LevelBaitSelect,
 	LevelCatchUI,
 	DemoEndScreen,
+	SlowReelTutorial,
+	MidReelTutorial,
+	FastReelTutorial,
+	Rain,
 
 	//Shore	
 	SHORE,

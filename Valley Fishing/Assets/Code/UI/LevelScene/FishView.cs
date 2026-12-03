@@ -20,9 +20,11 @@ public class FishView : GameUIItem {
 
     #endregion
 
+
     #region Public Properties
     public override UIType ButtonType { get => UIType.LevelCatchUI; set => throw new System.NotImplementedException(); }
     #endregion
+
 
     #region Mono Behaviours
 

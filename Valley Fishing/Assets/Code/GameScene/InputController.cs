@@ -160,6 +160,7 @@ public class InputController : AbstractState<InputController.State> {
 
     #endregion
 
+
     #region Variables
     public bool skipAllowed = true;
 
@@ -249,8 +250,10 @@ public class InputController : AbstractState<InputController.State> {
 	}
 
 	public void Pause(InputAction.CallbackContext context) {
-		if (this.OnPause != null) {
-			this.OnPause.Invoke();
+		if (context.performed) {
+			if (this.OnPause != null) {
+				this.OnPause.Invoke();
+			}
 		}
 	}
 

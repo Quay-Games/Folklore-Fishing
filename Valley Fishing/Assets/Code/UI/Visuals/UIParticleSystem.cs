@@ -23,10 +23,15 @@ public class UIParticleSystem : MonoBehaviour
 	private List<float> ParticleLifetimes = new();
 	private List<float> StartSizes = new();
 
-
-	[ContextMenu("Fire")]
 	private void OnEnable() {
 		Fire();
+	}
+
+	private void OnDestroy() {
+		for (int i = 0; i < this.ParticleRects.Count; i++) {
+			Destroy(this.ParticleRects[0].gameObject);
+			this.ParticleRects.RemoveAt(0);
+		}
 	}
 
 	[ContextMenu("Fire")]

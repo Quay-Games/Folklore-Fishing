@@ -3,5 +3,6 @@ public enum MusicTrack
 {
     LEVEL,
     BOSS,
+	BOSSOVER,
     MENU
 }

@@ -72,14 +72,16 @@ public class LevelController : AbstractState<LevelController.State> {
 				AudioManager.Instance.PlayMusic(levelMusic);
 				AudioManager.Instance.PlayAmbience(levelAmbience);
 				//THIS CURRENTLY IS ALWAYS TRUE FOR DEMO PURPOSES, BUT WILL NEED CHANGING LATER
-				if(ProgressionManager.Instance.inTutorial)
-                {
-                    SetState(State.Cutscene);
-                }
-                else
-                {
-                    SetState(State.Idle);
-                }
+				if (ProgressionManager.Instance != null) {
+					if (ProgressionManager.Instance.inTutorial) {
+						SetState(State.Cutscene);
+					}
+					else {
+						SetState(State.Idle);
+					}
+				}else {
+					SetState(State.Idle);
+				}
 				break;
 			case State.Cutscene:
 				break;

@@ -12,11 +12,12 @@ public class SplashScreen : MonoBehaviour
 
     public void Start()
     {
-		AudioManager.Instance.PlayVoiceOver(FMODManager.Instance.SelectInputDevice);
+		PlayIntro();
+		//AudioManager.Instance.PlayVoiceOver(FMODManager.Instance.SelectInputDevice);
     }
 
 	public void Update() {
-		CheckInputDevice();
+		//CheckInputDevice();
 	}
 
 	public void PlayIntro() {
