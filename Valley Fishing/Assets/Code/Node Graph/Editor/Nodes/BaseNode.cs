@@ -59,24 +59,6 @@ namespace Project.DialogueEditor {
                 nodeGuid = Guid.NewGuid().ToString();
                 SetPosition(new Rect(_position, defaultNodeSize));
             }
-
-     //       Debug.Log(GetType());
-     //       var attributes = GetType().GetCustomAttributes(typeof(NodeDataTypeAttribute), false);
-     //       foreach (var attribute in attributes)
-     //       {
-     //           if (attribute is NodeDataTypeAttribute nodeDataTypeAttribute)
-     //           {
-					//Debug.Log(nodeDataTypeAttribute.DataType);
-     //               foreach (var field in nodeDataTypeAttribute.DataType.GetFields(BindingFlags.Instance | BindingFlags.Public))
-     //               {
-					//	//Debug.Log(field.FieldType);
-					//	if (field.GetValue(field.FieldType) is UIContainer container)
-					//	{
-					//		container.CreateUI(mainContainer);
-					//	}
-					//}
-     //           }
-     //       }
 			NodeData = data ?? Activator.CreateInstance(GetType().GetCustomAttribute<NodeDataTypeAttribute>().DataType) as BaseData;
 			BuildContainerUI();
 

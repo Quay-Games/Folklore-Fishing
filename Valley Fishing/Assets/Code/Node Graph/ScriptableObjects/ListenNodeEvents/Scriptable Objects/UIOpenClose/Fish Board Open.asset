@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b05704745441e044a68002e807dfbe9, type: 3}
   m_Name: Fish Board Open
   m_EditorClassIdentifier: 
-  UiType: 13
+  UiType: 17
   Open: 1

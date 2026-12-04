@@ -1,7 +1,9 @@
 using System.Collections.Generic;
+#if UNITY_EDITOR
 using System.IO;
 using System.Text;
 using UnityEditor;
+#endif
 using UnityEngine;
 
 
@@ -21,6 +23,7 @@ public class InventionDatas : ScriptableObject {
 
 	public InventionData[] Datas;
 
+#if UNITY_EDITOR
 	public void OnValidate() {
 		List<string> inventionNames = new List<string>();
 		for (int i = 0; i < Datas.Length; i++) {
@@ -40,4 +43,5 @@ public class InventionDatas : ScriptableObject {
 
 		AssetDatabase.Refresh();
 	}
+#endif
 }

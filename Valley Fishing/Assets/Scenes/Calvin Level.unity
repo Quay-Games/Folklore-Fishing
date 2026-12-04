@@ -1382,34 +1382,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
-      propertyPath: tutorialsCompleted.Array.data[0].isCompleted
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
-      propertyPath: tutorialsCompleted.Array.data[1].isCompleted
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
-      propertyPath: tutorialsCompleted.Array.data[2].isCompleted
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
-      propertyPath: tutorialsCompleted.Array.data[3].isCompleted
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
-      propertyPath: tutorialsCompleted.Array.data[0].needsLoading
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
-      propertyPath: tutorialsCompleted.Array.data[1].needsLoading
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
-      propertyPath: tutorialsCompleted.Array.data[3].needsLoading
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 4718785101503844028, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -6500,58 +6472,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 571263217159520114, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
-      propertyPath: useCheats
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 571263217159520114, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
-      propertyPath: superFastCatch
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 571263217159520114, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
-      propertyPath: calvinLevel.Baits.Array.size
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 571263217159520114, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
-      propertyPath: calvinLevel.Baits.Array.data[0].BaitIndex
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 571263217159520114, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
-      propertyPath: calvinLevel.Baits.Array.data[1].BaitIndex
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 571263217159520114, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
-      propertyPath: calvinLevel.Baits.Array.data[2].BaitIndex
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 571263217159520114, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
-      propertyPath: calvinLevel.Baits.Array.data[3].BaitIndex
-      value: 6
-      objectReference: {fileID: 0}
-    - target: {fileID: 571263217159520114, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
-      propertyPath: calvinLevel.Baits.Array.data[4].BaitIndex
-      value: 7
-      objectReference: {fileID: 0}
-    - target: {fileID: 571263217159520114, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
-      propertyPath: calvinLevel.Baits.Array.data[0].BaitAmount
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 571263217159520114, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
-      propertyPath: calvinLevel.Baits.Array.data[1].BaitAmount
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 571263217159520114, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
-      propertyPath: calvinLevel.Baits.Array.data[2].BaitAmount
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 571263217159520114, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
-      propertyPath: calvinLevel.Baits.Array.data[3].BaitAmount
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 571263217159520114, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
-      propertyPath: calvinLevel.Baits.Array.data[4].BaitAmount
-      value: 2
-      objectReference: {fileID: 0}
     - target: {fileID: 6663090804494182391, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -6595,10 +6515,6 @@ PrefabInstance:
     - target: {fileID: 9135747875273214858, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
       propertyPath: m_Name
       value: CheatManager
-      objectReference: {fileID: 0}
-    - target: {fileID: 9135747875273214858, guid: 896d17ff8a916e24bb2988e1e367177c, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

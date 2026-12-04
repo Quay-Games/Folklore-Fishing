@@ -1,8 +1,10 @@
 using FMODUnity;
 using System.Collections.Generic;
+#if UNITY_EDITOR
 using System.IO;
 using System.Text;
 using UnityEditor;
+#endif
 using UnityEngine;
 
 [CreateAssetMenu(fileName = "BaitDatas", menuName = "Scriptable Objects/BaitDatas")]
@@ -27,6 +29,7 @@ public class BaitDatas : ScriptableObject {
     }
 
     public BaitData[] Datas;
+#if UNITY_EDITOR
     public void OnValidate()
     {
         List<string> baitNames = new List<string>();
@@ -49,4 +52,5 @@ public class BaitDatas : ScriptableObject {
 
         AssetDatabase.Refresh();
     }
+#endif
 }

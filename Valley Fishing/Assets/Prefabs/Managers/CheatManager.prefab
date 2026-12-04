@@ -53,7 +53,7 @@ MonoBehaviour:
     BaitAmount: 5
   - BaitIndex: 6
     BaitAmount: 5
-  useCheats: 1
+  useCheats: 0
   superFastCatch: 0
   level_01_Catch_Tutorial:
     Baits:

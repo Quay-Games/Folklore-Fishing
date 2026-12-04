@@ -42,7 +42,7 @@ namespace Project.DialogueEditor {
 			bool running = true;
 			while (running)
 			{
-				yield return this.CurrentNodeData.Run();
+                yield return this.CurrentNodeData.Run();
 				running = ChooseNextNode();
 			}
 

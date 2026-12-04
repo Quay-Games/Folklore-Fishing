@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b05704745441e044a68002e807dfbe9, type: 3}
   m_Name: Bait Board Close
   m_EditorClassIdentifier: 
-  UiType: 15
+  UiType: 19
   Open: 0

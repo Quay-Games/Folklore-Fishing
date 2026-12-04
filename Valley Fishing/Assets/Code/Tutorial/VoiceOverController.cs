@@ -145,7 +145,6 @@ public class VoiceOverController : MonoBehaviour
 	}
 
 	public virtual void VoiceOverFinished(bool skipped) {
-		Debug.Log("VOController thing");
 		switch (this.LevelController.CurrentState) {
 			case LevelController.State.Cutscene:
 				LevelController.SetState(LevelController.State.Idle);

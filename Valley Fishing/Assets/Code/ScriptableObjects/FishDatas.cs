@@ -1,8 +1,10 @@
 using FMODUnity;
 using System.Collections.Generic;
+#if UNITY_EDITOR
 using System.IO;
 using System.Text;
 using UnityEditor;
+#endif
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -32,6 +34,7 @@ public class FishDatas : ScriptableObject {
 
 	public FishData[] Datas;
 
+#if UNITY_EDITOR
 	public void OnValidate() {
 		List<string> fishNames = new List<string>();
 		for (int i = 0; i < Datas.Length; i++) {
@@ -51,4 +54,5 @@ public class FishDatas : ScriptableObject {
 
 		AssetDatabase.Refresh();
 	}
+#endif
 }

@@ -1,7 +1,9 @@
 using FMODUnity;
+#if UNITY_EDITOR
 using UnityEditor;
 using UnityEditor.UIElements;
 using UnityEngine;
+#endif
 using UnityEngine.UIElements;
 
 [System.Serializable]
@@ -13,13 +15,17 @@ public class Container_EventReference : UIContainer
     {
     }
 
+#if UNITY_EDITOR
     private class EventReferenceHolder : ScriptableObject
     {
         public EventReference VoiceEvent;
     }
 
+#endif
+
     public override void CreateUI(VisualElement mainContainer)
     {
+#if UNITY_EDITOR
         Box boxContainer = new Box();
         boxContainer.AddToClassList("EventReferenceBox");
 
@@ -28,7 +34,6 @@ public class Container_EventReference : UIContainer
 
         EventReferenceHolder eventReferenceHolder = ScriptableObject.CreateInstance<EventReferenceHolder>();
         eventReferenceHolder.VoiceEvent = Value;
-
         SerializedObject serializedObject = new SerializedObject(eventReferenceHolder);
 
         SerializedProperty property = serializedObject.FindProperty("VoiceEvent");
@@ -47,5 +52,6 @@ public class Container_EventReference : UIContainer
 
         boxContainer.Add(propertyField);
         mainContainer.Add(boxContainer);
+#endif
     }
 }

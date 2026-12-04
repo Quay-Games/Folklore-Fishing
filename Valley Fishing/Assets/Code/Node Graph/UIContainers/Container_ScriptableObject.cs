@@ -1,6 +1,6 @@
-using FMODUnity;
-using UnityEditor;
+#if UNITY_EDITOR
 using UnityEditor.UIElements;
+#endif
 using UnityEngine;
 using UnityEngine.UIElements;
 
@@ -15,6 +15,7 @@ public class Container_ScriptableObject<T> : UIContainer where T : ScriptableObj
 
     public override void CreateUI(VisualElement mainContainer)
     {
+#if UNITY_EDITOR
         Box boxContainer = new Box();
         boxContainer.AddToClassList("EventBox");
 
@@ -32,5 +33,6 @@ public class Container_ScriptableObject<T> : UIContainer where T : ScriptableObj
 
         boxContainer.Add(objectField);
         mainContainer.Add(boxContainer);
+#endif
     }
 }

@@ -49,11 +49,11 @@ MonoBehaviour:
   - isCompleted: 0
     nodeGraph: {fileID: 11400000, guid: f64bb5b40fc61bb45a1db8d394d12ae8, type: 2}
     sceneToLoad: 3
-    needsLoading: 0
+    needsLoading: 1
   - isCompleted: 0
     nodeGraph: {fileID: 11400000, guid: f48bfc448021d43488b4ba1d845ca51e, type: 2}
     sceneToLoad: 2
-    needsLoading: 1
+    needsLoading: 0
   - isCompleted: 0
     nodeGraph: {fileID: 11400000, guid: 15b953439b26087458fdaaac276f3dc2, type: 2}
     sceneToLoad: 3
@@ -61,7 +61,7 @@ MonoBehaviour:
   - isCompleted: 0
     nodeGraph: {fileID: 11400000, guid: b3acd22b7c054a6478cff1a646a26813, type: 2}
     sceneToLoad: 2
-    needsLoading: 1
+    needsLoading: 0
   - isCompleted: 0
     nodeGraph: {fileID: 11400000, guid: d5c7a411e5d29874ba0da4b07d8a02f8, type: 2}
     sceneToLoad: 3

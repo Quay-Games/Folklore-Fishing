@@ -157,7 +157,6 @@ public class ButtonInteractionComponent : MonoBehaviour, ISelectHandler, IDesele
 	}
 
 	private IEnumerator PlaySelectAnimation() {
-		Debug.Log("here");
 		if (ScaleAnimation.SelectCurve.length > 0) {
 			ScaleAnimation.SelectAnimationInProgress = true;
 			float time = 0f;
