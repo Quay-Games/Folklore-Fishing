@@ -18,7 +18,8 @@ public class BaitShopButton : ButtonVoiceOverComponent {
 		}
 		voiceoverChain.Add(FMODManager.Instance.Gold);
 		if (GameManager.Instance.ShopController.BaitShop.ShopStock.Inventory[baitIndex].quantity == 0) {
-			voiceoverChain.Add(FMODManager.Instance.SoldOut);
+			voiceoverChain.Add(FMODManager.Instance.Numbers[0]);
+			voiceoverChain.Add(FMODManager.Instance.Left);
 			AudioManager.Instance.PlayVoiceOverChain(voiceoverChain);
 			return;
 		}

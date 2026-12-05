@@ -975,6 +975,17 @@
                 },
                 {
                     "name": "",
+                    "id": "477939aa-c115-470f-a41b-3281ea4838ca",
+                    "path": "<Keyboard>/space",
+                    "interactions": "Tap",
+                    "processors": "",
+                    "groups": ";Keyboard&Mouse",
+                    "action": "Submit",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "82627dcc-3b13-4ba9-841d-e4b746d6553e",
                     "path": "<Gamepad>/buttonEast",
                     "interactions": "",

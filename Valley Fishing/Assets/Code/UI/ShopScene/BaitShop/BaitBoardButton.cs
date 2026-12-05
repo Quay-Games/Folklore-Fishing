@@ -33,8 +33,9 @@ public class BaitBoardButton : ButtonVoiceOverComponent {
         voiceoverChain.Add(FMODManager.Instance.Gold);
         if (GameManager.Instance.ShopController.BaitShop.ShopStock.Inventory[baitIndex].quantity == 0)
         {
-            voiceoverChain.Add(FMODManager.Instance.SoldOut);
-            AudioManager.Instance.PlayVoiceOverChain(voiceoverChain);
+			voiceoverChain.Add(FMODManager.Instance.Numbers[0]);
+			voiceoverChain.Add(FMODManager.Instance.Left);
+			AudioManager.Instance.PlayVoiceOverChain(voiceoverChain);
             return;
         }
         for (int i = 0; i < FMODManager.Instance.GetNumber(GameManager.Instance.ShopController.BaitShop.ShopStock.Inventory[baitIndex].quantity).Count; i++)

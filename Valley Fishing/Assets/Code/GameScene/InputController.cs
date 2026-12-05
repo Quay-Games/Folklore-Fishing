@@ -257,20 +257,6 @@ public class InputController : AbstractState<InputController.State> {
 		}
 	}
 
-	public void Shop(InputAction.CallbackContext context) {
-		if (context.performed) {
-			if (this.IsSwitchingScenes || !this.CanSwitchScenes) {
-				return;
-			}
-			this.IsSwitchingScenes = true;
-			if (SceneManager.GetActiveScene().name == "Shop") {
-				//SceneManager.LoadScene("Game");
-			} else {
-				//SceneManager.LoadScene("Shop");
-			}
-		}
-	}
-
 	public void NorthGamepad(InputAction.CallbackContext context) {
 		if (context.performed) {
 			if (GameManager.Instance.ShopController != null) {

@@ -18,7 +18,10 @@ public class PlayMusicData : BaseData
             case MusicTrack.BOSS:
                 AudioManager.Instance.PlayMusic(FMODManager.Instance.BossLevelMusic);
                 break;
-            case MusicTrack.MENU:
+			case MusicTrack.BOSSOVER:
+				AudioManager.Instance.PlayMusic(FMODManager.Instance.BossOverMusic);
+				break;
+			case MusicTrack.MENU:
                 AudioManager.Instance.PlayMusic(FMODManager.Instance.MenuMusic);
                 break;
         }

@@ -641,7 +641,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   eventSystem: {fileID: 754988096}
   mainMenuObject: {fileID: 2029757758}
-  initialMenuButton: {fileID: 1833621182}
+  initialMenuButton: {fileID: 603940063}
   initialSettingsMenuButton: {fileID: 3093303}
   settingsMenuObject: {fileID: 1212904327}
   menuMusic:
@@ -1734,7 +1734,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dbc1396696dc03447848ba16dd8f5bf4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  startSelected: 0
+  startSelected: 1
   button: {fileID: 603940066}
   selectObject: {fileID: 0}
   clickObject: {fileID: 0}

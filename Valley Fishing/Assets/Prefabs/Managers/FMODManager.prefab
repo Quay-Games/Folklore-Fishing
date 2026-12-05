@@ -643,24 +643,6 @@ MonoBehaviour:
       Data4: -75916562
     Path: event:/SFX/BaitSFX/WormBaitIdle
   - Guid:
-      Data1: -1751036424
-      Data2: 1219677751
-      Data3: -754223217
-      Data4: -75916562
-    Path: event:/SFX/BaitSFX/WormBaitIdle
-  - Guid:
-      Data1: -1751036424
-      Data2: 1219677751
-      Data3: -754223217
-      Data4: -75916562
-    Path: event:/SFX/BaitSFX/WormBaitIdle
-  - Guid:
-      Data1: -1751036424
-      Data2: 1219677751
-      Data3: -754223217
-      Data4: -75916562
-    Path: event:/SFX/BaitSFX/WormBaitIdle
-  - Guid:
       Data1: -306073775
       Data2: 1283962052
       Data3: -347803755
@@ -684,31 +666,7 @@ MonoBehaviour:
       Data3: -1223549301
       Data4: 1237785201
     Path: event:/SFX/BaitSFX/CrankBaitIdle
-  - Guid:
-      Data1: -1027771423
-      Data2: 1197377779
-      Data3: -1223549301
-      Data4: 1237785201
-    Path: event:/SFX/BaitSFX/CrankBaitIdle
   AttatchBaitSounds:
-  - Guid:
-      Data1: -1631767121
-      Data2: 1257645929
-      Data3: 1034785169
-      Data4: 1988389102
-    Path: event:/SFX/BaitSFX/BaitAttatch/Worm Attach
-  - Guid:
-      Data1: -1631767121
-      Data2: 1257645929
-      Data3: 1034785169
-      Data4: 1988389102
-    Path: event:/SFX/BaitSFX/BaitAttatch/Worm Attach
-  - Guid:
-      Data1: -1631767121
-      Data2: 1257645929
-      Data3: 1034785169
-      Data4: 1988389102
-    Path: event:/SFX/BaitSFX/BaitAttatch/Worm Attach
   - Guid:
       Data1: -1631767121
       Data2: 1257645929
@@ -733,12 +691,6 @@ MonoBehaviour:
       Data3: 1364622480
       Data4: 350636604
     Path: event:/SFX/BaitSFX/BaitAttatch/Mussel Attach
-  - Guid:
-      Data1: -1658926635
-      Data2: 1296883073
-      Data3: -143576957
-      Data4: -1249681519
-    Path: event:/SFX/BaitSFX/BaitAttatch/Crank Attach
   - Guid:
       Data1: -1658926635
       Data2: 1296883073

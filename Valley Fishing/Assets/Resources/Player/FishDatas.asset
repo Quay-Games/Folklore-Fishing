@@ -154,7 +154,7 @@ MonoBehaviour:
         Data4: -534126160
       Path: event:/VoiceOver/Narrator/Fish Lines/Pike
     ItemSellPrice: 2
-    ItemImage: {fileID: 21300000, guid: b5b94636089cc274695f901a636a0b2f, type: 3}
+    ItemImage: {fileID: 21300000, guid: 4f283f4d8e0b4424f8c9c71631fb381d, type: 3}
     IsLoot: 0
     IsFailable: 0
     ReelInSpeed: 2
@@ -187,7 +187,7 @@ MonoBehaviour:
         Data4: 599508672
       Path: event:/VoiceOver/Narrator/Fish Lines/Bream
     ItemSellPrice: 5
-    ItemImage: {fileID: 21300000, guid: 3f63c3021b66bf6419061e46687d87cc, type: 3}
+    ItemImage: {fileID: 21300000, guid: 4b4e487d4968f1c4d82dda7ba9cd6bad, type: 3}
     IsLoot: 0
     IsFailable: 0
     ReelInSpeed: 2
@@ -286,7 +286,7 @@ MonoBehaviour:
         Data4: 211428531
       Path: event:/VoiceOver/Narrator/Fish Lines/Bullhead
     ItemSellPrice: 3
-    ItemImage: {fileID: 21300000, guid: 526a5952ff696e74499152ddd2fe1cce, type: 3}
+    ItemImage: {fileID: 21300000, guid: 4dbd26d6bf8febf409586db6e798525c, type: 3}
     IsLoot: 0
     IsFailable: 0
     ReelInSpeed: 2
@@ -319,7 +319,7 @@ MonoBehaviour:
         Data4: -474347472
       Path: event:/VoiceOver/Narrator/Fish Lines/Gudgeon
     ItemSellPrice: 3
-    ItemImage: {fileID: 21300000, guid: b5b94636089cc274695f901a636a0b2f, type: 3}
+    ItemImage: {fileID: 21300000, guid: a2676d1e038a6d34596e51dd6c5ef1be, type: 3}
     IsLoot: 0
     IsFailable: 0
     ReelInSpeed: 2
@@ -352,7 +352,7 @@ MonoBehaviour:
         Data4: -1008191392
       Path: event:/VoiceOver/Narrator/Fish Lines/Roach
     ItemSellPrice: 3
-    ItemImage: {fileID: 21300000, guid: 73c68a4e788f68b47a045f9955c928b1, type: 3}
+    ItemImage: {fileID: 21300000, guid: 4b4e487d4968f1c4d82dda7ba9cd6bad, type: 3}
     IsLoot: 0
     IsFailable: 0
     ReelInSpeed: 2
