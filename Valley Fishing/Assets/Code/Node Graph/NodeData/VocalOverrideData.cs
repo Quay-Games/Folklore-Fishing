@@ -46,7 +46,7 @@ public class VocalOverrideData : BaseData
             UnsubscribeFromCorrectEvent(OnLineTriggered);
 
             AudioManager.Instance.OnVoiceLineOver += OnLineFinished;
-            AudioManager.Instance.PlayVoiceOver(VoiceEvent.Value);
+            AudioManager.Instance.PlayPriorityVoiceOver(VoiceEvent.Value);
             if(!ProgressGraph.Value)
             {
                 while (!lineFinished)

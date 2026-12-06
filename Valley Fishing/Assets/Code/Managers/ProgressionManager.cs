@@ -17,7 +17,7 @@ public class ProgressionManager : Singleton<ProgressionManager>
 		if(inTutorial)
 		{
             loadNodeGraph(SceneManager.GetActiveScene(), SceneManager.GetActiveScene());
-			//loading = FindFirstIncompleteTutorial().needsLoading;
+			loading = FindFirstIncompleteTutorial().needsLoading;
         }
         SceneManager.activeSceneChanged += loadNodeGraph;
     }
@@ -56,11 +56,6 @@ public class ProgressionManager : Singleton<ProgressionManager>
 		{
 			//tell the loading screen to turn on if it needs to
 			loading = FindFirstIncompleteTutorial().needsLoading;
-			Debug.Log(SceneManager.GetActiveScene().buildIndex);
-			if (SceneManager.GetActiveScene().buildIndex == (int)SceneName.CalvinLevel) {
-				Debug.Log("here");
-				loading = true;
-			}
 			SceneManager.LoadScene((int)GetSceneNeededByLatestTutorial());
 		} else
 		{

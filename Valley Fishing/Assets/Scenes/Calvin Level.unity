@@ -1141,6 +1141,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: tutorialsCompleted.Array.data[0].needsLoading
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: tutorialsCompleted.Array.data[1].needsLoading
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
+      propertyPath: tutorialsCompleted.Array.data[3].needsLoading
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4718785101503844028, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

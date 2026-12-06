@@ -30,7 +30,7 @@ public class VoiceLineSwapData : BaseData
         AudioManager.Instance.PlayLineInstead = null;
 
         AudioManager.Instance.OnVoiceLineOver += OnLineFinished;
-        AudioManager.Instance.PlayVoiceOver(LineToSubstitute.Value);
+        AudioManager.Instance.PlayPriorityVoiceOver(LineToSubstitute.Value);
         if(!ProgressGraph.Value)
         {
             while (!lineFinished)

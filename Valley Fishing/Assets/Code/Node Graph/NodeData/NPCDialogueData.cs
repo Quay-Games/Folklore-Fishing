@@ -11,7 +11,8 @@ using UnityEngine.UIElements;
 public class NPCDialogueData : BaseData {
     public Container_EventReference VoiceEvent = new Container_EventReference();
     public Container_Bool ProgressGraph = new Container_Bool("Progress Immediately");
-	public DialogueTextData DialogueText;
+    //public Container_Bool PriorityLine = new Container_Bool("Priority Line");
+    public DialogueTextData DialogueText;
     public override IEnumerator Run()
     {
         bool finished = false;
@@ -32,7 +33,14 @@ public class NPCDialogueData : BaseData {
             }
             else
             {
-                AudioManager.Instance.PlayVoiceOver(VoiceEvent.Value);
+                //if(PriorityLine.Value)
+                //{
+                    AudioManager.Instance.PlayPriorityVoiceOver(VoiceEvent.Value);
+                //}
+                //else
+                //{
+                //    AudioManager.Instance.PlayVoiceOver(VoiceEvent.Value);
+                //}
             }
             DialogueTextData tmp = DialogueText;
 
@@ -50,7 +58,9 @@ public class NPCDialogueData : BaseData {
             AudioManager.Instance.OnVoiceLineOver -= OnFinished;
         }
     }
+
 }
+
 
 [System.Serializable]
 public class NPCDialogueData_BaseContainer {
