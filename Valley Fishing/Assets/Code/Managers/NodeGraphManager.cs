@@ -12,6 +12,7 @@ namespace Project.DialogueEditor {
 	public class NodeGraphManager : Singleton<NodeGraphManager>
 	{
         [SerializeField] public NodeGraphDataContainer currentGraph;
+        [SerializeField] public bool DebugMode = false;
 
         #region Properties
         public BaseData CurrentNodeData { get; set; }
@@ -42,6 +43,10 @@ namespace Project.DialogueEditor {
 			bool running = true;
 			while (running)
 			{
+                if(DebugMode)
+                {
+                    Debug.Log($"Running node {CurrentNodeData.GetType().Name}");
+                }
                 yield return this.CurrentNodeData.Run();
 				running = ChooseNextNode();
 			}

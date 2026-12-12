@@ -3713,6 +3713,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 4155452973317124262, guid: 12d98066b6d07bc4cbc534369dac3583, type: 3}
+      propertyPath: DebugMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4155452973317124262, guid: 12d98066b6d07bc4cbc534369dac3583, type: 3}
       propertyPath: currentGraph
       value: 
       objectReference: {fileID: 11400000, guid: f48bfc448021d43488b4ba1d845ca51e, type: 2}
@@ -5493,7 +5497,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6726635784609469454, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
       propertyPath: buttonType
-      value: 16
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 6726635784609469454, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
       propertyPath: HoverButtonSoundEventReference.Path
@@ -5553,7 +5557,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7219572475215690530, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
       propertyPath: buttonType
-      value: 11
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 7219572475215690530, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
       propertyPath: disableOnAwake
@@ -5613,7 +5617,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8295504475028966151, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
       propertyPath: buttonType
-      value: 17
+      value: 21
       objectReference: {fileID: 0}
     - target: {fileID: 8295504475028966151, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
       propertyPath: HoverButtonSoundEventReference.Path
@@ -5665,7 +5669,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8389793271943558853, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
       propertyPath: buttonType
-      value: 18
+      value: 22
+      objectReference: {fileID: 0}
+    - target: {fileID: 8389793271943558853, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
+      propertyPath: disabledFromNodeGraph
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8389793271943558853, guid: 2890942154c157a4a9cf084d0c60c0e2, type: 3}
       propertyPath: HoverButtonSoundEventReference.Path
@@ -5822,18 +5830,6 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
       propertyPath: tutorialsCompleted.Array.data[0].isCompleted
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
-      propertyPath: tutorialsCompleted.Array.data[1].isCompleted
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
-      propertyPath: tutorialsCompleted.Array.data[2].isCompleted
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2346364229390609152, guid: 149eb80713040cc4d85615ff879fc880, type: 3}
-      propertyPath: tutorialsCompleted.Array.data[0].needsLoading
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4718785101503844028, guid: 149eb80713040cc4d85615ff879fc880, type: 3}

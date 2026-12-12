@@ -31,7 +31,9 @@ public class AudioManager : Singleton<AudioManager>
 	public List<EventReference> VoiceOverChain { get; set; } = new List<EventReference>();
 	public int VoiceOverChainPosition {	get; set; }
 	[field:SerializeField] public bool InVoiceOverChain { get; set;	}
-	public bool CanSkip { get; set; } = true;
+	public bool PreparePriorityLine { get; set; } = false;
+    public bool PriorityLineInProgress { get; set; } = false;
+    public bool CanSkip { get; set; } = true;
 	private bool Paused { get {
 			bool paused;
 			gameplayBus.getPaused(out paused);
@@ -61,8 +63,8 @@ public class AudioManager : Singleton<AudioManager>
 
 	#region Public Methods
 	public void PlayOneShot(EventReference sound, Vector3 position = default) {
-		RuntimeManager.PlayOneShot(sound, position);
-	}
+        RuntimeManager.PlayOneShot(sound, position);
+    }
 
 	public void PlayBaitSound(EventReference baitsound) {
 		this.BaitEventInstance = CreateSFXInstance(baitsound);
@@ -97,11 +99,16 @@ public class AudioManager : Singleton<AudioManager>
 	}
 
 	public void PlayVoiceOver(EventReference voiceLineReference) {
-		if(PlayLineInstead != null && PlayLineInstead(voiceLineReference))
+		if((PriorityLineInProgress &&!PreparePriorityLine) || (PlayLineInstead != null && PlayLineInstead(voiceLineReference)))
 		{
 			return;
 		}
-		if (!this.InVoiceOverChain) {
+		if(PreparePriorityLine)
+        {
+            PreparePriorityLine = false;
+            PriorityLineInProgress = true;
+        }
+        if (!this.InVoiceOverChain) {
 			List<EventReference> voicelines = new List<EventReference>();
 			voicelines.Add(voiceLineReference);
 			this.LastVoiceLine.Clear();
@@ -137,6 +144,12 @@ public class AudioManager : Singleton<AudioManager>
 		StartCoroutine(WaitForVoiceLineEnd());
 	}
 
+	public void PlayPriorityVoiceOver(EventReference voiceLineReference)
+	{
+		this.PreparePriorityLine = true;
+		PlayVoiceOver(voiceLineReference);
+	}
+
 	public void SkipVoiceOver() {
 		if (!this.CanSkip) {
 			return;
@@ -145,7 +158,11 @@ public class AudioManager : Singleton<AudioManager>
 		this.VoiceLineEventInstance.release();
 		this.VoiceLineEventInstance.clearHandle();
 		this.VoiceLineInProgress = false;
-		if (!this.Paused) {
+		if(this.PriorityLineInProgress)
+        {
+            this.PriorityLineInProgress = false;
+        }
+        if (!this.Paused) {
 			this.OnVoiceLineOver?.Invoke(true);
 		}
 		if (this.InVoiceOverChain) {
@@ -160,7 +177,11 @@ public class AudioManager : Singleton<AudioManager>
 	}
 
 	public void PlayVoiceOverChain(List<EventReference> voiceOverChain) {
-		this.VoiceOverChainPosition = 0;
+		if(PriorityLineInProgress)
+        {
+            return;
+        }
+        this.VoiceOverChainPosition = 0;
 		this.VoiceOverChain = voiceOverChain;		
 		this.InVoiceOverChain = true;
 		this.LastVoiceLine = this.VoiceOverChain;
@@ -324,7 +345,11 @@ public class AudioManager : Singleton<AudioManager>
 			if (!this.Paused) {
 				this.VoiceLineInProgress = false;
 				this.OnVoiceLineOver?.Invoke(false);
-			}
+				if(this.PriorityLineInProgress)
+                {
+                    this.PriorityLineInProgress = false;
+                }
+            }
 		}
 	}
 

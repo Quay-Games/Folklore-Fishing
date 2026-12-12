@@ -82,7 +82,6 @@ public class ItemDataButton : ButtonVoiceOverComponent
         if(this.ItemData.OwnedItemData is BaitDatas.BaitData)
         {
 			if (GameManager.Instance.ShopController != null) {
-				Debug.Log("here");
 				int itemIndex = Array.IndexOf(InventoryManager.Instance.BaitDatas.Datas, this.ItemData.OwnedItemData);
 				int baitQuantity = GameManager.Instance.ShopController.BaitShop.ShopStock.Inventory[itemIndex].quantity;
 				int itemValue = InventoryManager.Instance.OwnedBaitTypeDatas[itemIndex].OwnedItemData.ItemSellPrice * baitQuantity;

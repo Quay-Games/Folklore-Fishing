@@ -13,210 +13,6 @@ MonoBehaviour:
   m_Name: Fishing Tutorial 3
   m_EditorClassIdentifier: 
   NodeLinkDatas:
-  - BaseNodeGuid: 904d409f-fccc-401e-926f-5fa474a1954d
-    BasePortName: Output
-    TargetNodeGuid: 57f60674-496b-4a5f-b8a8-236fa7a3cf7b
-    TargetPortName: Input
-  - BaseNodeGuid: 58a8e186-b73b-4424-85c6-90ab6cbdadd7
-    BasePortName: Output
-    TargetNodeGuid: 904d409f-fccc-401e-926f-5fa474a1954d
-    TargetPortName: Input
-  - BaseNodeGuid: e508081a-fcb9-430f-a28d-14f3d1151860
-    BasePortName: Output
-    TargetNodeGuid: 58a8e186-b73b-4424-85c6-90ab6cbdadd7
-    TargetPortName: Input
-  - BaseNodeGuid: 880ea187-4c61-4258-9649-0edc63a40f5b
-    BasePortName: Output
-    TargetNodeGuid: aa6901f7-c34f-42a0-b572-16052fe4d451
-    TargetPortName: Input
-  - BaseNodeGuid: aa6901f7-c34f-42a0-b572-16052fe4d451
-    BasePortName: Output
-    TargetNodeGuid: 442c5987-8ea7-4934-867d-436e1fb38ad4
-    TargetPortName: Input
-  - BaseNodeGuid: 442c5987-8ea7-4934-867d-436e1fb38ad4
-    BasePortName: Output
-    TargetNodeGuid: 07734380-aba8-4dd2-a4fc-3e5b223798e4
-    TargetPortName: Input
-  - BaseNodeGuid: 07734380-aba8-4dd2-a4fc-3e5b223798e4
-    BasePortName: Output
-    TargetNodeGuid: bd5de701-8aad-4acc-8697-b8522267e6c8
-    TargetPortName: Input
-  - BaseNodeGuid: aef40778-d2ba-4e17-9b89-4ed4be37c30a
-    BasePortName: Output
-    TargetNodeGuid: 46ed86fd-3404-4c1a-ae95-b5898e67b846
-    TargetPortName: Input
-  - BaseNodeGuid: d12e15fd-aa8f-4d29-aa66-811501221ba7
-    BasePortName: Output
-    TargetNodeGuid: f0616d45-c7ad-4fe6-9345-0a245c2feae2
-    TargetPortName: Input
-  - BaseNodeGuid: 85151144-255e-4fe0-9bf6-1895ec2f01fe
-    BasePortName: Output
-    TargetNodeGuid: 9ef64bc7-0a87-444d-97cc-a0d5a4aa4e9b
-    TargetPortName: Input
-  - BaseNodeGuid: 9ddbd569-30db-4017-90aa-31c0f59c73ac
-    BasePortName: Output
-    TargetNodeGuid: 15ff3794-ae50-4f64-b57b-60cbd9d89dee
-    TargetPortName: Input
-  - BaseNodeGuid: 15ff3794-ae50-4f64-b57b-60cbd9d89dee
-    BasePortName: Output
-    TargetNodeGuid: 5a32b349-6cbf-4ed8-9a3a-daf94b78b68c
-    TargetPortName: Input
-  - BaseNodeGuid: f0616d45-c7ad-4fe6-9345-0a245c2feae2
-    BasePortName: Output
-    TargetNodeGuid: ed3eccae-78ed-490b-83a1-5deb138f7a8f
-    TargetPortName: Input
-  - BaseNodeGuid: ed3eccae-78ed-490b-83a1-5deb138f7a8f
-    BasePortName: Output
-    TargetNodeGuid: 8eb4a947-b5dd-44a5-acb9-1e6278be2221
-    TargetPortName: Input
-  - BaseNodeGuid: 8eb4a947-b5dd-44a5-acb9-1e6278be2221
-    BasePortName: Output
-    TargetNodeGuid: acdbfea1-07e8-4915-93b5-2a19d1e3522f
-    TargetPortName: Input
-  - BaseNodeGuid: 5af21677-1eb6-404d-aaa7-54429fc3364a
-    BasePortName: Output
-    TargetNodeGuid: 33a23386-de6f-40a6-a1e2-765b471242c0
-    TargetPortName: Input
-  - BaseNodeGuid: 43f41fcb-4537-4bde-9f33-38bdb92db51e
-    BasePortName: Output
-    TargetNodeGuid: 4cccdb79-f50d-4a64-aa28-9bd50d2dcf0c
-    TargetPortName: Input
-  - BaseNodeGuid: 4cccdb79-f50d-4a64-aa28-9bd50d2dcf0c
-    BasePortName: Output
-    TargetNodeGuid: b5265e04-1196-4ece-b630-27fdb0bc2937
-    TargetPortName: Input
-  - BaseNodeGuid: b5265e04-1196-4ece-b630-27fdb0bc2937
-    BasePortName: Output
-    TargetNodeGuid: 5af21677-1eb6-404d-aaa7-54429fc3364a
-    TargetPortName: Input
-  - BaseNodeGuid: be9ba36b-eb68-4f32-b794-0e0370bb063e
-    BasePortName: Output
-    TargetNodeGuid: 914d3f6d-13cb-413b-b0b6-8b7eb1bbe51b
-    TargetPortName: Input
-  - BaseNodeGuid: 914d3f6d-13cb-413b-b0b6-8b7eb1bbe51b
-    BasePortName: Output
-    TargetNodeGuid: e508081a-fcb9-430f-a28d-14f3d1151860
-    TargetPortName: Input
-  - BaseNodeGuid: 0f57913a-30fc-4337-8c7b-f6d4d4f47fdd
-    BasePortName: Output
-    TargetNodeGuid: 3f2bf0ce-976d-4c65-940b-edc3a37f6c8c
-    TargetPortName: Input
-  - BaseNodeGuid: 33a23386-de6f-40a6-a1e2-765b471242c0
-    BasePortName: Output
-    TargetNodeGuid: 0f57913a-30fc-4337-8c7b-f6d4d4f47fdd
-    TargetPortName: Input
-  - BaseNodeGuid: 46eae1fb-faa6-4598-91cb-0e3c9b5bd940
-    BasePortName: Output
-    TargetNodeGuid: 880ea187-4c61-4258-9649-0edc63a40f5b
-    TargetPortName: Input
-  - BaseNodeGuid: c788d110-de0b-4d74-9c24-b950882bc49b
-    BasePortName: Output
-    TargetNodeGuid: 46eae1fb-faa6-4598-91cb-0e3c9b5bd940
-    TargetPortName: Input
-  - BaseNodeGuid: 46ed86fd-3404-4c1a-ae95-b5898e67b846
-    BasePortName: Output
-    TargetNodeGuid: c788d110-de0b-4d74-9c24-b950882bc49b
-    TargetPortName: Input
-  - BaseNodeGuid: 1e010920-e593-49a0-8101-d8c61f3e2423
-    BasePortName: Output
-    TargetNodeGuid: d12e15fd-aa8f-4d29-aa66-811501221ba7
-    TargetPortName: Input
-  - BaseNodeGuid: 04d1fce4-a290-4513-9e39-1a77e89c472a
-    BasePortName: Output
-    TargetNodeGuid: 1e010920-e593-49a0-8101-d8c61f3e2423
-    TargetPortName: Input
-  - BaseNodeGuid: bd5de701-8aad-4acc-8697-b8522267e6c8
-    BasePortName: Output
-    TargetNodeGuid: 04d1fce4-a290-4513-9e39-1a77e89c472a
-    TargetPortName: Input
-  - BaseNodeGuid: 0773e8dd-7b9d-4eeb-96ab-d8943a9b5d3d
-    BasePortName: Output
-    TargetNodeGuid: 43f41fcb-4537-4bde-9f33-38bdb92db51e
-    TargetPortName: Input
-  - BaseNodeGuid: c97decb6-fbf4-4ea3-9e9d-de4e15e9099c
-    BasePortName: Output
-    TargetNodeGuid: 0773e8dd-7b9d-4eeb-96ab-d8943a9b5d3d
-    TargetPortName: Input
-  - BaseNodeGuid: acdbfea1-07e8-4915-93b5-2a19d1e3522f
-    BasePortName: Output
-    TargetNodeGuid: c97decb6-fbf4-4ea3-9e9d-de4e15e9099c
-    TargetPortName: Input
-  - BaseNodeGuid: 448953da-dc52-4c48-a5e4-b151773d58ca
-    BasePortName: Output
-    TargetNodeGuid: 0236d674-f114-4ef1-8d3f-dd2a5819626c
-    TargetPortName: Input
-  - BaseNodeGuid: 0236d674-f114-4ef1-8d3f-dd2a5819626c
-    BasePortName: Output
-    TargetNodeGuid: 85151144-255e-4fe0-9bf6-1895ec2f01fe
-    TargetPortName: Input
-  - BaseNodeGuid: 57f60674-496b-4a5f-b8a8-236fa7a3cf7b
-    BasePortName: Output
-    TargetNodeGuid: 6ed27a64-2968-40c4-84d5-6bca0776e7af
-    TargetPortName: Input
-  - BaseNodeGuid: 6ed27a64-2968-40c4-84d5-6bca0776e7af
-    BasePortName: Output
-    TargetNodeGuid: 485db7b4-2c3e-4eb7-8df3-a9080d4c9721
-    TargetPortName: Input
-  - BaseNodeGuid: 485db7b4-2c3e-4eb7-8df3-a9080d4c9721
-    BasePortName: Output
-    TargetNodeGuid: 425ddd36-34c6-47ab-bf62-da031d5e9212
-    TargetPortName: Input
-  - BaseNodeGuid: 6442cfd2-afcb-4d6b-83c6-1e697de03257
-    BasePortName: Output
-    TargetNodeGuid: 448953da-dc52-4c48-a5e4-b151773d58ca
-    TargetPortName: Input
-  - BaseNodeGuid: 60e349a7-0917-45b1-8ce2-be70232c2e39
-    BasePortName: Output
-    TargetNodeGuid: ab482386-c2ff-47b0-9986-e0574f4a1265
-    TargetPortName: Input
-  - BaseNodeGuid: ab482386-c2ff-47b0-9986-e0574f4a1265
-    BasePortName: Output
-    TargetNodeGuid: 6442cfd2-afcb-4d6b-83c6-1e697de03257
-    TargetPortName: Input
-  - BaseNodeGuid: 9ef64bc7-0a87-444d-97cc-a0d5a4aa4e9b
-    BasePortName: Output
-    TargetNodeGuid: febe3a95-ce32-4de5-8e20-430ab9186858
-    TargetPortName: Input
-  - BaseNodeGuid: febe3a95-ce32-4de5-8e20-430ab9186858
-    BasePortName: Output
-    TargetNodeGuid: 0b340d14-bbc3-4c80-9e20-586e8fff5b68
-    TargetPortName: Input
-  - BaseNodeGuid: 0b340d14-bbc3-4c80-9e20-586e8fff5b68
-    BasePortName: Output
-    TargetNodeGuid: c1e48b9e-a1d6-43dd-b9b9-a9092f81afa0
-    TargetPortName: Input
-  - BaseNodeGuid: c1e48b9e-a1d6-43dd-b9b9-a9092f81afa0
-    BasePortName: Output
-    TargetNodeGuid: 87041832-74d8-4a47-9b0e-9818e04ef03e
-    TargetPortName: Input
-  - BaseNodeGuid: 87041832-74d8-4a47-9b0e-9818e04ef03e
-    BasePortName: Output
-    TargetNodeGuid: 7d5bc3e6-7bf7-4c0b-92c0-bf0cca7a046d
-    TargetPortName: Input
-  - BaseNodeGuid: 7d5bc3e6-7bf7-4c0b-92c0-bf0cca7a046d
-    BasePortName: Output
-    TargetNodeGuid: c63e3460-1b6e-4b3e-91f2-4c5806359500
-    TargetPortName: Input
-  - BaseNodeGuid: 425ddd36-34c6-47ab-bf62-da031d5e9212
-    BasePortName: Output
-    TargetNodeGuid: 60e349a7-0917-45b1-8ce2-be70232c2e39
-    TargetPortName: Input
-  - BaseNodeGuid: c5d6e615-24c8-4c50-b63d-e869aefb87e1
-    BasePortName: Output
-    TargetNodeGuid: 202926e0-ae78-4324-8f61-f5c2ace4508f
-    TargetPortName: Input
-  - BaseNodeGuid: 5a32b349-6cbf-4ed8-9a3a-daf94b78b68c
-    BasePortName: Output
-    TargetNodeGuid: aef40778-d2ba-4e17-9b89-4ed4be37c30a
-    TargetPortName: Input
-  - BaseNodeGuid: c63e3460-1b6e-4b3e-91f2-4c5806359500
-    BasePortName: Output
-    TargetNodeGuid: c5d6e615-24c8-4c50-b63d-e869aefb87e1
-    TargetPortName: Input
-  - BaseNodeGuid: 202926e0-ae78-4324-8f61-f5c2ace4508f
-    BasePortName: Output
-    TargetNodeGuid: 9ddbd569-30db-4017-90aa-31c0f59c73ac
-    TargetPortName: Input
   - BaseNodeGuid: ea655524-ea17-450c-bc1d-5de7131ebf10
     BasePortName: Output
     TargetNodeGuid: 0981ba04-ee47-4161-8bd2-47e6b231e72f
@@ -228,10 +24,6 @@ MonoBehaviour:
   - BaseNodeGuid: 3e64f154-956c-4e76-9a5e-88fa76300260
     BasePortName: Output
     TargetNodeGuid: 67253a28-bd5e-4dac-82af-be9ef9692d32
-    TargetPortName: Input
-  - BaseNodeGuid: 76209d25-bf7b-464b-9b1e-bfd7a7204e8f
-    BasePortName: Output
-    TargetNodeGuid: 5478d5b2-c527-453c-b591-fe7a97280a91
     TargetPortName: Input
   - BaseNodeGuid: b383de6a-1b78-400f-a1fd-1791afb469ad
     BasePortName: Output
@@ -305,6 +97,10 @@ MonoBehaviour:
     BasePortName: Output
     TargetNodeGuid: daddc2ec-0383-4e21-8c36-aced6e07ccd3
     TargetPortName: Input
+  - BaseNodeGuid: 76209d25-bf7b-464b-9b1e-bfd7a7204e8f
+    BasePortName: Output
+    TargetNodeGuid: 5478d5b2-c527-453c-b591-fe7a97280a91
+    TargetPortName: Input
   - BaseNodeGuid: 5478d5b2-c527-453c-b591-fe7a97280a91
     BasePortName: Output
     TargetNodeGuid: d29fe69a-24e0-449e-b7b2-742c2f6ebb4d
@@ -315,30 +111,30 @@ MonoBehaviour:
     TargetPortName: Input
   NodeDatas:
   - rid: 605580909105643983
-  - rid: 5112900717967311358
-  - rid: 5112900717967311359
-  - rid: 5112900717967311360
-  - rid: 5112900717967311361
-  - rid: 5112900717967311362
-  - rid: 5112900717967311363
-  - rid: 5112900717967311364
-  - rid: 5112900717967311365
-  - rid: 5112900717967311366
-  - rid: 5112900717967311367
-  - rid: 5112900717967311368
-  - rid: 5112900717967311369
-  - rid: 5112900717967311370
-  - rid: 5112900717967311371
-  - rid: 5112900717967311372
-  - rid: 5112900717967311373
-  - rid: 5112900717967311374
-  - rid: 5112900717967311375
-  - rid: 5112900717967311376
-  - rid: 5112900717967311377
-  - rid: 5112900717967311378
-  - rid: 5112900717967311379
-  - rid: 5112900717967311380
-  - rid: 5112900717967311381
+  - rid: 5057872385233912304
+  - rid: 5057872385233912305
+  - rid: 5057872385233912306
+  - rid: 5057872385233912307
+  - rid: 5057872385233912308
+  - rid: 5057872385233912309
+  - rid: 5057872385233912310
+  - rid: 5057872385233912311
+  - rid: 5057872385233912312
+  - rid: 5057872385233912313
+  - rid: 5057872385233912314
+  - rid: 5057872385233912315
+  - rid: 5057872385233912316
+  - rid: 5057872385233912317
+  - rid: 5057872385233912318
+  - rid: 5057872385233912319
+  - rid: 5057872385233912320
+  - rid: 5057872385233912321
+  - rid: 5057872385233912322
+  - rid: 5057872385233912323
+  - rid: 5057872385233912324
+  - rid: 5057872385233912325
+  - rid: 5057872385233912326
+  - rid: 5057872385233912327
   references:
     version: 2
     RefIds:
@@ -346,12 +142,12 @@ MonoBehaviour:
       type: {class: StartData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: ea655524-ea17-450c-bc1d-5de7131ebf10
-        Position: {x: 245, y: 257}
-    - rid: 5112900717967311358
+        Position: {x: 244.8, y: 256.80002}
+    - rid: 5057872385233912304
       type: {class: GiveItemIfNotHadData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 0981ba04-ee47-4161-8bd2-47e6b231e72f
-        Position: {x: 372, y: 257}
+        Position: {x: 372, y: 256.80002}
         ChosenItem:
           Label: Item Category
           listCategory: 1
@@ -363,11 +159,11 @@ MonoBehaviour:
         amount:
           Label: Amount
           Value: 3
-    - rid: 5112900717967311359
+    - rid: 5057872385233912305
       type: {class: GiveItemIfNotHadData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 3e64f154-956c-4e76-9a5e-88fa76300260
-        Position: {x: 367, y: 401}
+        Position: {x: 367.2, y: 400.80002}
         ChosenItem:
           Label: Item Category
           listCategory: 1
@@ -379,11 +175,11 @@ MonoBehaviour:
         amount:
           Label: Amount
           Value: 3
-    - rid: 5112900717967311360
+    - rid: 5057872385233912306
       type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: b383de6a-1b78-400f-a1fd-1791afb469ad
-        Position: {x: 990, y: 508}
+        Position: {x: 990.4, y: 508.00003}
         VoiceEvent:
           Label: 
           Value:
@@ -421,11 +217,11 @@ MonoBehaviour:
             LanguageGenericType: 
           - LanguageType: 9
             LanguageGenericType: 
-    - rid: 5112900717967311361
+    - rid: 5057872385233912307
       type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 67253a28-bd5e-4dac-82af-be9ef9692d32
-        Position: {x: 390, y: 537}
+        Position: {x: 390.4, y: 536.8}
         VoiceEvent:
           Label: 
           Value:
@@ -463,11 +259,11 @@ MonoBehaviour:
             LanguageGenericType: 
           - LanguageType: 9
             LanguageGenericType: 
-    - rid: 5112900717967311362
+    - rid: 5057872385233912308
       type: {class: VocalOverrideData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: daddc2ec-0383-4e21-8c36-aced6e07ccd3
-        Position: {x: 1593, y: 257}
+        Position: {x: 1592.8, y: 256.80002}
         VoiceEvent:
           Label: 
           Value:
@@ -483,46 +279,46 @@ MonoBehaviour:
         ProgressGraph:
           Label: Progress when line stars
           Value: 0
-    - rid: 5112900717967311363
+    - rid: 5057872385233912309
       type: {class: EndData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: e6258064-1926-44b9-9931-ff5ee80254f0
-        Position: {x: 1918, y: 257}
+        Position: {x: 1918.4, y: 256.80002}
         EndNodeType:
           Label: End State
           Value: 1
-    - rid: 5112900717967311364
+    - rid: 5057872385233912310
       type: {class: ShowHideUIData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 381c2570-72fb-4665-9ad4-c4d894e9280f
-        Position: {x: 1593, y: 409}
+        Position: {x: 1592.8, y: 408.80002}
         uiType:
           Label: 
           Value: 3
         showContainer:
           Label: Show/Hide
           Value: 1
-    - rid: 5112900717967311365
+    - rid: 5057872385233912311
       type: {class: SetCurrentButtonData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: a85786ef-d65c-4b36-94f4-cccff58c6456
-        Position: {x: 1593, y: 525}
+        Position: {x: 1592.8, y: 524.8}
         buttonToLink:
           Label: Button
           Value: 34
-    - rid: 5112900717967311366
+    - rid: 5057872385233912312
       type: {class: PlayMusicData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: a0ca5d43-7df6-4a5c-93af-14370d6f7a79
-        Position: {x: 1593, y: 636}
+        Position: {x: 1592.8, y: 636}
         MusicTrackHolder:
           Label: Track
           Value: 2
-    - rid: 5112900717967311367
+    - rid: 5057872385233912313
       type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 9d344e29-3d64-4070-8e07-1320420d5617
-        Position: {x: 1593, y: 738}
+        Position: {x: 1592.8, y: 737.6}
         VoiceEvent:
           Label: 
           Value:
@@ -560,54 +356,54 @@ MonoBehaviour:
             LanguageGenericType: 
           - LanguageType: 9
             LanguageGenericType: 
-    - rid: 5112900717967311368
+    - rid: 5057872385233912314
       type: {class: ListenData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 03464619-5664-4a01-a39b-b357421a7a11
-        Position: {x: 1310, y: 628}
+        Position: {x: 1310.4, y: 628}
         listenEventContainer:
           Label: 
           Value: {fileID: 11400000, guid: 3b9b6b029514eb9489fa540c2f38a3f4, type: 2}
-    - rid: 5112900717967311369
+    - rid: 5057872385233912315
       type: {class: InputStateData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 7c62f82b-708d-4760-be32-2e92740b31bd
-        Position: {x: 1310, y: 726}
+        Position: {x: 1310.4, y: 725.6}
         InputStateValues:
           Label: Input State
           Value: 1
-    - rid: 5112900717967311370
+    - rid: 5057872385233912316
       type: {class: ListenData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 859b11cf-e213-41b5-baec-33797b5203d8
-        Position: {x: 684, y: 257}
+        Position: {x: 684, y: 256.80002}
         listenEventContainer:
           Label: 
           Value: {fileID: 11400000, guid: e95a5bcdddf714046a03c270494b12c9, type: 2}
-    - rid: 5112900717967311371
+    - rid: 5057872385233912317
       type: {class: InputStateData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: edfc5990-742c-4bca-bc2b-f40e499d0e13
-        Position: {x: 684, y: 401}
+        Position: {x: 684, y: 400.80002}
         InputStateValues:
           Label: Input State
           Value: 1
-    - rid: 5112900717967311372
+    - rid: 5057872385233912318
       type: {class: DisableInputActionData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 077434db-1d0c-4e52-8b89-7cc6449eed0d
-        Position: {x: 684, y: 525}
+        Position: {x: 684, y: 524.8}
         ActionType:
           Label: Action
           Value: 0
         DisableEnable:
           Label: Enable/Disable
           Value: 0
-    - rid: 5112900717967311373
+    - rid: 5057872385233912319
       type: {class: VocalOverrideData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: bf66e316-7963-4f02-bbc7-73e7709a8ad7
-        Position: {x: 684, y: 665}
+        Position: {x: 684, y: 664.8}
         VoiceEvent:
           Label: 
           Value:
@@ -623,11 +419,11 @@ MonoBehaviour:
         ProgressGraph:
           Label: Progress when line stars
           Value: 0
-    - rid: 5112900717967311374
+    - rid: 5057872385233912320
       type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 261f1a29-6677-4aa4-9950-d736bc5e5a5c
-        Position: {x: 990, y: 666}
+        Position: {x: 990.4, y: 665.6}
         VoiceEvent:
           Label: 
           Value:
@@ -665,27 +461,27 @@ MonoBehaviour:
             LanguageGenericType: 
           - LanguageType: 9
             LanguageGenericType: 
-    - rid: 5112900717967311375
+    - rid: 5057872385233912321
       type: {class: LevelStateData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: dbd6399b-5550-4d09-b607-9de486baf249
-        Position: {x: 390, y: 726}
+        Position: {x: 390.4, y: 725.6}
         LevelStateValues:
           Label: Level State
           Value: 3
-    - rid: 5112900717967311376
+    - rid: 5057872385233912322
       type: {class: LevelStateData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: d6a91d27-1e30-44ca-b1da-ce7a80daa875
-        Position: {x: 1302, y: 483}
+        Position: {x: 1302.4, y: 482.4}
         LevelStateValues:
           Label: Level State
           Value: 3
-    - rid: 5112900717967311377
+    - rid: 5057872385233912323
       type: {class: NPCDialogueData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: c064b217-042d-4ef5-a229-1f58c303d545
-        Position: {x: 1310, y: 257}
+        Position: {x: 1310.4, y: 256.80002}
         VoiceEvent:
           Label: 
           Value:
@@ -723,19 +519,19 @@ MonoBehaviour:
             LanguageGenericType: 
           - LanguageType: 9
             LanguageGenericType: 
-    - rid: 5112900717967311378
+    - rid: 5057872385233912324
       type: {class: PlayMusicData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 471af1c2-26c1-487c-857a-508654c3f56c
-        Position: {x: 1593, y: 110}
+        Position: {x: 1592.8, y: 109.6}
         MusicTrackHolder:
           Label: Track
           Value: 2
-    - rid: 5112900717967311379
+    - rid: 5057872385233912325
       type: {class: GiveItemIfNotHadData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 76209d25-bf7b-464b-9b1e-bfd7a7204e8f
-        Position: {x: 990, y: 126}
+        Position: {x: 990.4, y: 125.6}
         ChosenItem:
           Label: Item Category
           listCategory: 1
@@ -747,19 +543,19 @@ MonoBehaviour:
         amount:
           Label: Amount
           Value: 1
-    - rid: 5112900717967311380
+    - rid: 5057872385233912326
       type: {class: PlayMusicData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: 5478d5b2-c527-453c-b591-fe7a97280a91
-        Position: {x: 990, y: 281}
+        Position: {x: 990.4, y: 280.80002}
         MusicTrackHolder:
           Label: Track
           Value: 1
-    - rid: 5112900717967311381
+    - rid: 5057872385233912327
       type: {class: ShowHideUIData, ns: , asm: Assembly-CSharp}
       data:
         NodeGuid: d29fe69a-24e0-449e-b7b2-742c2f6ebb4d
-        Position: {x: 1001, y: 383}
+        Position: {x: 1000.8, y: 382.4}
         uiType:
           Label: 
           Value: 7

@@ -86,8 +86,10 @@ public class CalvinBaitShop : Shop {
 			AudioManager.Instance.PlayOneShot(FMODManager.Instance.ClickError);
 			return;
 		}
-		AudioManager.Instance.SkipVoiceOver();
-		for (int i = 0; i < InventoryManager.Instance.OwnedFishTypeDatas[fishIndex].quantity; i++) {
+		if(!AudioManager.Instance.PriorityLineInProgress) {
+            AudioManager.Instance.SkipVoiceOver();
+        }
+        for (int i = 0; i < InventoryManager.Instance.OwnedFishTypeDatas[fishIndex].quantity; i++) {
 			GameManager.Instance.Money += InventoryManager.Instance.FishDatas.Datas[fishIndex].ItemSellPrice;
 		}
 		if (InventoryManager.Instance.OwnedFishTypeDatas[fishIndex].quantity > 0) {

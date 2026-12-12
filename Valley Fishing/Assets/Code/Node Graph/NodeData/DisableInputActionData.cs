@@ -1,3 +1,4 @@
+using UnityEngine;
 using System.Collections;
 
 public class DisableInputActionData : BaseData
@@ -10,6 +11,7 @@ public class DisableInputActionData : BaseData
         {
             case InputActionType.SKIP:
                 GameManager.Instance.InputController.skipAllowed = DisableEnable.Value;
+                Debug.Log($"Skip Input is now {(DisableEnable.Value ? "Enabled" : "Disabled")}");
                 break;
         }
         yield return null;

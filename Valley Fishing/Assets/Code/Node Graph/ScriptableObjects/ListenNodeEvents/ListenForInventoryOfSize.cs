@@ -27,7 +27,6 @@ public class ListForInventoryOfSize : ListenEvent
 
     public void CheckStock()
     {
-        Debug.Log("Listening checkstock");
         if(greaterThanOrLessThan == GTLT.GreaterThanOrEqualTo)
         {
             satisfied = Utilities.GetTotalItemsInInventoryCollection(listToCheck) >= inventorySize;

@@ -81,5 +81,5 @@ namespace Project.DialogueEditor {
 
             return data;
         }
-	}
+    }
 }
