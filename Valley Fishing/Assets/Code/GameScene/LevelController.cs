@@ -26,7 +26,8 @@ public class LevelController : AbstractState<LevelController.State> {
 	[field: SerializeField] public Transform LeftStrafeTransform { get; set; }
 	[field: SerializeField] public Transform RightStrafeTransform { get; set; }
 	[field: SerializeField] public Transform FishSpawnTransform { get; set; }
-	[field: SerializeField] public Transform PlayerTransform { get; set; }
+	[field: SerializeField] public Transform CatchTransform { get; set; }
+	[field: SerializeField] public Camera LevelCamera { get; set; }
 	public BaitDatas.BaitData CurrentBait { get => InventoryManager.Instance.CurrentBait; }
 	public Action OnBaitAttached { get; set; }
     //The equivalent of an event describing when the fish bites

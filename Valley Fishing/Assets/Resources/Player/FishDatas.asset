@@ -25,9 +25,9 @@ MonoBehaviour:
     ItemImage: {fileID: 21300000, guid: e7be3fcd556abcd4f8b48e6ca1077022, type: 3}
     IsLoot: 0
     IsFailable: 0
-    ReelInSpeed: 2
+    ReelInSpeed: 0.1
     StrafeSpeed: 2
-    SwimAwaySpeed: 100
+    SwimAwaySpeed: 1
     StrafedSwimAwaySpeed: 30
     ActivityLevels: 03000000
     MovementDirections: 
@@ -60,7 +60,7 @@ MonoBehaviour:
     IsFailable: 0
     ReelInSpeed: 2
     StrafeSpeed: 2
-    SwimAwaySpeed: 100
+    SwimAwaySpeed: 1
     StrafedSwimAwaySpeed: 30
     ActivityLevels: 01000000
     MovementDirections: 
@@ -93,7 +93,7 @@ MonoBehaviour:
     IsFailable: 0
     ReelInSpeed: 2
     StrafeSpeed: 2
-    SwimAwaySpeed: 100
+    SwimAwaySpeed: 1
     StrafedSwimAwaySpeed: 30
     ActivityLevels: 02000000
     MovementDirections: 
@@ -126,7 +126,7 @@ MonoBehaviour:
     IsFailable: 0
     ReelInSpeed: 2
     StrafeSpeed: 2
-    SwimAwaySpeed: 100
+    SwimAwaySpeed: 1
     StrafedSwimAwaySpeed: 30
     ActivityLevels: 01000000
     MovementDirections: 02000000
@@ -159,7 +159,7 @@ MonoBehaviour:
     IsFailable: 0
     ReelInSpeed: 2
     StrafeSpeed: 2
-    SwimAwaySpeed: 100
+    SwimAwaySpeed: 1
     StrafedSwimAwaySpeed: 30
     ActivityLevels: 03000000
     MovementDirections: 01000000
@@ -192,7 +192,7 @@ MonoBehaviour:
     IsFailable: 0
     ReelInSpeed: 2
     StrafeSpeed: 2
-    SwimAwaySpeed: 100
+    SwimAwaySpeed: 1
     StrafedSwimAwaySpeed: 30
     ActivityLevels: 0100000003000000
     MovementDirections: 
@@ -225,7 +225,7 @@ MonoBehaviour:
     IsFailable: 0
     ReelInSpeed: 2
     StrafeSpeed: 2
-    SwimAwaySpeed: 100
+    SwimAwaySpeed: 1
     StrafedSwimAwaySpeed: 30
     ActivityLevels: 0300000002000000
     MovementDirections: 
@@ -258,7 +258,7 @@ MonoBehaviour:
     IsFailable: 0
     ReelInSpeed: 2
     StrafeSpeed: 2
-    SwimAwaySpeed: 100
+    SwimAwaySpeed: 1
     StrafedSwimAwaySpeed: 30
     ActivityLevels: 0100000003000000
     MovementDirections: 

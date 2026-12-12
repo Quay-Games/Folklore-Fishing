@@ -376,7 +376,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 6925135540364191823}
-  - {fileID: 8157927790949860280}
   - {fileID: 5132849399768412513}
   m_Father: {fileID: 2899971684537990183}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -441,8 +440,8 @@ MonoBehaviour:
   NonRigidbodyVelocity: 0
   Params: []
   OverrideAttenuation: 1
-  OverrideMinDistance: 40
-  OverrideMaxDistance: 150
+  OverrideMinDistance: 0.7510464
+  OverrideMaxDistance: 8.417326
 --- !u!1 &2585739966151606858
 GameObject:
   m_ObjectHideFlags: 0
@@ -676,8 +675,8 @@ MonoBehaviour:
   NonRigidbodyVelocity: 0
   Params: []
   OverrideAttenuation: 1
-  OverrideMinDistance: 30
-  OverrideMaxDistance: 85
+  OverrideMinDistance: 0.9277766
+  OverrideMaxDistance: 6.805853
 --- !u!1 &3222220105798205689
 GameObject:
   m_ObjectHideFlags: 0
@@ -688,8 +687,8 @@ GameObject:
   m_Component:
   - component: {fileID: 2899971684537990183}
   - component: {fileID: 8265546778158016295}
-  - component: {fileID: 6682323996151832369}
-  - component: {fileID: 8801591923148606404}
+  - component: {fileID: 5285249284604625471}
+  - component: {fileID: 7767893985381256140}
   m_Layer: 0
   m_Name: Fish
   m_TagString: Untagged
@@ -727,21 +726,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   centreThreshold: 20
-  rb: {fileID: 6682323996151832369}
+  rb: {fileID: 5285249284604625471}
   visuals: {fileID: 1885243994461742159}
   activityParticles:
   - {fileID: 4486359517621900810}
   - {fileID: 495861117291977974}
   - {fileID: 3502871968960468369}
   activitySplashSFX: {fileID: 1025274234754108350}
-  reelStart: 63
-  reelEnd: 16
   activityLevelChangeTime: 10
   correctActivityChangeTime: 0.6
   movementChangeTime: 0
   strafeAudio: {fileID: 2211003099072869323}
   lineEnd: {fileID: 5132849399768412513}
-  unspoolRate: 0.05
+  bobberSizes: {x: 0.3, y: 1.5}
   uiAppearTime: 0.7
   FishData:
     ItemName: 
@@ -756,7 +753,7 @@ MonoBehaviour:
     ItemImage: {fileID: 0}
     IsLoot: 0
     IsFailable: 0
-    ReelInSpeed: 2
+    ReelInSpeed: 1
     StrafeSpeed: 0
     SwimAwaySpeed: 100
     StrafedSwimAwaySpeed: 30
@@ -778,41 +775,44 @@ MonoBehaviour:
       Path: event:/VoiceLines/Shop Scene/Itchologists/FishInfos/CommonCarpInfo
     catchSFX: 0
   <FailedCatchTime>k__BackingField: 0
-  <ReelSpeed>k__BackingField: 100
---- !u!54 &6682323996151832369
-Rigidbody:
+  <ReelSpeed>k__BackingField: 17
+--- !u!50 &5285249284604625471
+Rigidbody2D:
+  serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3222220105798205689}
-  serializedVersion: 4
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
   m_Mass: 1
-  m_Drag: 10
-  m_AngularDrag: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 0
+  m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 0
   m_Interpolate: 0
-  m_Constraints: 112
-  m_CollisionDetection: 1
---- !u!65 &8801591923148606404
-BoxCollider:
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
+--- !u!58 &7767893985381256140
+CircleCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3222220105798205689}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -821,12 +821,24 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
   m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_Radius: 0.5
 --- !u!1 &3283866491881547127
 GameObject:
   m_ObjectHideFlags: 0
@@ -1065,8 +1077,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6925135540364191823}
-  - component: {fileID: 4272182106863198357}
-  - component: {fileID: 526906611464349491}
+  - component: {fileID: 9010777887176158683}
+  - component: {fileID: 7789696447040653811}
   m_Layer: 0
   m_Name: Bobber
   m_TagString: Untagged
@@ -1083,36 +1095,29 @@ Transform:
   m_GameObject: {fileID: 4447528636145215521}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.86, z: 0}
-  m_LocalScale: {x: 2.5, y: 2.5, z: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.045135926, y: 0.045135926, z: 0.045135926}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 8157927790949860280}
   m_Father: {fileID: 8822152152654779974}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!33 &4272182106863198357
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4447528636145215521}
-  m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
---- !u!23 &526906611464349491
-MeshRenderer:
+--- !u!212 &9010777887176158683
+SpriteRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4447528636145215521}
   m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
   m_DynamicOccludee: 1
   m_StaticShadowCaster: 0
   m_MotionVectors: 1
   m_LightProbeUsage: 1
   m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
+  m_RayTracingMode: 0
   m_RayTraceProcedural: 0
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
@@ -1120,7 +1125,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 5c99bd6e0ac399742a91c16a904d209b, type: 2}
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1133,15 +1138,115 @@ MeshRenderer:
   m_IgnoreNormalsForChartDetection: 0
   m_ImportantGI: 0
   m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
+  m_SelectedEditorRenderState: 0
   m_MinimumChartSize: 4
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_AdditionalVertexStreams: {fileID: 0}
+  m_SortingOrder: 1
+  m_Sprite: {fileID: 21300000, guid: 0bd849e7cb55e0b4fa5385317bfa43ee, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 10.24, y: 10.24}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!114 &7789696447040653811
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4447528636145215521}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54b53b3f3f9555a489046134c6b250d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  shakeWidth: {x: 0.01, y: 0.05}
+  shakeXTime: {x: 2, y: 10}
+  shakeXCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  shakeHeight: {x: 0.01, y: 0.05}
+  shakeYTime: {x: 2, y: 10}
+  shakeYCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  shakeRotation: {x: 0.2, y: 1}
+  shakeRotationTime: {x: 2, y: 10}
+  shakeRotationCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &4486359517621900810
 GameObject:
   m_ObjectHideFlags: 0
@@ -1396,7 +1501,7 @@ Transform:
   m_GameObject: {fileID: 5733076471250416927}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.33, y: 2.73, z: 0}
+  m_LocalPosition: {x: 0.06, y: 0.21, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1512,15 +1617,15 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6108966344468036676}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 22.1553, y: 22.1553, z: 22.1553}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5094252593593451403}
   - {fileID: 2122217788188753844}
   - {fileID: 3965318098113658778}
-  m_Father: {fileID: 8822152152654779974}
+  m_Father: {fileID: 6925135540364191823}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &6376656646664175067
 GameObject:

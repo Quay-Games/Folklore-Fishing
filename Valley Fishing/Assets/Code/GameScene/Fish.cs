@@ -18,18 +18,16 @@ public class Fish : MonoBehaviour
 
 	#region Serialized Fields
 	[SerializeField] private float centreThreshold;
-    [SerializeField] private Rigidbody rb;
+    [SerializeField] private Rigidbody2D rb;
 	[SerializeField] private GameObject visuals;
 	[SerializeField] private GameObject[] activityParticles;
 	[SerializeField] private StudioEventEmitter activitySplashSFX;
-	[SerializeField] private float reelStart;
-	[SerializeField] private float reelEnd;
 	[SerializeField] private float activityLevelChangeTime;
 	[SerializeField] private float correctActivityChangeTime;
 	[SerializeField] private float movementChangeTime;
 	[SerializeField] private GameObject strafeAudio;
 	[SerializeField] private Transform lineEnd;
-	[SerializeField] private float unspoolRate;
+	[SerializeField] private Vector2 bobberSizes;
 	[SerializeField] private float uiAppearTime;
 
 	#endregion
@@ -56,6 +54,8 @@ public class Fish : MonoBehaviour
 	private float CurrentMovemetChangeTime;
 	private bool MovementDirectionChanging;
 	private bool IsUnspooling = true;
+	private float ReelStart => GameManager.Instance.LevelController.FishSpawnTransform.position.y;
+	private float ReelEnd => GameManager.Instance.LevelController.CatchTransform.position.y;
 	public StudioEventEmitter ActivitySplashSFX { get => activitySplashSFX; }
 	public Transform LineEnd { get => lineEnd; }
 	public bool IsTutorial { get; set; }
@@ -94,6 +94,7 @@ public class Fish : MonoBehaviour
 		}
 		ChangeActivityLevels();
 		ChangeMovementDirection();
+		SetBobberSize();
 	}
 
 
@@ -114,17 +115,17 @@ public class Fish : MonoBehaviour
 	#region Public Methods
 
 	public void Initialize() {
-		float activityLevelInterval = (reelStart - reelEnd) / this.FishData.ActivityLevels.Count;
+		float activityLevelInterval = (this.ReelStart - this.ReelEnd) / this.FishData.ActivityLevels.Count;
 		for (int i = 0; i < this.FishData.ActivityLevels.Count; i++) {
-			this.ActivityLevelIntervals.Add(reelStart - (i * activityLevelInterval));
+			this.ActivityLevelIntervals.Add(this.ReelStart - (i * activityLevelInterval));
 		}
-		float movementInterval = (reelStart - reelEnd) / this.FishData.MovementDirections.Count;
+		float movementInterval = (this.ReelStart - this.ReelEnd) / this.FishData.MovementDirections.Count;
 		bool isStrafer = false;
 		for (int i = 0; i < this.FishData.MovementDirections.Count; i++) {
 			if(this.FishData.MovementDirections[i]!= MovementDirection.NONE) {
 				isStrafer = true;
 			}
-			this.MovementIntervals.Add(reelStart - (i * movementInterval));
+			this.MovementIntervals.Add(this.ReelStart - (i * movementInterval));
 		}
 		this.IsStrafer = isStrafer;
 		SetActivityLevel(FishData.ActivityLevels[0]);
@@ -175,9 +176,14 @@ public class Fish : MonoBehaviour
 		Destroy(gameObject);
 	}
 
+	private void SetBobberSize() {
+		float scale = (bobberSizes.y - bobberSizes.x) * DistanceAsPercentage() + bobberSizes.x;
+		visuals.transform.localScale = new Vector3(scale, scale, scale);
+	}
+
 	private void Move() {
 		float input = this.InputController.HorizontalInput.x * this.FishData.StrafeSpeed;
-		rb.AddForce(input * UpgradeManager.Instance.RodShopData.StrafeSpeedData.UpgradeValues[UpgradeManager.Instance.StrafeSpeed], 0, 0);
+		rb.AddForce(new Vector2( input * UpgradeManager.Instance.RodShopData.StrafeSpeedData.UpgradeValues[UpgradeManager.Instance.StrafeSpeed], 0f));
     }
 
     private void Reel() {
@@ -211,11 +217,11 @@ public class Fish : MonoBehaviour
 			}
 			VibrationManager.Instance.SetVibrationFrequency(true, DistanceAsPercentage(), Mathf.Infinity);
 			VibrationManager.Instance.SetVibrationFrequency(false, 0, Mathf.Infinity);
-			Vector3 directionToPlayer = GameManager.Instance.LevelController.FishSpawnTransform.position - GameManager.Instance.LevelController.PlayerTransform.position;
+			Vector3 directionToPlayer = GameManager.Instance.LevelController.FishSpawnTransform.position - GameManager.Instance.LevelController.CatchTransform.position;
 			directionToPlayer.Normalize();
 			directionToPlayer *= -this.ReelSpeed * UpgradeManager.Instance.RodShopData.ReelSpeedData.UpgradeValues[UpgradeManager.Instance.ReelSpeed];
 			directionToPlayer.x = 0;
-			rb.AddForce(directionToPlayer);
+			rb.linearVelocity = new Vector2(0, -this.ReelSpeed * UpgradeManager.Instance.RodShopData.ReelSpeedData.UpgradeValues[UpgradeManager.Instance.ReelSpeed] * Time.deltaTime) ;
 			AudioManager.Instance.PlayUnspoolSound(false, 0);
 			this.IsUnspooling = false;
 		} else {
@@ -226,18 +232,24 @@ public class Fish : MonoBehaviour
 				this.IsUnspooling = false;
 				return;
 			}
-			if (this.IsCentred) {
-				Vector3 directionToPlayer = GameManager.Instance.LevelController.FishSpawnTransform.position - GameManager.Instance.LevelController.PlayerTransform.position;
-				directionToPlayer.Normalize();
-				directionToPlayer *= this.FishData.SwimAwaySpeed;
-				directionToPlayer.x = 0;
-				rb.AddForce(directionToPlayer);
-			} else {
-				Vector3 directionToPlayer = GameManager.Instance.LevelController.FishSpawnTransform.position - GameManager.Instance.LevelController.PlayerTransform.position;
-				directionToPlayer.Normalize();
-				directionToPlayer *= this.FishData.StrafedSwimAwaySpeed;
-				directionToPlayer.x = 0;
-				rb.AddForce(directionToPlayer);
+			if (transform.position.y < ReelStart) {
+				if (this.IsCentred) {
+					Vector3 directionToPlayer = GameManager.Instance.LevelController.FishSpawnTransform.position - GameManager.Instance.LevelController.CatchTransform.position;
+					directionToPlayer.Normalize();
+					directionToPlayer *= this.FishData.SwimAwaySpeed;
+					directionToPlayer.x = 0;
+					rb.AddForce(directionToPlayer);
+				}
+				else {
+					Vector3 directionToPlayer = GameManager.Instance.LevelController.FishSpawnTransform.position - GameManager.Instance.LevelController.CatchTransform.position;
+					directionToPlayer.Normalize();
+					directionToPlayer *= this.FishData.StrafedSwimAwaySpeed;
+					directionToPlayer.x = 0;
+					rb.AddForce(directionToPlayer);
+				}
+			}
+			else {
+				rb.linearVelocity = Vector2.zero;
 			}
 			if (!this.IsUnspooling) {
 				AudioManager.Instance.PlayUnspoolSound(true, 1);
@@ -382,8 +394,8 @@ public class Fish : MonoBehaviour
 	}
 
 	private float DistanceAsPercentage() {
-		float totalLength = reelStart - reelEnd;
-		float distanceAlongLength = transform.position.z - reelStart;
+		float totalLength = this.ReelStart - this.ReelEnd;
+		float distanceAlongLength = transform.position.y - this.ReelStart;
 		return -(distanceAlongLength / totalLength)/2;
 	}
 

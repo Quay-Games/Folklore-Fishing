@@ -5,7 +5,7 @@ public class CatchTrigger : MonoBehaviour
 {
     #region Mono Behaviours
 
-    public void OnTriggerEnter(Collider other) {
+    public void OnTriggerEnter2D(Collider2D other) {
         if(other.gameObject.TryGetComponent(out Fish fish)) {
             fish.FishCaught();
         }
