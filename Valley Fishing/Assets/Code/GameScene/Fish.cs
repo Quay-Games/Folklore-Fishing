@@ -9,9 +9,12 @@ using UnityEngine;
 public class Fish : MonoBehaviour
 {
 
-    #region States
+	#region States
 
-    public ActivityLevel CurrentActivityLevel { get; set; }
+	public ActivityLevel CurrentActivityLevel { get; set; }
+	private const string SLOWSPLASH = "SlowSplash";
+	private const string MEDIUMSPLASH = "MediumSplash";
+	private const string FASTSPLASH = "FastSplash";
 
 	#endregion
 
@@ -20,7 +23,7 @@ public class Fish : MonoBehaviour
 	[SerializeField] private float centreThreshold;
     [SerializeField] private Rigidbody2D rb;
 	[SerializeField] private GameObject visuals;
-	[SerializeField] private GameObject[] activityParticles;
+	[SerializeField] private Animator animator;
 	[SerializeField] private StudioEventEmitter activitySplashSFX;
 	[SerializeField] private float activityLevelChangeTime;
 	[SerializeField] private float correctActivityChangeTime;
@@ -351,24 +354,21 @@ public class Fish : MonoBehaviour
 
 	private void SetActivityLevel(ActivityLevel activityLevel) {
 		this.CurrentActivityLevel = activityLevel;
-		for (int i = 0; i < activityParticles.Length; i++) {
-			activityParticles[i].SetActive(false);
-		}
 		GameManager.Instance.InputController.ResetReelInput();
 		switch (this.CurrentActivityLevel) {
 			case ActivityLevel.none:
 				AudioManager.Instance.PlayFishActivitySound(this, 0, true);
 				break;
 			case ActivityLevel.calm:
-				activityParticles[0].SetActive(true);
+				animator.Play(SLOWSPLASH);
 				AudioManager.Instance.PlayFishActivitySound(this, 1, true);
 				break;
 			case ActivityLevel.medium:
-				activityParticles[1].SetActive(true);
+				animator.Play(MEDIUMSPLASH);
 				AudioManager.Instance.PlayFishActivitySound(this, 2, true);
 				break;
 			case ActivityLevel.active:
-				activityParticles[2].SetActive(true);
+				animator.Play(FASTSPLASH);
 				AudioManager.Instance.PlayFishActivitySound(this, 3, true);
 				break;
 			default:

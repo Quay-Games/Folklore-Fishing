@@ -3,6 +3,9 @@ using UnityEngine;
 public class ShakerComponent : MonoBehaviour {
 	#region Serialized Fields
 
+	[Header("Settings")]
+	[SerializeField] private bool useLocalPosition = false;
+
 	[Header("Horizontal Shake")]
 	[SerializeField] private Vector2 shakeWidth = new Vector2(0.1f, 0.5f);
 	[SerializeField] private Vector2 shakeXTime = new Vector2(0.2f, 0.5f);
@@ -39,13 +42,38 @@ public class ShakerComponent : MonoBehaviour {
 	private float CurrentYTime { get; set; }
 	private float CurrentRotationTime { get; set; }
 	private float InitialRotation { get; set; }
-	private Camera LevelCamera =>	GameManager.Instance.LevelController.LevelCamera;
+
+	private Vector3 Position {
+		get => useLocalPosition ? transform.localPosition : transform.position;
+		set {
+			if (useLocalPosition)
+				transform.localPosition = value;
+			else
+				transform.position = value;
+		}
+	}
+
+	private float Rotation {
+		get => useLocalPosition ? transform.localEulerAngles.z : transform.eulerAngles.z;
+		set {
+			Vector3 angles = useLocalPosition
+				? transform.localEulerAngles
+				: transform.eulerAngles;
+
+			angles.z = value;
+
+			if (useLocalPosition)
+				transform.localEulerAngles = angles;
+			else
+				transform.eulerAngles = angles;
+		}
+	}
 
 	#endregion
 
 	public void Start() {
-		InitialPos = transform.position;
-		InitialRotation = transform.eulerAngles.z;
+		InitialPos = Position;
+		InitialRotation = Rotation;
 
 		StartXShake();
 		StartYShake();
@@ -53,10 +81,10 @@ public class ShakerComponent : MonoBehaviour {
 	}
 
 	private void StartXShake() {
-		StartX = transform.position.x;
+		StartX = Position.x;
 		TargetXOffset = Random.Range(shakeWidth.x, shakeWidth.y);
 
-		if (transform.position.x > InitialPos.x)
+		if (Position.x > InitialPos.x)
 			TargetXOffset = -TargetXOffset;
 
 		ShakeXDistance = Mathf.Abs(TargetXOffset);
@@ -67,10 +95,10 @@ public class ShakerComponent : MonoBehaviour {
 	}
 
 	private void StartYShake() {
-		StartY = transform.position.y;
+		StartY = Position.y;
 		TargetYOffset = Random.Range(shakeHeight.x, shakeHeight.y);
 
-		if (transform.position.y > InitialPos.y)
+		if (Position.y > InitialPos.y)
 			TargetYOffset = -TargetYOffset;
 
 		ShakeYDistance = Mathf.Abs(TargetYOffset);
@@ -81,7 +109,7 @@ public class ShakerComponent : MonoBehaviour {
 	}
 
 	private void StartRotationShake() {
-		StartRotation = transform.eulerAngles.z;
+		StartRotation = Rotation;
 
 		TargetRotation = Random.Range(shakeRotation.x, shakeRotation.y);
 
@@ -109,11 +137,9 @@ public class ShakerComponent : MonoBehaviour {
 
 		float x = Mathf.Lerp(StartX, TargetXOffset, easedT);
 
-		transform.position = new Vector3(
-			x,
-			transform.position.y,
-			transform.position.z
-		);
+		Vector3 position = Position;
+		position.x = x;
+		Position = position;
 
 		if (t >= 1f)
 			StartXShake();
@@ -127,11 +153,9 @@ public class ShakerComponent : MonoBehaviour {
 
 		float y = Mathf.Lerp(StartY, TargetYOffset, easedT);
 
-		transform.position = new Vector3(
-			transform.position.x,
-			y,
-			transform.position.z
-		);
+		Vector3 position = Position;
+		position.y = y;
+		Position = position;
 
 		if (t >= 1f)
 			StartYShake();
@@ -149,11 +173,7 @@ public class ShakerComponent : MonoBehaviour {
 			easedT
 		);
 
-		transform.rotation = Quaternion.Euler(
-			transform.eulerAngles.x,
-			transform.eulerAngles.y,
-			rotation
-		);
+		Rotation = rotation;
 
 		if (t >= 1f)
 			StartRotationShake();
