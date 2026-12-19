@@ -16,6 +16,13 @@ public class Fish : MonoBehaviour
 	private const string MEDIUMSPLASH = "MediumSplash";
 	private const string FASTSPLASH = "FastSplash";
 
+	public enum WallContact {
+		none,
+		left,
+		right,
+	}
+	public WallContact wallContact;
+
 	#endregion
 
 
@@ -66,7 +73,7 @@ public class Fish : MonoBehaviour
 	public Action<MovementDirection> Strafe { get; set; }
 	public Action BecameCentered { get; set; }
 	public RodLineComponent RodLineComponent { get; set; }
-	[field:SerializeField] public float ReelSpeed { get; set; }
+	public float HorizontalMovement;
 	public bool HitBySeagull { get; set; }
 	public bool Caught { get; set; }
 	public bool HitByFlies { get; set; }
@@ -112,6 +119,24 @@ public class Fish : MonoBehaviour
 		Reel();
 		Move();
     }
+
+	public void OnTriggerEnter2D(Collider2D collision) {
+		collision.TryGetComponent(out SideWall sideWall);
+		if (sideWall != null) {
+			if (sideWall.IsRight) {
+				wallContact = WallContact.right;
+			} else {
+				wallContact = WallContact.left ;
+			}
+		}
+	}
+	public void OnTriggerExit2D(Collider2D collision) {
+		collision.TryGetComponent(out SideWall sideWall);
+		if (sideWall != null) {
+			wallContact = WallContact.none;
+		}
+	}
+
 	#endregion
 
 
@@ -186,7 +211,16 @@ public class Fish : MonoBehaviour
 
 	private void Move() {
 		float input = this.InputController.HorizontalInput.x * this.FishData.StrafeSpeed;
-		rb.AddForce(new Vector2( input * UpgradeManager.Instance.RodShopData.StrafeSpeedData.UpgradeValues[UpgradeManager.Instance.StrafeSpeed], 0f));
+		this.HorizontalMovement = input * UpgradeManager.Instance.RodShopData.StrafeSpeedData.UpgradeValues[UpgradeManager.Instance.StrafeSpeed];
+		float clampedMovement = Mathf.Clamp(Mathf.Abs(this.HorizontalMovement), 0, Mathf.Infinity);
+		if (wallContact == WallContact.right && input > 0) {
+			this.HorizontalMovement = clampedMovement;
+			return;
+		}
+		if (wallContact == WallContact.left && input < 0) {
+			this.HorizontalMovement = -clampedMovement;
+			return;
+		}
     }
 
     private void Reel() {
@@ -213,6 +247,8 @@ public class Fish : MonoBehaviour
 
 	private void ReelingSuccesfully(bool reelingSuccesfully) {
 		this.RodLineComponent.IsStraight = reelingSuccesfully;
+		Vector3 directionToPlayer = GameManager.Instance.LevelController.FishSpawnTransform.position - GameManager.Instance.LevelController.CatchTransform.position;
+		directionToPlayer.Normalize();
 		if (reelingSuccesfully) {
 			this.RodLineComponent.CurveAmount = Mathf.MoveTowards(this.RodLineComponent.CurveAmount, 0f, Time.deltaTime);
 			if (!this.IsCentred) {
@@ -220,11 +256,9 @@ public class Fish : MonoBehaviour
 			}
 			VibrationManager.Instance.SetVibrationFrequency(true, DistanceAsPercentage(), Mathf.Infinity);
 			VibrationManager.Instance.SetVibrationFrequency(false, 0, Mathf.Infinity);
-			Vector3 directionToPlayer = GameManager.Instance.LevelController.FishSpawnTransform.position - GameManager.Instance.LevelController.CatchTransform.position;
-			directionToPlayer.Normalize();
-			directionToPlayer *= -this.ReelSpeed * UpgradeManager.Instance.RodShopData.ReelSpeedData.UpgradeValues[UpgradeManager.Instance.ReelSpeed];
-			directionToPlayer.x = 0;
-			rb.linearVelocity = new Vector2(0, -this.ReelSpeed * UpgradeManager.Instance.RodShopData.ReelSpeedData.UpgradeValues[UpgradeManager.Instance.ReelSpeed] * Time.deltaTime) ;
+			directionToPlayer *= -this.FishData.ReelInSpeed * UpgradeManager.Instance.RodShopData.ReelSpeedData.UpgradeValues[UpgradeManager.Instance.ReelSpeed];
+			directionToPlayer.x = this.HorizontalMovement;
+			rb.linearVelocity = directionToPlayer * Time.deltaTime; ;
 			AudioManager.Instance.PlayUnspoolSound(false, 0);
 			this.IsUnspooling = false;
 		} else {
@@ -237,22 +271,17 @@ public class Fish : MonoBehaviour
 			}
 			if (transform.position.y < ReelStart) {
 				if (this.IsCentred) {
-					Vector3 directionToPlayer = GameManager.Instance.LevelController.FishSpawnTransform.position - GameManager.Instance.LevelController.CatchTransform.position;
-					directionToPlayer.Normalize();
 					directionToPlayer *= this.FishData.SwimAwaySpeed;
-					directionToPlayer.x = 0;
-					rb.AddForce(directionToPlayer);
-				}
-				else {
-					Vector3 directionToPlayer = GameManager.Instance.LevelController.FishSpawnTransform.position - GameManager.Instance.LevelController.CatchTransform.position;
-					directionToPlayer.Normalize();
+				} else {
 					directionToPlayer *= this.FishData.StrafedSwimAwaySpeed;
-					directionToPlayer.x = 0;
-					rb.AddForce(directionToPlayer);
 				}
+				directionToPlayer.x = this.HorizontalMovement;
+				rb.linearVelocity = directionToPlayer * Time.deltaTime;
 			}
 			else {
-				rb.linearVelocity = Vector2.zero;
+				directionToPlayer.y = 0;
+				directionToPlayer.x = this.HorizontalMovement;
+				rb.linearVelocity = directionToPlayer * Time.deltaTime; ;
 			}
 			if (!this.IsUnspooling) {
 				AudioManager.Instance.PlayUnspoolSound(true, 1);

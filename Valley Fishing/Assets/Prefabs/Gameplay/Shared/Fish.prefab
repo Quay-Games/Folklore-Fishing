@@ -241,6 +241,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4cfea783698d71e4bbd349cdf5b0cf9d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  wallContact: 0
   centreThreshold: 2.5
   rb: {fileID: 5285249284604625471}
   visuals: {fileID: 1885243994461742159}
@@ -288,7 +289,7 @@ MonoBehaviour:
       Path: event:/VoiceLines/Shop Scene/Itchologists/FishInfos/CommonCarpInfo
     catchSFX: 0
   <FailedCatchTime>k__BackingField: 0
-  <ReelSpeed>k__BackingField: 19
+  <ReelSpeed>k__BackingField: 20
 --- !u!50 &5285249284604625471
 Rigidbody2D:
   serializedVersion: 5
@@ -315,7 +316,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!58 &7767893985381256140
 CircleCollider2D:
   m_ObjectHideFlags: 0

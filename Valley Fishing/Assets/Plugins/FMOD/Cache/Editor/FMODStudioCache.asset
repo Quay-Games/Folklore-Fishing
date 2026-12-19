@@ -1116,7 +1116,7 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639318497317583253
+  lastModified: 639331523503374116
   FileSizes:
   - Name: Desktop
     Value: 1340
@@ -3217,10 +3217,10 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/SFX.bank
   Name: SFX
   StudioPath: bank:/SFX
-  lastModified: 639318497332460327
+  lastModified: 639331523017535685
   FileSizes:
   - Name: Desktop
-    Value: 2654368
+    Value: 2632448
   Exists: 1
 --- !u!114 &-2881472224691365904
 MonoBehaviour:
@@ -5302,12 +5302,13 @@ MonoBehaviour:
   - {fileID: -5232576812796721978}
   - {fileID: -6593521743295138343}
   - {fileID: 6212395331278210466}
+  - {fileID: 8042335872967535796}
   EditorParameters: []
   MasterBanks:
   - {fileID: -6716361391410530883}
   StringsBanks:
   - {fileID: 7888339581714095944}
-  cacheTime: 639320861608099330
+  cacheTime: 639331523503423984
   cacheVersion: 131624
 --- !u!114 &31227456887572434
 MonoBehaviour:
@@ -5455,6 +5456,30 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
   m_Name: parameter:/2Getsomemorebait/ControlScheme
+  m_EditorClassIdentifier: 
+  Name: ControlScheme
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 4086690009
+    data2: 3914322847
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &205460199019837683
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Llyn Llyw Salmon/ControlScheme
   m_EditorClassIdentifier: 
   Name: ControlScheme
   StudioPath: 
@@ -6870,10 +6895,10 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/VoiceLines.bank
   Name: VoiceLines
   StudioPath: bank:/VoiceLines
-  lastModified: 639317729248738206
+  lastModified: 639331523031534910
   FileSizes:
   - Name: Desktop
-    Value: 10748224
+    Value: 10851616
   Exists: 1
 --- !u!114 &2266324813074022349
 MonoBehaviour:
@@ -7670,7 +7695,7 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/Music.bank
   Name: Music
   StudioPath: bank:/Music
-  lastModified: 639320861608099330
+  lastModified: 639331523013975458
   FileSizes:
   - Name: Desktop
     Value: 5680512
@@ -9998,10 +10023,10 @@ MonoBehaviour:
   Path: ../FMOD/FolkloreFishingFMOD/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639318497317624128
+  lastModified: 639331523503423984
   FileSizes:
   - Name: Desktop
-    Value: 12226
+    Value: 12280
   Exists: 1
 --- !u!114 &7898876688753515266
 MonoBehaviour:
@@ -10131,6 +10156,34 @@ MonoBehaviour:
   Is3D: 0
   IsOneShot: 1
   Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &8042335872967535796
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VoiceOver/Captain/Pitch/Llyn Llyw Salmon
+  m_EditorClassIdentifier: 
+  Path: event:/VoiceOver/Captain/Pitch/Llyn Llyw Salmon
+  Guid:
+    Data1: -1319418087
+    Data2: 1328628873
+    Data3: 244002434
+    Data4: -631598456
+  Banks:
+  - {fileID: 2197604407405510459}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 205460199019837683}
   MinDistance: 1
   MaxDistance: 20
   Length: 0
