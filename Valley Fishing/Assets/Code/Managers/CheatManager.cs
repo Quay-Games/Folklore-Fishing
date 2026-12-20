@@ -75,7 +75,7 @@ public class CheatManager : Singleton<CheatManager>
 	#region Private Methods
 
 	private void SetFishSpeed() {
-		GameManager.Instance.CurrentFish.ReelSpeed = 1000;
+		GameManager.Instance.CurrentFish.FishData.ReelInSpeed = 1000;
 	}
 
 	#endregion

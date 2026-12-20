@@ -241,13 +241,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4cfea783698d71e4bbd349cdf5b0cf9d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  CurrentActivityLevel: 0
   wallContact: 0
   centreThreshold: 2.5
   rb: {fileID: 5285249284604625471}
   visuals: {fileID: 1885243994461742159}
   animator: {fileID: 4850388070932505875}
   activitySplashSFX: {fileID: 1025274234754108350}
-  activityLevelChangeTime: 10
+  activityLevelChangeTime: 2
   correctActivityChangeTime: 0.6
   movementChangeTime: 0
   strafeAudio: {fileID: 2211003099072869323}
@@ -289,7 +290,8 @@ MonoBehaviour:
       Path: event:/VoiceLines/Shop Scene/Itchologists/FishInfos/CommonCarpInfo
     catchSFX: 0
   <FailedCatchTime>k__BackingField: 0
-  <ReelSpeed>k__BackingField: 20
+  ActivityLevelChanging: 0
+  HorizontalMovement: 0
 --- !u!50 &5285249284604625471
 Rigidbody2D:
   serializedVersion: 5

@@ -11,7 +11,7 @@ public class Fish : MonoBehaviour
 
 	#region States
 
-	public ActivityLevel CurrentActivityLevel { get; set; }
+	public ActivityLevel CurrentActivityLevel;
 	private const string SLOWSPLASH = "SlowSplash";
 	private const string MEDIUMSPLASH = "MediumSplash";
 	private const string FASTSPLASH = "FastSplash";
@@ -60,7 +60,7 @@ public class Fish : MonoBehaviour
 	private int MovementIntervalsCompleted { get; set; }
 	private float CurrentLevelActivityChangeTime;
 	private float CurrentCorrectActivityChangeTime;
-	private bool ActivityLevelChanging;
+	public bool ActivityLevelChanging;
 	private float CurrentMovemetChangeTime;
 	private bool MovementDirectionChanging;
 	private bool IsUnspooling = true;
@@ -250,6 +250,7 @@ public class Fish : MonoBehaviour
 		Vector3 directionToPlayer = GameManager.Instance.LevelController.FishSpawnTransform.position - GameManager.Instance.LevelController.CatchTransform.position;
 		directionToPlayer.Normalize();
 		if (reelingSuccesfully) {
+			Debug.Log("true");
 			this.RodLineComponent.CurveAmount = Mathf.MoveTowards(this.RodLineComponent.CurveAmount, 0f, Time.deltaTime);
 			if (!this.IsCentred) {
 				return;
@@ -262,10 +263,11 @@ public class Fish : MonoBehaviour
 			AudioManager.Instance.PlayUnspoolSound(false, 0);
 			this.IsUnspooling = false;
 		} else {
+			Debug.Log("false");
 			this.RodLineComponent.CurveAmount = Mathf.MoveTowards(this.RodLineComponent.CurveAmount, 1, Time.deltaTime);
 			IncreaseFailTime();
 			VibrationManager.Instance.SetVibrationFrequency(true, 0, Mathf.Infinity);
-			if (GameManager.Instance.LevelController.FishSpawnTransform.position.z - transform.position.z < 0) {
+			if (GameManager.Instance.LevelController.FishSpawnTransform.position.y - transform.position.y < 0) {
 				this.IsUnspooling = false;
 				return;
 			}
@@ -292,7 +294,7 @@ public class Fish : MonoBehaviour
 
 	private void ChangeActivityLevels() {
 		for (int i = this.ActivityLevelIntervals.Count - 1; i >= 0; i--) {
-			if (transform.position.z < (this.ActivityLevelIntervals[i])) {
+			if (transform.position.y < (this.ActivityLevelIntervals[i])) {
 				if (this.CurrentActivityLevel != this.FishData.ActivityLevels[i]) {
 					SetActivityLevel(this.FishData.ActivityLevels[i]);
 					OnActivityLevelChange?.Invoke();
@@ -326,7 +328,7 @@ public class Fish : MonoBehaviour
 
 	private void ChangeMovementDirection() {
 		for (int i = this.MovementIntervals.Count - 1; i >= 0; i--) {
-			if (transform.position.z < (this.MovementIntervals[i])) {
+			if (transform.position.y < (this.MovementIntervals[i])) {
 				if (this.MovementIntervalsCompleted > i) {
 					break;
 				}
